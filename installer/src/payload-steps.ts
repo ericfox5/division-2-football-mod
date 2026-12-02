@@ -335,7 +335,8 @@ export function launcherStep(ctx: Ctx) {
   if (!m.entries.length) { ctx.say('  the launcher payload lists no files yet'); return; }
   const inside = (f: string, dir: string) => { const r = path.relative(path.resolve(dir), path.resolve(f)); return !!r && !r.startsWith('..') && !path.isAbsolute(r); };
   const count = { written: 0, already: 0, refused: [] as string[], differs: [] as string[] };
-  for (const e of m.entries) {
+  const entries = ctx.discOnly ? m.entries.filter((e) => /^PS3_GAME\//i.test(e.target)) : m.entries;
+  for (const e of entries) {
     const dst = launcherTarget(ctx, e.target);
     if (inside(dst, ctx.src.disc) || inside(dst, ctx.src.hdd)) throw new Error(`launcher: ${dst} is inside ${SOURCE.title}'s own folders`);
     const bytes = st.read(safeRel(e.file));
@@ -362,7 +363,7 @@ export function launcherStep(ctx: Ctx) {
     if (sha256(fs.readFileSync(dst)) !== e.sha256) throw new Error(`${dst} does not read back`);
     ctx.say(`  ${have ? 'replaced' : 'created'} ${dst}`); count.written++;
   }
-  ctx.say(`  ${m.entries.length} files: ${count.written} ${ctx.dry ? 'would be written' : 'written'}, ${count.already} already in place, ${count.refused.length} refused`);
+  ctx.say(`  ${entries.length} files: ${count.written} ${ctx.dry ? 'would be written' : 'written'}, ${count.already} already in place, ${count.refused.length} refused`);
   if (count.differs.length) ctx.differ(`launcher art: ${count.differs.join(', ')} held another picture in this game; replaced (backed up)`);
   if (count.refused.length) { ctx.say(`  NOT replaced: ${count.refused.join(', ')}. The rest of the install goes on.`); ctx.differ(`launcher art NOT written: ${count.refused.join(', ')}`); }
 }

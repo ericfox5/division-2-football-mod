@@ -1,15 +1,15 @@
 {
   "name": "division-2-football-mod",
   "private": true,
-  "version": "1.0.0",
-  "description": "D3 Football: a Division III football mod for NCAA Football 14 (PS3) in RPCS3. Fan project, not affiliated with EA or the NCAA.",
+  "version": "1.0.1",
+  "description": "D2 Football: a Division II football mod for NCAA Football 14 (PS3), in RPCS3 or on a PS3 with HEN or CFW. Fan project, not affiliated with EA or the NCAA.",
   "repository": {
     "type": "git",
     "url": "https://github.com/ericfox5/division-2-football-mod.git"
   },
   "type": "module",
   "scripts": {
-    "test": "node --experimental-transform-types --no-warnings --test \"installer/test/*.test.ts\"",
+    "test": "node -e \"require('fs').mkdirSync('.scratch',{recursive:true})\" && node --experimental-transform-types --no-warnings --test \"installer/test/*.test.ts\"",
     "typecheck": "tsc --noEmit -p tsconfig.json",
     "gather": "node installer/gather.mjs",
     "build": "node installer/build.mjs",

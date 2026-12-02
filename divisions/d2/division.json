@@ -20,7 +20,13 @@
     "toolName": "ncaa-14-d2-mod",
     "leagueTool": "d2-league",
     "introFile": "d2_intro",
-    "uniformYear": "2031"
+    "uniformYear": "2031",
+    "ps3": {
+      "about": "The real-PS3 (HEN/CFW) installer; see divisions/d3/division.json. DTWODATA1 is new (D2 has not run on a PS3 yet).",
+      "dataName": "DTWODATA1",
+      "installerExe": "D2-Football-PS3-Installer.exe",
+      "installerBundle": "d2-ps3-installer.cjs"
+    }
   },
 
   "paths": {

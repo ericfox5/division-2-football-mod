@@ -7,6 +7,7 @@ export interface Identity {
   saves: { control: string; roster: string; rosterListName: string };
   dlcPrefix: string; backupTag: string; installerExe: string; installerBundle: string; dataFolder: string; dataZip: string;
   repo: string; toolName: string; leagueTool: string; introFile: string;
+  ps3?: { dataName: string; installerExe: string; installerBundle: string };
 }
 export interface UnusedSlots { treatment: 'filler'; cgid: number; name: string; abbr: string; nickname: string; primary: string; secondary: string }
 export interface Division {

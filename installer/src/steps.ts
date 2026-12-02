@@ -40,6 +40,8 @@ export interface Ctx {
   differ: (s: string) => void;
   /** asks the user a yes/no question; false when nobody can be asked (--yes, no console, dry run) */
   confirm?: (q: string) => Promise<boolean>;
+  /** the real-PS3 installer: only the game folder's own launcher art (PS3_GAME/*.PNG), nothing for dev_hdd0/game */
+  discOnly?: boolean;
 }
 export interface Step {
   n: number;

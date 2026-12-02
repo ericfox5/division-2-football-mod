@@ -19,7 +19,13 @@
     "repo": "division-3-football-mod",
     "toolName": "ncaa-14-d3-mod",
     "leagueTool": "d3-league",
-    "introFile": "d3_intro"
+    "introFile": "d3_intro",
+    "ps3": {
+      "about": "The real-PS3 (HEN/CFW) installer. dataName: the game-data folder the game creates itself on first boot (/dev_hdd0/game/<dataName>, holds the DLC); 9 letters or digits, not used before on that console. DIIIDATA2 is what Eric's PS3 runs (2026-12-02).",
+      "dataName": "DIIIDATA2",
+      "installerExe": "D3-Football-PS3-Installer.exe",
+      "installerBundle": "d3-ps3-installer.cjs"
+    }
   },
 
   "paths": {

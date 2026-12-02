@@ -9,6 +9,8 @@ import path from 'node:path';
 export interface DivisionIdentity {
   titleId: string; title: string; wordLong: string; wordShort: string; wordSentence: string;
   dlcPrefix: string; backupTag: string; installerExe: string; dataFolder: string; dataZip: string; toolName: string;
+  /** the real-PS3 installer (installer/src/ps3); absent for a division without one */
+  ps3?: { dataName: string; installerExe: string; installerBundle: string };
 }
 declare const BUILD_DIVISION: string | undefined;
 
