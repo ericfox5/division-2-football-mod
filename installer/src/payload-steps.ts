@@ -9,7 +9,7 @@ import { ID, DLC_FOLDER } from './division.ts';
 import { hasEntry, hex16, insertLogos, parseToc, readEntry, replaceEntry, replaceSlots, sha256, texInfo, texLabel, archiveSize, archiveTocOf, type Logo, type SlotStream } from './bgfa.ts';
 import { inflateSync } from 'node:zlib';
 import { parseTdb } from './lib/tdb/index.ts';
-import { STDA_ENTRY_HASH, genericRosterStride, isStandardDataDb, rewriteStandardData } from './lib/ncaa14/stda.ts';
+import { STDA_ENTRY_HASH, editStandardData, genericRosterStride, isStandardDataDb, rewriteStandardData } from './lib/ncaa14/stda.ts';
 import { homeUser } from './rpcs3.ts';
 import { readSfo, setSfoStrings } from './sfo.ts';
 import type { Ctx } from './steps.ts';
@@ -302,6 +302,8 @@ export function frontendStep(ctx: Ctx) {
     const name = t.archive.toLowerCase();
     if (!ALLOWED_ARCHIVES.has(name) || !/^[0-9a-f]{16}$/i.test(t.entry)) throw new Error(`frontend manifest: bad target ${t.name}`);
     if (!t.slots.length) continue;
+    // FRONTEND_SKIP=name,name: leave these targets out (the 14Forever qkl_fe2ig.ast has no room past 4 GiB to append to)
+    if ((process.env.FRONTEND_SKIP ?? '').split(',').includes(t.name)) { ctx.say(`  ${t.name}: skipped (FRONTEND_SKIP)`); continue; }
     const slots: SlotStream[] = t.slots.map((s) => {
       const raw = st.read(safeRel(s.file));
       if (raw.length !== s.bytes || sha256(raw) !== s.sha256) throw new Error(`frontend payload ${s.file} does not match its manifest`);
@@ -316,6 +318,67 @@ export function frontendStep(ctx: Ctx) {
     if (r.status === 'refused') refused.push(`${t.name} in ${name}`); else slotsDone += slots.length;
   }
   if (refused.length) { ctx.say(`  NOT replaced: ${refused.join(', ')}. The rest of the install goes on.`); ctx.differ(`front-end art NOT written: ${refused.join(', ')}`); }
+}
+
+// ---- trophies and awards: pictures and names --------------------------------------------------------------------------
+// Made by tools/trophies (awards.json, build.py). Pictures: slots of the TROPHYLOGOS swappables bigfile (a7a9189669e336e8
+// in qkl_interface.ast, slot id = TRPY.TIID), written like the front-end art. Names: TRPY.TNME / TRDS (found by TSAN)
+// and YRAW.PAWN (found by POAT) in the standard-data DB of qkl_boot.ast and qkl_fe2ig.ast, edited in place at the same
+// length (editStandardData: only those two tables and their checksums may change). The game reads that DB live, so an
+// existing dynasty shows the new names too. Cosmetic: a refusal is reported and the install goes on.
+export interface TrophiesManifest extends FrontendManifest {
+  names: { trpy: { tsan: string; tnme: string; trds: string }[]; yraw: { poat: number; pawn: string }[] };
+}
+export function trophiesStep(ctx: Ctx) {
+  const st = ctx.payload('trophies'), m = st.manifest<TrophiesManifest>();
+  if (!st.available || !m) { ctx.say(`  nothing to install: ${st.why}`); return; }
+  if (m.format !== 'zlib-dds') throw new Error(`trophies payload format ${m.format} is not known`);
+  for (const t of m.targets) {
+    const name = t.archive.toLowerCase();
+    if (!ALLOWED_ARCHIVES.has(name) || !/^[0-9a-f]{16}$/i.test(t.entry)) throw new Error(`trophies manifest: bad target ${t.name}`);
+    if (!t.slots.length) continue;
+    if ((process.env.TROPHIES_SKIP ?? '').toLowerCase().split(',').includes(name)) { ctx.say(`  ${t.name}: skipped (TROPHIES_SKIP)`); continue; }
+    const slots: SlotStream[] = t.slots.map((s) => {
+      const raw = st.read(safeRel(s.file));
+      if (raw.length !== s.bytes || sha256(raw) !== s.sha256) throw new Error(`trophies payload ${s.file} does not match its manifest`);
+      return { innerHash: BigInt(`0x${s.innerHash}`), label: `${t.name} ${s.label}`, raw, usize: s.usize, ddsSha256: s.ddsSha256, originalDdsSha256: s.originalDdsSha256, acceptDds: s.acceptDds };
+    });
+    const archive = copyOrSource(ctx, name), hash = BigInt(`0x${t.entry}`);
+    if (!hasEntry(archive, hash)) { ctx.say(`  ${t.name}: ${name} has no entry ${t.entry}; skipped`); continue; }
+    const r = replaceSlots(archive, hash, slots, { replaces: t.replaces, backupDir: ctx.backupDir('trophies'), dry: ctx.dry, note: t.name, slotGuard: true, anyBase: true });
+    ctx.say(`  ${r.status.padEnd(11)} ${t.name} (${name}, ${slots.length} pictures): ${r.note}`);
+    if (r.skipped.length) ctx.say(`  skipped: ${r.skipped.slice(0, 6).join(', ')}${r.skipped.length > 6 ? ' ...' : ''}`);
+    if (r.baseDiffers && r.status !== 'already') ctx.differ(`trophy pictures: ${t.name} in ${name} was not the original this build was made from${r.skipped.length ? `; ${r.skipped.length} of ${slots.length} pictures skipped` : ''}`);
+    if (r.status === 'refused') ctx.differ(`trophy pictures NOT written: ${t.name} in ${name}: ${r.note}`);
+  }
+  const N = m.names;
+  if (!N || (!N.trpy.length && !N.yraw.length)) return;
+  // TROPHIES_SKIP=qkl_fe2ig.ast,...: archives left alone (a test copy whose archive is a hard link to another copy's)
+  const skip = new Set((process.env.TROPHIES_SKIP ?? '').toLowerCase().split(',').filter(Boolean));
+  for (const name of ['qkl_boot.ast', 'qkl_fe2ig.ast']) {
+    if (skip.has(name)) { ctx.say(`  ${name}: skipped (TROPHIES_SKIP)`); continue; }
+    const archive = copyOrSource(ctx, name);
+    if (!hasEntry(archive, STDA_ENTRY_HASH)) { ctx.say(`  ${name}: no standard-data DB; names not written there`); continue; }
+    const cur = readEntry(archive, STDA_ENTRY_HASH);
+    if (cur.rec.csize !== cur.rec.usize) { ctx.differ(`trophy names: the standard-data DB in ${name} is stored compressed; names not written`); continue; }
+    const missing: string[] = [];
+    let ed;
+    try {
+      ed = editStandardData(new Uint8Array(cur.bytes.buffer, cur.bytes.byteOffset, cur.bytes.length), ['TRPY', 'YRAW'], (f) => {
+        const t = f.table('TRPY'), y = f.table('YRAW'), byTsan = new Map<string, number>(), byPoat = new Map<number, number>();
+        for (let i = 0; i < t.recordCount; i++) byTsan.set(String(t.get(i, 'TSAN')), i);
+        for (let i = 0; i < y.recordCount; i++) byPoat.set(Number(y.get(i, 'POAT')), i);
+        for (const e of N.trpy) { const i = byTsan.get(e.tsan); if (i === undefined) { missing.push(e.tsan); continue; } t.set(i, 'TNME', e.tnme); t.set(i, 'TRDS', e.trds); }
+        for (const e of N.yraw) { const i = byPoat.get(e.poat); if (i === undefined) { missing.push(`award ${e.poat}`); continue; } y.set(i, 'PAWN', e.pawn); }
+      });
+    } catch (e) { ctx.differ(`trophy names NOT written in ${name}: ${(e as Error).message}`); continue; }
+    if (missing.length) ctx.differ(`trophy names: ${name} has no row for ${missing.join(', ')}`);
+    if (!ed.changed.length) { ctx.say(`  ${name}: trophy and award names already in place`); continue; }
+    const next = Buffer.from(ed.bytes.buffer, ed.bytes.byteOffset, ed.bytes.length);
+    const r = replaceEntry(archive, STDA_ENTRY_HASH, next, { replaces: [cur.sha], backupDir: ctx.backupDir('trophies'), dry: ctx.dry, note: 'trophy and award names' });
+    ctx.say(`  ${r.status.padEnd(11)} ${name}: ${N.trpy.length} trophy names, ${N.yraw.length} short award names (${r.note})`);
+    if (r.status === 'refused') ctx.differ(`trophy names NOT written in ${name}: ${r.note}`);
+  }
 }
 
 // ---- 11. launcher art: the copy's icon and backgrounds in RPCS3's game list -------------------------------------------

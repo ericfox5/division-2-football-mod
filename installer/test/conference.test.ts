@@ -4,7 +4,7 @@ import assert from 'node:assert/strict';
 import fs from 'node:fs';
 import path from 'node:path';
 import { deflateSync } from 'node:zlib';
-import { appendOffset, hasEntry, parseToc, putStream, readBigfile, recordWith, replaceSlots, sha256, slotDds, type SlotStream } from '../src/bgfa.ts';
+import { appendOffset, bigfileDeadBytes, compactBigfile, hasEntry, parseToc, putStream, putStreamCompact, readBigfile, recordWith, replaceSlots, sha256, slotDds, type SlotStream } from '../src/bgfa.ts';
 import { Changes } from '../src/changes.ts';
 import { setPayloadRoot, store } from '../src/payload.ts';
 import { StepRefused, conferenceStep } from '../src/payload-steps.ts';
@@ -28,6 +28,21 @@ test('parseToc: byte 36 is the csize width, byte 37 the delta width, byte 38 the
     assert.equal(r.csize, entries[i]!.data.length); assert.equal(r.usize, entries[i]!.usize, 'usize over 65,535 needs the 3-byte delta');
     assert.ok(slotDds(b, r).equals(fakeDds(entries[i]!.usize, i + 1)));
   });
+});
+test('compactBigfile / putStreamCompact: dead streams are dropped, every slot still reads the same, offsets stay aligned', () => {
+  const b = makeBgfa(slotsOf(CP, [0, 1, 2], 2000), CONF_LAYOUT), t = parseToc(b), d = fakeDds(3000, 9), e = fakeDds(2500, 7);
+  assert.ok(bigfileDeadBytes(b) < 16 * 3, 'a fresh bigfile has only padding');
+  let big = putStream(b, t, t.entries[1]!, z(d), d.length);
+  big = putStream(big, parseToc(big), parseToc(big).entries[1]!, z(e), e.length);   // two dead copies of slot 1 now
+  assert.ok(bigfileDeadBytes(big) >= t.entries[1]!.csize + z(d).length);
+  const small = compactBigfile(big), back = parseToc(small);
+  assert.ok(small.length < big.length && bigfileDeadBytes(small) < 16 * 3);
+  assert.ok(slotDds(small, back.entries[1]!).equals(e));
+  for (const i of [0, 2]) assert.ok(slotDds(small, back.entries[i]!).equals(slotDds(b, t.entries[i]!)));
+  back.entries.forEach((r) => { assert.equal(r.off % 16, 0); assert.ok(r.off + r.csize <= small.length); });
+  assert.ok(compactBigfile(small).equals(small), 'compacting twice changes nothing');
+  const t2 = parseToc(b), one = putStreamCompact(b, t2, t2.entries[1]!, z(e), e.length);
+  assert.ok(one.equals(small), 'putStreamCompact = putStream + compactBigfile');
 });
 test('putStream / recordWith: offsets stored >> shift, aligned to max(16, 1 << shift), and values that do not fit are refused', () => {
   const b = makeBgfa(slotsOf(CP, [0, 1, 2], 2000), CONF_LAYOUT), t = parseToc(b), d = fakeDds(3000, 9);

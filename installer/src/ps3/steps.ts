@@ -14,7 +14,7 @@ import path from 'node:path';
 import { SOURCE, TARGET } from '../constants.ts';
 import { discSkip, planCopy, runCopy } from '../copy.ts';
 import { ID, DLC_FOLDER } from '../division.ts';
-import { conferenceStep, fieldsStep, frontendStep, genericRostersStep, launcherStep, leagueStep, logosStep, uniformsStep } from '../payload-steps.ts';
+import { conferenceStep, fieldsStep, frontendStep, genericRostersStep, launcherStep, leagueStep, logosStep, trophiesStep, uniformsStep } from '../payload-steps.ts';
 import { retitle } from '../sfo.ts';
 import type { Ctx } from '../steps.ts';
 import { PS3, makeConsoleEboot, identifyEboot, sha256, type Ps3Build } from './eboot.ts';
@@ -135,6 +135,7 @@ export const PS3_STEPS: Ps3Step[] = [
   { n: 0, title: "Team logos: menus and score bug (the copy's qkl_interface.ast)", run: logosStep },
   { n: 0, title: "Conference logos and title-game logos (the copy's qkl_interface.ast and qkl_fe2ig.ast)", run: conferenceStep },
   { n: 0, title: 'Front-end art: title, loading and credits screens, loading images, menu tiles, news art', run: frontendStep },
+  { n: 0, title: "Trophies and awards: pictures (the copy's qkl_interface.ast) and names (standard-data DB)", run: trophiesStep },
   { n: 0, title: "Painted fields (the copy's qkl_fe2ig.ast)", run: fieldsStep },
   { n: 0, title: "Launcher art: the game's icon and backgrounds in the XMB", run: launcherStep },
   {

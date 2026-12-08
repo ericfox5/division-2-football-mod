@@ -93,3 +93,32 @@ export function rewriteStandardData(bytes: Uint8Array, opts: { to?: number; edit
   }
   return { bytes: out, result, changed };
 }
+
+// Edit some tables' records of a standard-data DB image (trophy and award names: TRPY, YRAW). Same guards as the re-key:
+// the input must verify, the output keeps the length and verifies, and only the named tables' record data and the
+// checksum covering each of them may change, so nothing else in the DB can be touched by an edit.
+export function editStandardData(bytes: Uint8Array, tables: readonly string[], edit: (file: TdbFile) => void): { bytes: Uint8Array; changed: [number, number][] } {
+  const file = parseTdb(bytes);
+  if (!isStandardDataDb(file)) throw new Error('not the standard-data DB (no PLST / DCST table)');
+  const bad = verifyTdb(bytes, file); if (bad.length) throw new Error(`the DB does not verify before the change: ${JSON.stringify(bad.slice(0, 3))}`);
+  const pos = tablePositions(file);
+  edit(file);
+  const out = serializeTdb(file, { padTo: bytes.length });
+  if (out.length !== bytes.length) throw new Error(`the edited DB is ${out.length} bytes, the original ${bytes.length}`);
+  const back = parseTdb(out); const bad2 = verifyTdb(out, back); if (bad2.length) throw new Error(`the edited DB does not verify: ${JSON.stringify(bad2.slice(0, 3))}`);
+  const allowed: [number, number][] = [];
+  for (const name of tables) {
+    const t = file.table(name), p = pos.get(t)!, k = file.tables.indexOf(t), next = file.tables[k + 1];
+    const start = p + TABLE_HEADER_SIZE + t.fieldDefsRaw.length;
+    allowed.push([start, start + t.data.length]);
+    if (next) allowed.push([pos.get(next)!, pos.get(next)! + 4]); else allowed.push([file.header.dbSize - EOF_CRC_SIZE, file.header.dbSize]);
+  }
+  const changed: [number, number][] = [];
+  for (let i = 0; i < out.length; i++) {
+    if (out[i] === bytes[i]) continue;
+    if (!allowed.some(([a, b]) => i >= a && i < b)) throw new Error(`byte ${i} changed outside ${tables.join(' / ')} and their checksums; refusing`);
+    const last = changed[changed.length - 1];
+    if (last && last[1] === i) last[1] = i + 1; else changed.push([i, i + 1]);
+  }
+  return { bytes: out, changed };
+}

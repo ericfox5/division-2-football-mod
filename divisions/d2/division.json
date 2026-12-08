@@ -40,7 +40,7 @@
       "ported": ".build/d2/ported",
       "fields": ".build/d2/fields",
       "conference": ".build/d2/conference",
-      "frontend": ".build/d2/frontend"
+      "frontend": ".build/d2/frontend", "trophies": ".build/d2/trophies"
     },
     "gameCopy": "${HOME}/Games/D2 Football/D2 Football",
     "rpcs3": "${RPCS3_ROOT}",

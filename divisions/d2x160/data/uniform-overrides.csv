@@ -1,0 +1,944 @@
+# Corrections to the mapped Division II uniform CSV (team, column, value, reason). None needed in the first build
+# (2026-11-30): the research's two-jersey chest texts ("CHARGERS (home); HILLSDALE (away)") are handled by map-research.
+team,column,value,reason
+Delta State,number_style,squared,"audit: Under Armour angular block with clipped corners, 14Forever Oklahoma State sheet"
+Edward Waters,number_style,squared,"audit: angular modern numerals with slanted cuts, 14Forever Oklahoma State sheet"
+Lock Haven,number_style,nike-round,"audit: Nike stock rounded modern font, 14Forever Miami sheet"
+Wheeling,number_style,squared,"audit: squared angular font matching the CARDINALS wordmark, 14Forever Oklahoma State sheet"
+# --- 2026-12-02 audit: school colour as home, black as the alternate, alternates added (uniform-overrides-proposal.csv)
+Albany State,alt_jersey,#EAAA00,"notes ""an all-gold set (gold jersey/gold pants) was worn at home vs Kentucky State""; row secondary gold"
+Albany State,alt_num_fill,#0033A0,ASSUMED (not described in the notes; confirm): royal numbers so they read on gold (the generator default would be white)
+Ashland,alt_jersey,#000000,"notes ""Alternates: all-black set with gold-outlined purple numbers and EAGLES chest, black helmet (2026-09-12""; plain black (no black hex in the row)"
+Ashland,alt_num_fill,#5C068C,"notes ""gold-outlined purple numbers"""
+Ashland,alt_num_outline,#FFC72C,"notes ""gold-outlined purple numbers"""
+Augustana (SD),alt_jersey,#FFD100,"notes ""Gold jersey alternate worn Sep 12 (navy numbers)""; not chosen: ""Light-blue (powder) alternate jersey with white helmet also worn in 2026"" (no hex, no detail)"
+Augustana (SD),alt_num_fill,#041E42,"notes ""Gold jersey alternate worn Sep 12 (navy numbers)"""
+Bemidji State,alt_jersey,#000000,"notes ""Black jersey/black pants alternate worn vs Michigan Tech 8/27 and SMSU 9/5 (green helmet)""; black as in the row's number outline"
+Bloomsburg,alt_jersey,#000000,"notes ""Alternate: black camo jersey/black pants (2026-10-24""; plain black (no black hex in the row), camo pattern not reproduced"
+Catawba,alt_jersey,#C8102E,"notes ""Alternate: red jersey with grey pants (worn at home 10/4 and on the road at Mars Hill 9/12)""; row secondary red"
+Central Missouri,alt_jersey,#000000,"notes ""black jersey + red pants, black helmet with red mule ...; all black with red/white striped pants and script 'Mules' on helmet and chest ...; black jersey with script Mules + white pants""; row secondary black"
+CSU Pueblo,alt_jersey,#00205B,"notes ""Also worn at home: navy jersey with red script Thunderwolves chest text and red pants with the white Pack helmet (vs Colorado Mesa 9/26, 11/3 photo)""; not chosen: ""light/columbia blue alternate jersey (10/17, senior day 11/14 vs Western Colorado)"" (no hex)"
+CSU Pueblo,alt_chest_color,#CC0033,"notes ""navy jersey with red script Thunderwolves chest text"""
+Davenport,alt_jersey,#2D2A26,"notes ""Alternates: all-black set with black helmet and PANTHERS chest text vs GVSU 11/14""; row secondary (official black)"
+East Central,alt_jersey,#000000,"notes ""Alternate: black jersey with orange tiger-stripe sleeves, orange numbers (IMG_6678 2026-10-24)""; row secondary black"
+East Central,alt_num_fill,#FF5200,"notes ""black jersey with orange tiger-stripe sleeves, orange numbers"""
+East Central,alt_sleeve_1,#FF5200,"notes ""orange tiger-stripe sleeves"" (drawn as a plain sleeve stripe)"
+Emory & Henry,alt_jersey,#FFC72C,"notes ""Home (Lenoir-Rhyne at E&H 10/31): bright athletic-gold jersey and helmet (approx #FFC72C from photo ...), navy numbers, navy shoulder stripe, white pants"""
+Emory & Henry,alt_num_fill,#344472,"notes ""navy numbers"""
+Emory & Henry,alt_sleeve_1,#344472,"notes ""navy shoulder stripe"""
+Emporia State,alt_jersey,#BB8D0A,"notes ""Alternate away: vegas-gold jersey with black 'ESU' chest text, white pants""; row gold used, the notes call it vegas gold so approx; not chosen: ""charcoal jersey with E on chest"""
+Emporia State,alt_chest_color,#000000,"notes ""vegas-gold jersey with black 'ESU' chest text"""
+Emporia State,alt_num_fill,#000000,ASSUMED (not described in the notes; confirm): black numbers to match the black chest text (the generator default would be white)
+Erskine,alt_jersey,#8A8D8F,"notes ""Away: only one 2026 look seen, at North Greenville 10/31 ... grey jersey (approx #8A8D8F from photo) with gold numbers, white pants, gold helmet - a white jersey was not seen"""
+Erskine,alt_num_fill,#B8A46A,"notes ""grey jersey (approx #8A8D8F from photo) with gold numbers"""
+Ferris State,alt_jersey,#000000,"notes ""Alternate: black jersey with red/gold numbers, black pants with white side stripe, red helmet vs Davenport 10/31""; black as in the row's number fill"
+Ferris State,alt_num_fill,#BA0C2F,"notes ""black jersey with red/gold numbers"""
+Ferris State,alt_num_outline,#FFD043,"notes ""black jersey with red/gold numbers"""
+Ferrum,alt_jersey,#BCAA6A,"notes ""Alternate home: vegas-gold jersey with black FERRUM and black trim (senior day 11/7, 11/14 photo)""; row number fill (the on-field vegas gold)"
+Ferrum,alt_chest_color,#000000,"notes ""vegas-gold jersey with black FERRUM"""
+Ferrum,alt_sleeve_1,#000000,"notes ""black FERRUM and black trim"""
+Ferrum,alt_num_fill,#000000,ASSUMED (not described in the notes; confirm): black numbers to match the black wordmark and trim (the generator default would be white)
+Fort Hays State,alt_jersey,#FDB913,"notes ""Alternates: gold jersey with black TIGERS, black pants (vs Emporia State 11-14""; not chosen: ""charcoal/grey jersey with gold numbers and black pants (vs NW Missouri 10-17"""
+Fort Hays State,alt_chest_color,#000000,"notes ""gold jersey with black TIGERS"""
+Fort Hays State,alt_num_fill,#000000,ASSUMED (not described in the notes; confirm): black numbers to match the black TIGERS (the generator default would be white)
+Frostburg State,home_jersey,#BA0C2F,"rule 1: notes ""black jersey + black pants in 3 of 6 2026 photos ... red jersey with black pants (10/10) and all-red (10/17) also worn""; red is the school primary"
+Frostburg State,home_num_fill,#FFFFFF,"red jersey in the cited 10/10 photo (_MG_1383.JPG): white numbers, small white FROSTBURG"
+Frostburg State,home_num_outline,#000000,"approx from the cited 10/10 photo: thin dark edge on the white numbers (the mapped outline was red, the black jersey's ""white numbers with red edge"")"
+Frostburg State,home_sleeve_1,#000000,"cited 10/10 photo: black shoulder panels on the red jersey (the mapped trim was red, from ""red shoulder/sleeve-cap accents"" on the black jersey)"
+Frostburg State,away_num_fill,#BA0C2F,"notes ""Away: white jersey, red numbers""; the mapped away fill was black, taken from the old black home jersey"
+Frostburg State,extra_pants,#BA0C2F,"notes ""all-red (10/17)"": red pants as a spare option; home pants stay black (""red jersey with black pants (10/10)"")"
+Frostburg State,alt_jersey,#000000,"previous home kept as the alternate: notes ""black jersey + black pants in 3 of 6 2026 photos (9/19, 10/31, 11/7 home games)"""
+Frostburg State,alt_num_fill,#FFFFFF,"notes ""Black jersey has small white FROSTBURG above white numbers with red edge"""
+Frostburg State,alt_num_outline,#BA0C2F,"notes ""white numbers with red edge"""
+Frostburg State,alt_sleeve_1,#BA0C2F,"notes trim ""red shoulder/sleeve-cap accents and red underarm panels"" (the mapped home trim before the swap)"
+Frostburg State,alt_sleeve_2,#FFFFFF,"the mapped home trim edge before the swap, kept for the black jersey"
+Gannon,alt_jersey,#000000,"notes ""Alternate: black jersey with gold numbers and black pants with maroon/gold side panel (10/31, 11/7, also vs Bloomsburg 11/14)""; plain black (no black hex in the row)"
+Gannon,alt_num_fill,#F5B234,"notes ""black jersey with gold numbers"""
+Grand Valley State,alt_jersey,#000000,"notes ""Alternate: black jersey (GVSU chest, white numbers, blue/white sleeve band) with white pants vs NMU 11/7""; row secondary black"
+Grand Valley State,alt_num_fill,#FFFFFF,"notes ""black jersey (GVSU chest, white numbers, blue/white sleeve band)"""
+Grand Valley State,alt_sleeve_1,#0032A0,"notes ""blue/white sleeve band"""
+Grand Valley State,alt_sleeve_2,#FFFFFF,"notes ""blue/white sleeve band"""
+Henderson State,alt_jersey,#7C7C81,"notes ""Alternate: grey jersey with crimson pants (ADP-204 2026-10-31)""; row secondary grey"
+Johnson C. Smith,alt_jersey,#FFCF01,"notes ""all-gold set (gold jersey navy numbers, gold pants) also worn""; row secondary gold"
+Johnson C. Smith,alt_num_fill,#041C2C,"notes ""gold jersey navy numbers"""
+Kentucky State,alt_jersey,#F1EAD6,"notes ""A cream/off-white alternate with gold-green trim was worn at Southern (9/6)""; cream hex approx (none in the row)"
+Kentucky State,alt_num_fill,#046A38,"ASSUMED (not described in the notes; confirm): green numbers so they read on cream; the notes give only ""gold-green trim"""
+Lake Erie,home_jersey,#1D3C34,"rule 1: notes ""kelly-green jersey with white STORM, white numbers with black edge and black/white shoulder stripes worn with black pants on 10/24 and 10/31 (green may be primary alt)""; row primary green used (the notes call the jersey kelly green, brighter than this hex)"
+Lake Erie,home_num_fill,#FFFFFF,"notes ""white numbers with black edge"" on the green jersey"
+Lake Erie,home_num_outline,#000000,"notes ""white numbers with black edge"""
+Lake Erie,home_sleeve_1,#000000,"notes ""black/white shoulder stripes"" on the green jersey"
+Lake Erie,home_sleeve_2,#FFFFFF,"notes ""black/white shoulder stripes"""
+Lake Erie,alt_jersey,#000000,"previous home kept as the alternate: notes ""black jersey + black pants (worn in most 2026 home photos: 9/12, 10/10, 11/7)"""
+Lake Erie,alt_num_fill,#FFFFFF,research row number fill for the black jersey (#FFFFFF)
+Lake Erie,alt_num_outline,#1D3C34,research row number outline for the black jersey (#1D3C34)
+Lake Erie,alt_sleeve_1,#1D3C34,"research trim ""green/white double shoulder stripes"" (the mapped home trim before the swap)"
+Lake Erie,alt_sleeve_2,#FFFFFF,"research trim ""green/white double shoulder stripes"""
+Lock Haven,alt_jersey,#000000,"notes ""Alternate black jersey 'LOCK HAVEN' (10/31 night)""; black as in the row's away pants"
+Mars Hill,alt_jersey,#FFC72C,"notes ""Home (Newberry at Mars Hill 10/17): bright athletic-gold jersey and pants (approx #FFC72C from photo), royal numbers with white edge"""
+Mars Hill,alt_num_fill,#1D4FA0,"notes ""royal numbers with white edge"" (row number fill, approx from photo)"
+Mars Hill,alt_num_outline,#FFFFFF,"notes ""royal numbers with white edge"""
+Minnesota Duluth,alt_jersey,#000000,"notes ""Black jersey with white numbers and maroon pants worn Nov 14 vs Minot State ... - alternate""; black as in the row's pants"
+Minnesota Duluth,alt_num_fill,#FFFFFF,"notes ""Black jersey with white numbers"""
+Minnesota State,alt_jersey,#FEBD11,"notes ""Home 2026 (Sep 19 vs Northern State ...): gold jersey, purple arched MINNESOTA STATE, purple numbers, purple collar""; not chosen: ""Black jersey with gold numbers and purple helmet worn Nov 7 senior day vs Augustana (alternate)"""
+Minnesota State,alt_num_fill,#49306E,"notes ""gold jersey, purple arched MINNESOTA STATE, purple numbers"""
+Minnesota State,alt_collar,#49306E,"notes ""purple collar"""
+Minnesota State-Moorhead,alt_jersey,#000000,"notes ""Black jersey/black pants alternate worn""; row third colour black"
+Nebraska-Kearney,alt_jersey,#000000,"notes ""Alternate: black jersey with gold numbers and royal trim (at Missouri Western 10-10""; plain black (no black hex in the row)"
+Nebraska-Kearney,alt_num_fill,#FFC72C,"notes ""black jersey with gold numbers"" (row number fill, the on-field gold)"
+Nebraska-Kearney,alt_sleeve_1,#1F5BC6,"notes ""gold numbers and royal trim"" (row jersey royal)"
+North Greenville,alt_jersey,#000000,"notes ""black jersey with white pants worn vs Chowan 10/10""; row secondary black"
+Northeastern State,alt_jersey,#000000,"notes ""Alternate: all-black jersey/pants with white NORTHEASTERN (vs UT Permian Basin""; row secondary black"
+Northeastern State,alt_chest_color,#FFFFFF,"notes ""all-black jersey/pants with white NORTHEASTERN"""
+Northern State,alt_jersey,#000000,"notes ""Black jersey/black pants/black helmet alternate worn Oct 31 vs Augustana""; plain black (no black hex in the row)"
+Northwest Missouri State,alt_jersey,#000000,"notes ""Alternates: all-black jersey/pants with black helmet and BEARCATS chest text (vs Missouri Southern 9-19""; plain black (no black hex in the row)"
+Northwood,alt_jersey,#9BCBEB,"notes ""A light-blue jersey also appears in the GMAC champions graphic (alternate)""; row secondary Columbia blue"
+Northwood,alt_num_fill,#041E42,ASSUMED (not described in the notes; confirm): navy numbers so they read on light blue (the generator default would be white)
+Ohio Dominican,alt_jersey,#8A8D8F,"notes ""Alternate: grey jersey/grey pants with stars-and-stripes helmet (11/1 vs Walsh, 11/7)""; grey hex approx (none in the row)"
+Oklahoma Baptist,alt_jersey,#F2C200,"notes ""Alternates: gold jersey with green numbers and gold helmet (0S0A3224 2026-10-03)""; hex is the notes' ""approx #F2C200 from photo"" football gold; not chosen: ""charcoal jersey with gold helmet (0S0A4761)"""
+Oklahoma Baptist,alt_num_fill,#295B30,"notes ""gold jersey with green numbers"""
+Pace,alt_jersey,#1F4FBF,"notes ""A royal-blue alternate jersey was worn once""; royal hex approx (none in the row)"
+Roosevelt,alt_jersey,#000000,"notes ""Alternate: black jersey with green numbers vs GVSU 10/31 (night)""; black as in the row's helmet and pants"
+Roosevelt,alt_num_fill,#008752,"notes ""black jersey with green numbers"""
+Seton Hill,home_jersey,#BA0C2F,"rule 1: notes ""BLACK jersey is the main home look in 2026 (5 of 6 home photos) ... red jersey alternate also worn at home (kicker photo 10/24)""; crimson is the school primary"
+Seton Hill,home_num_fill,#FFFFFF,"ASSUMED (not described in the notes; confirm): the red jersey's numbers; the mapped fill was red (the black jersey's ""red numbers with gold outline""), which cannot stay on a red body"
+Seton Hill,home_num_outline,#B9975B,"ASSUMED (not described in the notes; confirm): vegas gold edge kept from the black jersey (""red numbers with gold outline""); hex is the row's number outline"
+Seton Hill,away_num_fill,#BA0C2F,"notes ""Away (at IUP 9/26 ... white jersey, red numbers, vegas gold pants""; the mapped away fill was black, taken from the old black home jersey"
+Seton Hill,alt_jersey,#000000,"previous home kept as the alternate: notes ""BLACK jersey is the main home look in 2026 (5 of 6 home photos)"""
+Seton Hill,alt_num_fill,#BA0C2F,"notes ""red 'GRIFFINS' and red numbers with gold outline"""
+Seton Hill,alt_num_outline,#B9975B,"notes ""red numbers with gold outline"" (row number outline)"
+Seton Hill,alt_sleeve_1,#FFD87D,"notes ""gold shoulder caps"" (the mapped home trim before the swap)"
+Seton Hill,alt_sleeve_2,#FFFFFF,"the mapped home trim edge before the swap, kept for the black jersey"
+Shorter,alt_jersey,#000000,"notes ""Alternates: black jersey with white pants (senior day 10/31), grey-navy jersey with gold lettering (10/9 photo)""; plain black (no black hex in the row); the grey-navy jersey not chosen"
+Sioux Falls,alt_jersey,#000000,"notes ""Black jersey/white pants worn Nov 14 (alternate)""; black as in the row's home pants"
+Slippery Rock,alt_jersey,#000000,"notes ""Black alternate jersey vs ESU 11/17""; row third colour black"
+South Dakota Mines,alt_jersey,#8A8D8F,"notes ""Grey alternate jersey and pants worn at Colorado Mesa 9/13""; grey hex approx (none in the row)"
+Southern Arkansas,alt_jersey,#DAAA00,"notes ""Alternate: gold jersey with royal numbers (2F3A0516 2026-10-24 vs Ouachita)""; row secondary gold"
+Southern Arkansas,alt_num_fill,#003DA5,"notes ""gold jersey with royal numbers"""
+Southwestern Oklahoma State,alt_jersey,#8DB9E0,"notes ""Alternates: light-blue jersey (DSC04162 2026-11-14)""; hex is the row's light blue (""approx #8DB9E0 from photo"")"
+Southwestern Oklahoma State,alt_num_fill,#003D78,ASSUMED (not described in the notes; confirm): navy numbers so they read on light blue (the generator default would be white)
+Texas A&M-Kingsville,alt_jersey,#FCC10F,"notes ""Home ...: gold jersey, blue JAVELINAS chest text, blue block numbers with white outline, white pants"""
+Texas A&M-Kingsville,alt_num_fill,#0032A0,"notes ""blue block numbers with white outline"""
+Texas A&M-Kingsville,alt_num_outline,#FFFFFF,"notes ""blue block numbers with white outline"""
+Thomas More,alt_jersey,#000000,"notes ""Alternate: black jersey with royal/white shoulder stripes, white SAINTS, white numbers with royal edge, black pants (10/31 vs Findlay, 11/7)""; row third colour black"
+Thomas More,alt_num_fill,#FFFFFF,"notes ""white numbers with royal edge"""
+Thomas More,alt_num_outline,#0057B8,"notes ""white numbers with royal edge"" (row jersey royal)"
+Thomas More,alt_sleeve_1,#0057B8,"notes ""royal/white shoulder stripes"""
+Thomas More,alt_sleeve_2,#FFFFFF,"notes ""royal/white shoulder stripes"""
+Thomas More,alt_chest_color,#FFFFFF,"notes ""white SAINTS"""
+Valdosta State,alt_jersey,#000000,"notes ""Alternate: black jersey with white 'BLAZERS' chest text and red/white numbers, black pants (IMG_6450 vs Erskine 2026-10-03; 55507974819 2026-09-04)""; row secondary black"
+Valdosta State,alt_num_fill,#C8102E,"notes ""red/white numbers"""
+Valdosta State,alt_num_outline,#FFFFFF,"notes ""red/white numbers"""
+Valdosta State,alt_chest_color,#FFFFFF,"notes ""white 'BLAZERS' chest text"""
+Walsh,alt_jersey,#BE9B60,"notes ""Alternate cream/vegas-gold jersey with maroon numbers and maroon pants (11/15)""; row secondary vegas gold"
+Walsh,alt_num_fill,#6D0020,"notes ""cream/vegas-gold jersey with maroon numbers"""
+Wayne State (NE),alt_jersey,#FDC732,"notes ""Gold jersey with white helmet and white pants worn Oct 31 at Concordia-St. Paul (alternate, chest WILDCATS)""; row secondary gold"
+Wayne State (NE),alt_num_fill,#010101,ASSUMED (not described in the notes; confirm): black numbers so they read on gold (the generator default would be white)
+West Texas A&M,alt_jersey,#000000,"notes ""Black jersey with maroon pants worn vs Grand Valley State 9/3""; plain black (no black hex in the row)"
+Western Colorado,alt_jersey,#1A1A1A,"notes ""charcoal/black alternate with MOUNTAINEERS chest text and black pants vs South Dakota Mines 10/31""; charcoal hex approx (none in the row)"
+Western Oregon,home_jersey,#C8102E,"rule 1: notes ""Home (Monmouth): black jersey ... red pants and an all-red jersey also worn at home (wouwolves.com/images/2026/10/10 and 10/24)""; red is the school primary"
+Western Oregon,home_num_fill,#FFFFFF,"ASSUMED (not described in the notes; confirm): the red jersey's numbers; the mapped fill was red (the black jersey's ""red block numbers""), which cannot stay on a red body"
+Western Oregon,home_sleeve_2,#000000,"ASSUMED (not described in the notes; confirm): stripe edge on the red jersey; the mapped edge was red, invisible on a red body"
+Western Oregon,pants_home,#C8102E,"notes ""red pants and an all-red jersey also worn at home"": the red jersey is described only as all-red"
+Western Oregon,pants_home_stripe_1,#FFFFFF,approx from the cited 10/10 photo (Eddie_Bruning-108956.jpg): red pants with a white side stripe edged black
+Western Oregon,pants_home_stripe_2,#000000,approx from the cited 10/10 photo: black edge on the white pants stripe
+Western Oregon,extra_pants,#000000,"notes ""black pants with two red stripes"": the previous home pants kept as a spare option"
+Western Oregon,extra_pants_stripe_1,#C8102E,"notes ""black pants with two red stripes"""
+Western Oregon,extra_pants_stripe_2,#FFFFFF,the mapped stripe edge of the black pants before the swap
+Western Oregon,alt_jersey,#000000,"previous home kept as the alternate: notes ""black jersey, red WESTERN OREGON chest text, red block numbers, red shoulder stripes""; worn with red pants in the cited 10/10 photo"
+Western Oregon,alt_num_fill,#C8102E,"notes ""red block numbers"""
+Western Oregon,alt_sleeve_1,#C8102E,"notes ""red shoulder stripes"""
+Western Oregon,alt_sleeve_2,#FFFFFF,"the mapped home trim colour before the swap, kept as the stripe edge"
+Wheeling,alt_jersey,#000000,"notes ""black (10/24 and 9/19 all-black alternate with black jersey)""; row third colour black"
+William Jewell,alt_jersey,#000000,"notes ""Alternate: black jersey with red numbers/black pants vs Missouri S&T 10/31""; row secondary black"
+William Jewell,alt_num_fill,#E4002B,"notes ""black jersey with red numbers"""
+Winona State,alt_jersey,#000000,"notes ""Black jersey/purple pants alternate seen once""; black as in the row's pants"
+Arkansas-Monticello,alt_jersey,#010101,"notes ""Alternate: black jersey with script Cello chest, green numbers edged white, white pants with the UAM mark on the thigh""; black as in the row's number outline"
+Arkansas-Monticello,alt_num_fill,#00AE6E,"notes ""green numbers edged white"""
+Arkansas-Monticello,alt_num_outline,#FFFFFF,"notes ""green numbers edged white"""
+UVA Wise,alt_jersey,#010101,"notes ""Alternate: black jersey with white numbers edged red and black pants (10/31""; black as in the row's helmet"
+UVA Wise,alt_num_fill,#FFFFFF,"notes ""white numbers edged red"""
+UVA Wise,alt_num_outline,#D21414,"notes ""white numbers edged red"""
+New Mexico Highlands,alt_jersey,#000000,"notes ""A black alternate jersey with purple numbers was worn at home vs Western Colorado""; plain black (no black hex in the row)"
+New Mexico Highlands,alt_num_fill,#582C83,"notes ""black alternate jersey with purple numbers"""
+Southwest Minnesota State,alt_jersey,#BCAA71,"notes ""Alternate: gold jersey with brown numbers and gold pants (at Augustana 10/24""; row secondary gold"
+Southwest Minnesota State,alt_num_fill,#23150D,"notes ""gold jersey with brown numbers"""
+Elizabeth City State,alt_jersey,#000000,"notes ""The 2026 headshots show a BLACK alternate jersey with royal collar and white/royal shoulder stripes""; plain black (no black hex in the row)"
+Elizabeth City State,alt_collar,#0039A6,"notes ""BLACK alternate jersey with royal collar"""
+Elizabeth City State,alt_sleeve_1,#FFFFFF,"notes ""white/royal shoulder stripes"""
+Elizabeth City State,alt_sleeve_2,#0039A6,"notes ""white/royal shoulder stripes"""
+# --- 2026-12-02 Eric: approved extras (uniform-overrides-approved-extra.csv)
+Bentley,home_jersey,#0075BE,"Eric 2026-12-02: black home with no school-colour jersey seen, black not a school colour; school colour #0075BE becomes the home jersey (not photographed in 2026: built from the school colour), the #000000 jersey seen in photos becomes the alternate"
+Bentley,home_num_fill,#FFFFFF,assumed: no photo of this jersey
+Bentley,home_num_outline,,clears the outline that belonged to the old home jersey
+Bentley,alt_jersey,#000000,previous home jersey kept as the alternate
+Bentley,alt_num_fill,#0075BE,the previous home jersey's number colour (research row)
+Bentley,alt_num_outline,#FFFFFF,the previous home jersey's number outline (research row)
+Black Hills State,home_jersey,#006233,"Eric 2026-12-02: black home with no school-colour jersey seen, black not a school colour; school colour #006233 becomes the home jersey (not photographed in 2026: built from the school colour), the #000000 jersey seen in photos becomes the alternate"
+Black Hills State,home_num_fill,#FFFFFF,assumed: no photo of this jersey
+Black Hills State,home_num_outline,,clears the outline that belonged to the old home jersey
+Black Hills State,alt_jersey,#000000,previous home jersey kept as the alternate
+Black Hills State,alt_num_fill,#FFC726,the previous home jersey's number colour (research row)
+Central Washington,home_jersey,#AB0032,"Eric 2026-12-02: black home with no school-colour jersey seen, black not a school colour; school colour #AB0032 becomes the home jersey (not photographed in 2026: built from the school colour), the #000000 jersey seen in photos becomes the alternate"
+Central Washington,home_num_fill,#FFFFFF,assumed: no photo of this jersey
+Central Washington,home_num_outline,,clears the outline that belonged to the old home jersey
+Central Washington,alt_jersey,#000000,previous home jersey kept as the alternate
+Central Washington,alt_num_fill,#AB0032,the previous home jersey's number colour (research row)
+Central Washington,alt_num_outline,#FFFFFF,the previous home jersey's number outline (research row)
+Franklin Pierce,home_jersey,#6F1931,"Eric 2026-12-02: black home with no school-colour jersey seen, black not a school colour; school colour #6F1931 becomes the home jersey (not photographed in 2026: built from the school colour), the #000000 jersey seen in photos becomes the alternate"
+Franklin Pierce,home_num_fill,#FFFFFF,assumed: no photo of this jersey
+Franklin Pierce,home_num_outline,,clears the outline that belonged to the old home jersey
+Franklin Pierce,alt_jersey,#000000,previous home jersey kept as the alternate
+Franklin Pierce,alt_num_fill,#8CC3E6,the previous home jersey's number colour (research row)
+Indianapolis,home_jersey,#A60F2D,"Eric 2026-12-02: black home with no school-colour jersey seen, black not a school colour; school colour #A60F2D becomes the home jersey (not photographed in 2026: built from the school colour), the #1A1A1A jersey seen in photos becomes the alternate"
+Indianapolis,home_num_fill,#FFFFFF,assumed: no photo of this jersey
+Indianapolis,home_num_outline,,clears the outline that belonged to the old home jersey
+Indianapolis,alt_jersey,#1A1A1A,previous home jersey kept as the alternate
+Indianapolis,alt_num_fill,#FFFFFF,the previous home jersey's number colour (research row)
+Indianapolis,alt_num_outline,#A60F2D,the previous home jersey's number outline (research row)
+Truman,home_jersey,#510C76,"Eric 2026-12-02: black home with no school-colour jersey seen, black not a school colour; school colour #510C76 becomes the home jersey (not photographed in 2026: built from the school colour), the #000000 jersey seen in photos becomes the alternate"
+Truman,home_num_fill,#FFFFFF,assumed: no photo of this jersey
+Truman,home_num_outline,,clears the outline that belonged to the old home jersey
+Truman,alt_jersey,#000000,previous home jersey kept as the alternate
+Truman,alt_num_fill,#FFFFFF,the previous home jersey's number colour (research row)
+Winston-Salem State,home_jersey,#C8102E,"Eric 2026-12-02: black home with no school-colour jersey seen, black not a school colour; school colour #C8102E becomes the home jersey (not photographed in 2026: built from the school colour), the #000000 jersey seen in photos becomes the alternate"
+Winston-Salem State,home_num_fill,#FFFFFF,assumed: no photo of this jersey
+Winston-Salem State,home_num_outline,,clears the outline that belonged to the old home jersey
+Winston-Salem State,alt_jersey,#000000,previous home jersey kept as the alternate
+Winston-Salem State,alt_num_fill,#C8102E,the previous home jersey's number colour (research row)
+Winston-Salem State,alt_num_outline,#FFFFFF,the previous home jersey's number outline (research row)
+Tuskegee,home_jersey,#9D2235,"Eric 2026-12-02: black home with no school-colour jersey seen, black not a school colour; school colour #9D2235 becomes the home jersey (not photographed in 2026: built from the school colour), the #010101 jersey seen in photos becomes the alternate"
+Tuskegee,home_num_fill,#FFFFFF,assumed: no photo of this jersey
+Tuskegee,home_num_outline,,clears the outline that belonged to the old home jersey
+Tuskegee,alt_jersey,#010101,previous home jersey kept as the alternate
+Tuskegee,alt_num_fill,#9D2235,the previous home jersey's number colour (research row)
+Tuskegee,alt_num_outline,#FFFFFF,the previous home jersey's number outline (research row)
+# --- 2026-12-02 accuracy audit, photo-backed rows approved by Eric (accuracy-approved-photo.csv)
+Albany State,helmet_stripe_1,#EAAA00,[helmet] research 'royal-gold-royal centre stripes'; photos/albany-state/zoom.jpg shows gold centre flanked by royal. Was #0033A0
+Albany State,facemask,#0033A0,[helmet] photos/albany-state/zoom.jpg and p2.jpg: royal blue facemask on every helmet. Was #808286
+Albany State,pants_stripe,outlined,[pants] photos/albany-state/p3.jpg (royal pants: gold stripe with white edges) and p4.jpg (gold pants: white stripe with royal edges). Was single
+American International,facemask,#010101,[helmet] photos/american-international/crop.jpg: black facemasks. Was #808286
+Anderson (SC),sleeve_stripe,ohio,[shoulder] https://autrojans.com/images/2026/10/17/DSC09787.JPG and .../11/7/DSC02886.JPG: two wide vegas-gold bands round the sleeve cap (gold-black-gold). Was outlined
+Anderson (SC),home_sleeve_1,#BCA270,[shoulder] same photos: bands are the team vegas gold. Was #C8A032 (not a team colour)
+Anderson (SC),home_sleeve_2,#010101,[shoulder] same photos: black jersey shows between the two gold bands. Was #FFFFFF
+Anderson (SC),helmet_stripe,triple,[helmet] https://autrojans.com/images/2026/11/7/DSC02886.JPG: white centre stripe flanked by black on the gold shell. Was single
+Angelo State,facemask,#003087,[helmet] https://angelosports.com/images/2026/10/10/20261010_Rams_vs_Sul_Ross_State_Lobos_FB_0836.JPG: royal blue facemask. Was #808286
+Angelo State,number_style,adidas-block,[number] same photo: squared adidas block with a thin outline. Was block
+Angelo State,home_num_outline,#FFFFFF,[number] same photo: gold 91 with a thin white outline. Was empty
+Angelo State,away_num_fill,#FFC72C,"[number] research 'Away: white jersey, gold numbers/text with navy outline'; photos/angelo-state/sheet.png shows gold 21. Was #003087"
+Arkansas Tech,sleeve_stripe,ohio,[shoulder] research 'gold double stripe on home; green double sleeve stripes on away'; photos/arkansas-tech/c1.jpg and c4.jpg: two thin stripes round the sleeve. Was outlined
+Ashland,sleeve_stripe,ohio,[shoulder] photos/ashland/a3big.png (home) and a1big.jpg (away): multi-band block round the sleeve cap. Was single
+Ashland,pants_away_stripe_2,#FFC72C,[pants] same photos. Was #5C068C
+Assumption,sleeve_stripe,single,[shoulder] research 'contrasting sleeve cuffs (royal on white away)'; photos/assumption/crop.jpg shows the royal cuff band on the white jersey. Was none
+Augustana (SD),sleeve_stripe,shoulder,[shoulder] research 'home: gold shoulder stripe band'; photos/augustana-sd/crop_home.jpg: one gold band over the shoulder cap front to back. Closest reading of a one-colour band. Was single
+Bemidji State,home_sleeve_2,#C8B88A,[shoulder] research 'black-tan-black shoulder stripes'; photos/bemidji-state/crop_home.jpg and crop_wsc.jpg: tan middle band. Was #FFFFFF
+Benedict,sleeve_stripe,ohio,[shoulder] research 'double white sleeve stripes'; photos/benedict/zoom.jpg: two white bands round the purple sleeve. Was outlined
+Bentley,sleeve_stripe,ohio,[shoulder] research 'double blue sleeve stripes'; photos/bentley/crop.jpg and s1.jpg: two blue bands round the sleeve. Was outlined
+Black Hills State,pants_home_stripe_1,#006233,[pants] research 'black pants with two green stripes'; photos/black-hills-state/big1.jpg. Was #FFC726
+Bloomsburg,sleeve_stripe,none,[shoulder] research 'patterned shoulder panels'; photos/bloomsburg/asheet.jpg and c1.jpg.full.jpg show no sleeve or shoulder stripes. Was outlined
+Bowie State,sleeve_stripe,triple,[shoulder] research 'gold jersey ... black sleeve stripes'; photos/bowie-state/sheet.jpg (tiles 2 and 5): three black bands round the sleeve of the gold jersey. Was none
+California (PA),facemask,#000000,[helmet] photos/california-pa/c1.jpg.full.jpg: black facemask. Was #808286
+Carson-Newman,helmet_stripe_1,#FFFFFF,[helmet] research 'navy-white-navy centre stripe'; photos/carson-newman/cat_crop.jpg: white centre. Was #0C2340
+Catawba,sleeve_stripe,none,"[shoulder] research 'red shoulder yoke and sleeves'; https://catawbaathletics.com/images/2026/10/17/DSC_00604_web.jpg: solid red sleeve caps, no stripes. Was outlined"
+Central Missouri,sleeve_stripe,ohio,[shoulder] https://ucmathletics.com/images/2026/10/22/2026_UCMvsMWSU_Football-101.jpg: black cuff band with white lines at the sleeve end of the red jersey. Was outlined
+Central Missouri,home_sleeve_1,#000000,[shoulder] same photo: black bands. Was #101010
+Central Missouri,home_sleeve_2,#FFFFFF,"[shoulder] same photo: white between. Unchanged, given because the style changes"
+Central Missouri,helmet_stripe,none,[helmet] same photo (the home look chosen in research): no centre stripe on the black helmets; research 'Helmet stripe seen on some games only'. Was single
+Central Missouri,facemask,#CF202E,[helmet] same photo: red facemasks. Was #808286
+Central Missouri,pants_home_stripe_1,#000000,[pants] same photo: home black pants are plain: stripe hidden with the pants colour. Was #CF202E
+Central Oklahoma,sleeve_stripe,none,"[shoulder] Research trim 'gold collar and gold shoulder yoke piping' is a collar/yoke insert, not a stripe; photos central-oklahoma\cbig.jpg and dbig.jpg show plain navy sleeves. Was outlined."
+Central Oklahoma,facemask,#002D62,[helmet] Photos central-oklahoma\helm.jpg and cbig.jpg show a navy facemask. Was #808286.
+Central State (OH),sleeve_stripe,outlined,[shoulder] Photo central-state-oh\p3.jpg / zoom.jpg: away jersey has a maroon sleeve-cap panel edged with a gold band; home has one gold band. Was single (away gold lost).
+Central State (OH),helmet_stripe,triple,"[helmet] Photo central-state-oh\p3.jpg (crop s2\cs_p3.jpg): three gold stripes, wide centre and two thinner flanks. Was double."
+Central State (OH),facemask,#6C0B31,[helmet] Photos p3.jpg and zoom.jpg show a maroon facemask. Was #808286.
+Central State (OH),away_num_outline,#F0B515,[number] Photo p3.jpg / zoom.jpg: maroon away numbers have a gold outline. Was empty.
+Central Washington,pants_stripe,outlined,"[pants] Research: 'black pants with crimson-white-crimson side stripe', 'crimson pants with black-white-black stripe'; photos central-washington\big1.jpg and big2.jpg show a centre stripe with white edge lines on both. Was single."
+Central Washington,away_num_fill,#AB0032,[number] Research: away 'crimson numbers with black outline'; photo big2.jpg confirms. Was #000000.
+Central Washington,away_num_outline,#2C2A29,[number] Research: away 'crimson numbers with black outline'; photo big2.jpg confirms. Was empty.
+Chadron State,sleeve_stripe,ohio,[shoulder] Photo chadron-state\b.jpg: white away jersey has two cardinal bands (edged black) round the sleeve cap; cardinal-white-cardinal is the closest. Was single.
+Chadron State,home_sleeve_1,#861F41,"[shoulder] Home cardinal sleeves are plain in chadron-state\big1.jpg, crop1.png and https://chadroneagles.com/images/2026/9/19/TS5A4564.jpg; both home colours = jersey colour hides the stripe. Was #FFFFFF."
+Chadron State,facemask,#FFFFFF,"[helmet] Photos big1.jpg, b.jpg, sheet.png and the 9/19 photo all show white facemasks (research text said cardinal). Was #861F41."
+Chadron State,away_num_outline,#101010,[number] Research: away 'cardinal numbers with dark trim'; photo b.jpg shows a dark outline. Was empty.
+Charleston (WV),sleeve_stripe,shoulder,"[shoulder] Research: 'shoulder stripes (gold-white-gold on home, gold/maroon on away)'; photos charleston-wv\s1.jpg and crop.jpg show them over the shoulder pad beside the collar. Was ohio."
+Charleston (WV),helmet_stripe_1,#FFFFFF,[helmet] Research: 'gold-white-gold centre stripe' = white centre; photo crop.jpg confirms. Was #F2AE00.
+Charleston (WV),facemask,#861F41,[helmet] Photo crop.jpg shows maroon facemasks. Was #808286.
+Chowan,sleeve_stripe,triple,[shoulder] Photo chowan\full1004.jpg: three separate white bands round the sleeve cap of the royal jersey. Was single.
+Chowan,away_sleeve_2,#1D5BBF,[shoulder] Research: 'white jersey with royal shoulder stripes'; photo 10_31_D91_7747.jpg shows royal bands only. Was #101010.
+Chowan,facemask,#1D5BBF,[helmet] Photo full1004.jpg shows royal facemasks. Was #808286.
+Clarion,sleeve_stripe,shoulder,[shoulder] Research: 'gold and white shoulder stripes'; photos clarion\a0.jpg and a2.jpg show gold-white-gold loops over the shoulder pad beside the collar. Was outlined.
+Clarion,facemask,#00205B,"[helmet] Photos clarion\a0.jpg, a2.jpg and c1.jpg show navy facemasks. Was #808286."
+Clarion,pants_stripe,triple,[pants] Research: 'white pants with navy/gold side stripes'; photos a0.jpg and a2.jpg show navy lines with gold between. Was double.
+Colorado Mesa,helmet_logo,text:MESA,[helmet] Research: 'maroon MESA wordmark (arched block letters) on side'; photo colorado-mesa\big1.jpg confirms. Painted file was the CMU monogram.
+Colorado Mines,sleeve_stripe,single,[shoulder] Photo colorado-mines\big1.jpg: navy band at the sleeve cuff of the white jersey; big2.jpg shows a light cuff band on the navy jersey. Was none.
+Colorado Mines,helmet_stripe_1,#FFFFFF,[helmet] Research: 'single white/silver centre stripe'; photos big1.jpg and big2.jpg show a near-white stripe. Was #8B8D8E.
+Concord,sleeve_stripe,outlined,[shoulder] Photos concord\s1_0.jpg and crop.jpg: one wide band with thin edge lines round the sleeve cap. Was single.
+Concord,facemask,#FFFFFF,[helmet] Photos s1_0.jpg and crop.jpg show white facemasks. Was #808286.
+Concordia-St. Paul,sleeve_stripe,shoulder,[shoulder] Research: 'home: gold-white-gold shoulder stripes; away: gold shoulder stripes edged navy'; photos concordia-st-paul\crop_home.jpg and crop_away.jpg show them over the shoulder pad. Was ohio.
+Concordia-St. Paul,helmet_stripe_1,#FFFFFF,[helmet] Research: 'gold-white-gold center stripe' = white centre; photos crop_home.jpg and crop_away.jpg confirm. Was #E6B222.
+Concordia-St. Paul,facemask,#003055,[helmet] Photos crop_home.jpg and crop_away.jpg show navy facemasks. Was #808286.
+Concordia-St. Paul,pants_stripe,triple,"[pants] Research: 'navy pants with gold-white stripe'; photo crop_away.jpg shows gold lines with white between (colours 1 gold, 2 white already mapped). Was double."
+Concordia-St. Paul,away_num_outline,#E6B222,[number] Research: away 'navy numbers with gold outline'; photo crop_away.jpg confirms. Was empty.
+CSU Pueblo,sleeve_stripe,ohio,[shoulder] Photos https://gothunderwolves.com/images/2026/11/21/merrida_9295.jpg and .../11/28/bruzon_cwu.jpg: two navy bands round the sleeve cap of the red jersey. Was single.
+CSU Pueblo,home_sleeve_1,#00205B,[shoulder] Home bands are navy (same two photos). Was #FFFFFF.
+CSU Pueblo,away_sleeve_1,#00205B,[shoulder] Photo https://chadroneagles.com/images/2026/9/19/TS5A4564.jpg: navy-red-navy bands on the white jersey sleeve. Was #CC0033.
+CSU Pueblo,away_sleeve_2,#CC0033,[shoulder] Red middle band on the white jersey (same photo). Was #101010.
+CSU Pueblo,helmet_stripe_2,#CC0033,[helmet] Research: white shell with 'red/navy centre stripe'; the 9/19 Chadron photo shows a navy centre flanked by red. Was #FFFFFF (invisible on white).
+CSU Pueblo,facemask,#CC0033,[helmet] Red facemask on the white helmet in the 11/21 and 9/19 photos. Was #808286.
+CSU Pueblo,away_num_outline,#00205B,[number] The 9/19 Chadron photo shows red away numbers with a navy outline. Was empty.
+Davenport,sleeve_stripe,shoulder,[shoulder] Research: 'black and white shoulder stripes'; photo davenport\d_big.jpg shows them on top of the shoulder pad. Was outlined.
+Davenport,facemask,#2D2A26,[helmet] Photos d_big.jpg and b_big.jpg show black facemasks. Was #808286.
+Davenport,pants_stripe,none,"[pants] Research: 'vertical PANTHERS wordmark down the pant leg'; photos d_big.jpg and b_big.jpg show only a short wordmark at the hip, no stripe. Was triple."
+Davenport,away_num_fill,#2D2A26,[number] Research: away 'black numbers with red outline'; photo b_big.jpg confirms. Was #EE3124.
+Davenport,away_num_outline,#EE3124,[number] Research: away 'black numbers with red outline'; photo b_big.jpg confirms. Was #2D2A26.
+Delta State,sleeve_stripe,shoulder,"[shoulder] Research: 'shoulder stripes (white/grey double on home, green double on away)'; photos delta-state\c1.jpg, p1.jpg and c6.jpg show two stripes over the shoulder pad beside the collar. Was outlined."
+Delta State,facemask,#FFFFFF,[helmet] Photos c1.jpg and c6.jpg show white facemasks. Was #808286.
+East Central,away_sleeve_1,#000000,"[shoulder] Research: away 'white jersey, black tiger-stripe sleeves'; photo east-central\p3.jpg confirms black. Was #FF5200."
+East Central,facemask,#000000,[helmet] Photos east-central\m1.jpg and p3.jpg show black facemasks. Was #808286.
+East Central,pants_stripe,single,[pants] Photo p3.jpg: white pants have a black tiger-stripe pattern down the whole side (reads as one black side stripe); orange pants are plain (m1.jpg). Was triple.
+East Central,away_num_fill,#000000,[number] Research: away 'black numbers with orange outline'; photo p3.jpg confirms. Was #FF5200.
+East Central,away_num_outline,#FF5200,[number] Research: away 'black numbers with orange outline'; photo p3.jpg confirms. Was #000000.
+East Stroudsburg,facemask,#000000,[helmet] Photos east-stroudsburg\c1.jpg and c2.jpg show black facemasks. Was #808286.
+East Stroudsburg,away_num_outline,#DB0436,[number] Research: away 'black numbers with red outline'; photo c2.jpg confirms. Was empty.
+Edinboro,sleeve_stripe,shoulder,[shoulder] Research: 'plain (home); red and grey shoulder stripes (away)'; photo edinboro\c1.jpg shows red-grey-red over the shoulder pad on the white jersey. Was single.
+Edinboro,home_sleeve_1,#BB131A,[shoulder] Research: home 'plain'; photos asheet.jpg and a0.jpg show no stripes; both colours = jersey colour hides it. Was #FFFFFF.
+Edinboro,facemask,#FFFFFF,"[helmet] Photos asheet.jpg, a0.jpg and c1.jpg show white facemasks. Was #808286."
+Edward Waters,sleeve_stripe,shoulder,[shoulder] Research: 'orange and white shoulder stripes'; photos edward-waters\sheet.jpg and b1.jpg show a band over the shoulder pad. Was outlined.
+Edward Waters,away_sleeve_1,#E66E1E,[shoulder] Research: away 'purple/orange shoulder stripes'; photo b1.jpg shows orange and purple bands; orange-purple-orange is the closest reading. Was #6B286E.
+Edward Waters,helmet_logo,,"[helmet] Photos sheet.jpg (6 and 7 on the helmet side) and b1.jpg (45): the side of the helmet carries the player number, not a logo. Painted file was the tiger head."
+Edward Waters,helmet_stripe_1,#F26522,[helmet] Research: 'purple with orange centre stripe (most common)'; photo sheet.jpg confirms. Was #FFFFFF.
+Edward Waters,number_style,squared,"[number] Photo sheet.jpg: angular modern numerals with slanted cuts and an outline, 14Forever Oklahoma State sheet. Was block-outline."
+Edward Waters,away_num_fill,#F26522,[number] Research: away 'orange numbers with purple outline'; photo b1.jpg confirms. Was #6B286E.
+Edward Waters,away_num_outline,#6B286E,[number] Research: away 'orange numbers with purple outline'; photo b1.jpg confirms. Was #F26522.
+Johnson C. Smith,sleeve_stripe,none,"[shoulder] Research trim: 'plain, white underarm panel'; photos\johnson-c-smith\big.jpg shows a plain navy jersey with no stripes. Was outlined."
+Johnson C. Smith,facemask,#041C2C,[helmet] photos\johnson-c-smith\big.jpg and sheet.jpg show a navy facemask. Was grey #808286.
+Kentucky State,helmet_logo,text:K,[helmet] Research: 'gold K letter mark with white edge (not the horse-head primary logo)'; crop of photos\kentucky-state\p5.jpg shows a block K on the side. Was kentucky-state.png (horse head).
+Kentucky State,facemask,#046A38,[helmet] photos\kentucky-state\big.jpg shows dark green facemasks. Was grey #808286.
+Kentucky State,pants_stripe,single,[pants] photos\kentucky-state\big.jpg (home) and p1.jpg (away): white pants with a wide green side panel hip to knee. Was none.
+Kentucky State,pants_home_stripe_1,#046A38,[pants] photos\kentucky-state\big.jpg: green side panel on the white home pants. Was empty.
+Kentucky State,pants_away_stripe_1,#046A38,[pants] photos\kentucky-state\p1.jpg: same green side panel on the white pants worn with the white jersey. Was empty.
+Kutztown,sleeve_stripe,shoulder,[shoulder] Research: 'double gold shoulder stripes (maroon on away)'; photos\kutztown\c1.jpg.full.jpg and c3.jpg.full.jpg show two stripes over the shoulder pad beside the collar. Was outlined (sleeve band).
+Kutztown,away_sleeve_2,#FFFFFF,[shoulder] Crop of photos\kutztown\a2.jpg: two maroon stripes with the white jersey between them. Was #B6A268.
+Kutztown,facemask,#701931,[helmet] photos\kutztown\c1.jpg.full.jpg and c3.jpg.full.jpg show a maroon facemask. Was grey #808286.
+Kutztown,pants_stripe,triple,[pants] Crop of photos\kutztown\a2.jpg: white pants with two maroon lines and gold between (research: 'white pants with maroon/gold double stripe'). Was double.
+Kutztown,pants_away_stripe_1,#701931,[pants] Crop of photos\kutztown\a2.jpg: outer lines on the white pants are maroon. Was #B6A268.
+Kutztown,pants_away_stripe_2,#B6A268,[pants] Crop of photos\kutztown\a2.jpg: gold between the two maroon lines. Was #701931.
+Lake Erie,sleeve_stripe,shoulder,[shoulder] Research: 'green/white double shoulder stripes'; photos\lake-erie\l3big.jpg shows black-white-black stripes over the shoulder pad beside the collar. Was outlined (sleeve band). Home colours in the pending overrides (black/white) already fit.
+Lake Erie,helmet_logo,,"[helmet] photos\lake-erie\sheet2.jpg and l1big.jpg show the player number on the helmet side, l3big.jpg a blank side; research: 'side decal not visible'. Was lake-erie.png (tornado + STORM wordmark)."
+Lake Erie,facemask,#1D3C34,[helmet] photos\lake-erie\sheet2.jpg and l3big.jpg show a dark green facemask. Was grey #808286.
+Lenoir-Rhyne,sleeve_stripe,shoulder,[shoulder] Research: 'red and black shoulder stripes'; photos\lenoir-rhyne\full1031.jpg shows a three-band stripe looping over the shoulder front to back. Was single (sleeve band).
+Lenoir-Rhyne,home_sleeve_1,#FFFFFF,[shoulder] https://lrbears.com/images/2026/9/19/DSC01871.jpg: black home jersey with white-red-white shoulder stripes. Was #A31F34.
+Lenoir-Rhyne,home_sleeve_2,#A31F34,[shoulder] https://lrbears.com/images/2026/9/19/DSC01871.jpg: red middle band between the white ones. Was #FFFFFF.
+Lenoir-Rhyne,away_sleeve_1,#A31F34,[shoulder] photos\lenoir-rhyne\full1031.jpg: white jersey with red-black-red stripes. Was #000000.
+Lenoir-Rhyne,away_sleeve_2,#000000,[shoulder] photos\lenoir-rhyne\full1031.jpg: black middle band between the red ones. Was #FFFFFF.
+Lenoir-Rhyne,facemask,#000000,[helmet] photos\lenoir-rhyne\full1031.jpg shows black facemasks on the red helmet. Was grey #808286.
+Lenoir-Rhyne,pants_stripe,triple,[pants] photos\lenoir-rhyne\full1031.jpg: black pants with white-red-white side stripe (research: 'black pants with red/white stripes'). Was double.
+Lenoir-Rhyne,pants_home_stripe_1,#FFFFFF,[pants] photos\lenoir-rhyne\full1031.jpg and https://lrbears.com/images/2026/9/19/DSC01871.jpg: outer lines white. Was #A31F34.
+Lenoir-Rhyne,pants_home_stripe_2,#A31F34,[pants] Same photos: centre line red. Was #FFFFFF.
+Lenoir-Rhyne,pants_away_stripe_1,#FFFFFF,[pants] photos\lenoir-rhyne\full1031.jpg: outer lines white on the black away pants. Was #A31F34.
+Lenoir-Rhyne,pants_away_stripe_2,#A31F34,[pants] photos\lenoir-rhyne\full1031.jpg: centre line red. Was #FFFFFF.
+Lenoir-Rhyne,away_num_fill,#A31F34,"[number] Research: 'white jersey, LENOIR-RHYNE in red, red numbers with black edge'; confirmed in photos\lenoir-rhyne\full1031.jpg. Was #000000."
+Lenoir-Rhyne,away_num_outline,#000000,[number] Research: 'red numbers with black edge'; photos\lenoir-rhyne\full1031.jpg. Was empty.
+Lock Haven,sleeve_stripe,none,"[shoulder] Research: 'white sleeves/shoulder caps'; photos\lock-haven\c1.jpg and c2.jpg show whole contrast sleeves and no stripes, which the generator cannot draw. Was outlined."
+Lock Haven,facemask,#8D1231,[helmet] photos\lock-haven\c2.jpg and c1.jpg show a crimson facemask. Was grey #808286.
+Lock Haven,number_style,nike-round,"[number] photos\lock-haven\c1.jpg and c2.jpg: Nike rounded modern digits with outline, 14Forever Miami sheet. Was block."
+Mars Hill,sleeve_stripe,triple,[shoulder] https://lrbears.com/images/2026/9/19/DSC01871.jpg: white away jersey with royal bands round the sleeve. Was none.
+Mars Hill,away_sleeve_1,#1D4FA0,[shoulder] Same photo: royal sleeve bands on the white jersey. Was empty.
+Mars Hill,away_sleeve_2,#1D4FA0,[shoulder] Same photo: all bands are royal. Was empty.
+Mars Hill,alt_sleeve_1,#FFC72C,[shoulder] photos\mars-hill\nb_crop.jpg: the gold jersey is plain (research trim 'plain'); stripe hidden with the jersey's own colour.
+Mars Hill,helmet_stripe_1,#FFFFFF,[helmet] Research: 'gold-white-gold centre stripe'; photos\mars-hill\nb_crop.jpg shows a white centre stripe flanked by gold. Was #90754D.
+Mars Hill,facemask,#FFC72C,[helmet] photos\mars-hill\nb_crop.jpg and https://lrbears.com/images/2026/9/19/DSC01871.jpg show gold facemasks. Was grey #808286.
+Mars Hill,away_num_fill,#1D4FA0,[number] https://lrbears.com/images/2026/9/19/DSC01871.jpg: royal numbers on the white jersey (research: on-field blue is a true royal ~#1D4FA0). Was #002D72.
+Mars Hill,away_num_outline,#FFC72C,[number] Same photo: the royal number has a gold edge. Was empty.
+Mary,sleeve_stripe,none,"[shoulder] Research: 'grey sublimated-pattern shoulder yokes'; photos\mary\crop_home.jpg and crop_away.jpg show patterned sleeve caps and no stripes, which the generator cannot draw. Was outlined."
+Mary,facemask,#FFFFFF,[helmet] photos\mary\crop_home.jpg and crop_away.jpg show white facemasks. Was grey #808286.
+McKendree,sleeve_stripe,ohio,[shoulder] Research: 'white/purple shoulder stripes'; photos\mckendree\sheet2.jpg shows three bands round the sleeve cap. Was outlined.
+McKendree,home_sleeve_2,#52247F,"[shoulder] photos\mckendree\a_big.jpg and c_big.jpg: white band(s) on the purple sleeve; middle band set to the body colour. Was #52247F already for the edge of 'outlined'; with ohio the middle band stays purple (no change in value, listed for clarity)."
+McKendree,helmet_logo,,[helmet] photos\mckendree\a_big.jpg and d_big.jpg show plain gold helmet sides with no decal; research: 'side decal not clearly visible'. Was mckendree.png (McKENDREE BEARCATS wordmark logo).
+McKendree,facemask,#52247F,[helmet] photos\mckendree\a_big.jpg shows purple facemasks. Was grey #808286.
+McKendree,pants_home_stripe_1,#52247F,[pants] photos\mckendree\c_big.jpg: purple home pants are plain; stripe hidden with the pants' own colour. Was #C2A204.
+McKendree,pants_away_stripe_1,#52247F,[pants] Research: 'white pants with wide purple side panel'; confirmed in photos\mckendree\sheet2.jpg. Was #C2A204.
+Michigan Tech,away_sleeve_1,#FFCD00,[shoulder] photos\michigan-tech\sheet.jpg (white jersey at Ferris): sleeve band is gold-black-gold. Was #010101.
+Michigan Tech,away_sleeve_2,#010101,[shoulder] Same photo: black middle band. Was #FFCD00.
+Michigan Tech,helmet_stripe_1,#FFFFFF,[helmet] Research: 'gold-white-gold centre stripe'; photos\michigan-tech\d_big.jpg shows a white centre stripe flanked by gold. Was #FFCD00.
+Michigan Tech,facemask,#010101,[helmet] photos\michigan-tech\d_big.jpg shows black facemasks. Was grey #808286.
+Midwestern State,sleeve_stripe,ohio,"[shoulder] Research: 'gold-white-gold shoulder stripes' (home), 'gold-maroon-gold' (away); photos\midwestern-state\big1.jpg and big2.jpg show a three-band stripe round the sleeve cap. Was single. Home colours 1=#EAAC00 2=#FFFFFF already fit."
+Midwestern State,away_sleeve_1,#EAAC00,[shoulder] photos\midwestern-state\big2.jpg: away band is gold-maroon-gold. Was #840028.
+Midwestern State,away_sleeve_2,#840028,[shoulder] Same photo: maroon middle band. Was #EAAC00.
+Midwestern State,helmet_stripe_2,#EAAC00,[helmet] Research: 'maroon centre stripe flanked by gold stripes'; confirmed in photos\midwestern-state\big2.jpg. Was #FFFFFF.
+Midwestern State,away_num_outline,#EAAC00,[number] photos\midwestern-state\big2.jpg: maroon away numbers with a gold outline. Was empty.
+Minnesota Duluth,facemask,#FFFFFF,[helmet] photos\minnesota-duluth\crop_away.jpg and sheet0.jpg show white facemasks. Was grey #808286.
+Minnesota State,facemask,#49306E,[helmet] photos\minnesota-state\osheet.jpg and crop_nsu.jpg show dark purple facemasks on the white helmet. Was grey #808286.
+Minnesota State,pants_stripe,outlined,[pants] Research: 'white pants with wide purple-gold-purple side stripe'; photos\minnesota-state\crop_nsu.jpg and osheet.jpg show a wide purple stripe with gold beside it. Was single (gold only).
+Minnesota State,pants_home_stripe_1,#49306E,[pants] Same photos: the main stripe on the white pants is purple. Was #FEBD11.
+Minnesota State,pants_home_stripe_2,#FEBD11,[pants] Same photos: gold beside the purple. Was #49306E.
+Minnesota State,pants_away_stripe_1,#49306E,"[pants] photos\minnesota-state\crop_msum.jpg: purple away pants have only a gold slash at the knee, no side stripe; hidden with the pants' own colour. Was #FEBD11."
+Minnesota State-Moorhead,home_sleeve_2,#000000,[shoulder] Research: 'white/black shoulder stripe band'; photos\minnesota-state-moorhead\crop_home.jpg shows a white band edged black. Was #C8102E.
+Minnesota State-Moorhead,facemask,#C8102E,[helmet] photos\minnesota-state-moorhead\crop_home.jpg shows red facemasks on the white helmet. Was grey #808286.
+Minnesota State-Moorhead,home_num_outline,#000000,[number] photos\minnesota-state-moorhead\crop_home.jpg: white numbers with a thin black outline. Was empty.
+Minot State,sleeve_stripe,none,[shoulder] Research trim: 'plain (no stripes); white undershirt sleeves'; photos\minot-state\crop2.jpg shows a plain red jersey. Was single.
+Minot State,helmet_stripe_1,#FFFFFF,[helmet] Research: 'plain red shell with wide white center stripe'; photos\minot-state\crop2.jpg. Was green #046A38.
+Minot State,facemask,#FFFFFF,[helmet] photos\minot-state\crop2.jpg shows white facemasks. Was grey #808286.
+Missouri Southern,sleeve_stripe,ohio,[shoulder] Research: 'gold and green striped shoulders/sleeve caps'; https://mssulions.com/images/2026/11/7/Isaiah_Green_MSSU_FOOTBALL_UCO_BANNER_2026.jpg and https://gogriffons.com/images/2026/10/24/DSC04538.jpg show bands round the sleeve cap. Was single. Away colours 1=#006937 2=#F6CE3D already fit (green-gold-green).
+Missouri Southern,home_sleeve_2,#006937,[shoulder] https://mssulions.com/images/2026/11/7/Isaiah_Green_MSSU_FOOTBALL_UCO_BANNER_2026.jpg: gold bands with green between on the green jersey. Was #FFFFFF.
+Missouri Southern,facemask,#006937,[helmet] Same photo and https://gogriffons.com/images/2026/10/24/DSC04538.jpg show green facemasks on the gold helmet. Was grey #808286.
+Missouri Southern,away_num_outline,#F6CE3D,[number] Research: 'green numbers (gold edge visible on some numbers)'; https://gogriffons.com/images/2026/10/24/DSC04538.jpg shows a thin light edge on the green 39. Was empty.
+Missouri Western,facemask,#000000,[helmet] photos\missouri-western\sheet.jpg (11/14 home and 10/17 away) shows black facemasks; a few white ones on 10/24. Was grey #808286.
+Nebraska-Kearney,sleeve_stripe,none,[shoulder] photos\nebraska-kearney\sheet.jpg: royal home jersey is plain with no stripes; research away trim is a 'gold shoulder yoke' the generator cannot draw. Was outlined.
+Nebraska-Kearney,facemask,#FFFFFF,[helmet] photos\nebraska-kearney\sheet.jpg shows white facemasks on the royal helmet. Was grey #808286.
+Valdosta State,facemask,#000000,[helmet] photos/valdosta-state/m1.jpg and photos/west-alabama/c3.jpg show a black facemask; was grey #808286
+Valdosta State,away_num_fill,#000000,"[number] research: 'white jersey, black numbers with red outline'; photos/west-alabama/c3.jpg shows a dark number on the white jersey; was #C8102E"
+Virginia State,sleeve_stripe,shoulder,[shoulder] photos/virginia-state/x_55491721157_9e3a6d0bb2_o.jpg and x_55553671680_1a8e4ecb70_o.jpg: stripes run over the shoulder beside the collar; research 'orange and white shoulder stripes'; was outlined. Home colours orange/white already right
+Virginia State,away_sleeve_2,#E35205,[shoulder] photos/virginia-state/x_55553671680_1a8e4ecb70_o.jpg: away block is royal-orange-royal; was #101010
+Virginia State,helmet_logo,,"[helmet] research: 'white wordmark ... and white numbers; no mascot decal seen'; photos/virginia-state/x_55491721157_9e3a6d0bb2_o.jpg shows a player number on the side; painted file is the Trojan head, not worn"
+Virginia State,facemask,#FFFFFF,[helmet] photos/virginia-state/x_55491721157_9e3a6d0bb2_o.jpg and zoom.jpg show white facemasks; was grey #808286
+Virginia Union,sleeve_stripe,shoulder,[shoulder] photos/virginia-union/zoom.jpg (#18 away): red-grey-red block on top of the shoulder; research 'grey/red shoulder stripes'; was single. Away colours #B5202E/#A7A8AA already right
+Virginia Union,home_sleeve_1,#B5202E,"[shoulder] photos/virginia-union/p1.jpg and zoom.jpg: red home jersey shows no contrasting shoulder stripe, so the block is hidden with the jersey colour; was #A7A8AA"
+Virginia Union,facemask,#FFFFFF,[helmet] photos/virginia-union/p1.jpg shows a white facemask on the grey helmet; was grey #808286
+Walsh,sleeve_stripe,ohio,"[shoulder] https://athletics.walsh.edu/images/2026/10/11/004A2633.jpg and https://ohiodominicanpanthers.com/images/2026/11/1/DS3A5613.jpg: several bands round the sleeve end (gold-maroon-gold home, maroon-gold-maroon away); was outlined"
+Walsh,alt_sleeve_1,#6D0020,"[shoulder] photos/walsh/sheet.jpg (#9, cream alternate): maroon bands round the sleeve end"
+Walsh,alt_sleeve_2,#BE9B60,"[shoulder] photos/walsh/sheet.jpg (#9, cream alternate): jersey colour between the maroon bands"
+Walsh,facemask,#6D0020,[helmet] photos/walsh/w3big.jpg shows maroon facemasks; was grey #808286
+Washburn,facemask,#002E5E,[helmet] photos/washburn/sheet.jpg and sheet2.jpg show navy/dark facemasks on the navy helmet; was grey #808286
+Wayne State (NE),facemask,#010101,[helmet] photos/wayne-state-ne/crop_home.jpg shows black facemasks on the black helmet; was grey #808286
+West Alabama,sleeve_stripe,triple,[shoulder] photos/west-alabama/c3.jpg and m1.jpg: three separate one-colour bands on the sleeve cap; research 'white triple stripes on home; red on away'; was ohio
+West Alabama,facemask,#FFFFFF,[helmet] photos/west-alabama/c3.jpg shows a white facemask on the red helmet; was grey #808286
+West Chester,sleeve_stripe,shoulder,"[shoulder] photos/west-chester/asheet.jpg: stripes run over the shoulder beside the collar (gold-white-gold home, purple-gold-purple away); research 'gold and white shoulder stripes'; was outlined. Colours already right"
+West Chester,facemask,#512D6D,[helmet] photos/west-chester/asheet.jpg shows purple facemasks; was grey #808286
+West Chester,pants_stripe,triple,"[pants] photos/west-chester/asheet.jpg: gold pants purple-white-purple, purple pants gold-white-gold; research 'purple pants with gold/white stripes'; was double. Colours already right"
+West Chester,away_num_outline,#FFC72C,[number] research: 'purple numbers with gold outline'; photos/west-chester/asheet.jpg agrees; was empty
+West Liberty,sleeve_stripe,outlined,"[shoulder] photos/west-liberty/crop.jpg and s1_2.jpg: one wide gold band round the sleeve cap, edged black on the white jersey; was single"
+West Liberty,away_sleeve_1,#FFCD33,[shoulder] photos/west-liberty/s1_2.jpg: the away band is gold; research 'gold-black on white away'; was #010101
+West Liberty,away_sleeve_2,#010101,[shoulder] photos/west-liberty/s1_2.jpg: thin black lines edge the gold band; was #FFCD33
+West Liberty,facemask,#010101,[helmet] photos/west-liberty/crop.jpg shows black facemasks; was grey #808286
+West Liberty,away_num_outline,#FFCD33,"[number] research: 'white jersey, black numbers with gold outline'; photos/west-liberty/crop.jpg agrees; was empty"
+West Texas A&M,sleeve_stripe,none,"[shoulder] photos/west-texas-a-m/crop1.png and big2.jpg: no sleeve stripes; the only trim is a short maroon bar on the front of the shoulder of the white jersey (research 'maroon shoulder bars'), which cannot be drawn; was single"
+West Texas A&M,helmet_logo,text:WT,"[helmet] research: 'white WT letter mark'; photos/west-texas-a-m/crop1.png and big2.jpg show a white WT; the painted file is a maroon WT, invisible on the maroon shell"
+West Texas A&M,facemask,#FFFFFF,[helmet] photos/west-texas-a-m/crop1.png and big2.jpg show white facemasks; was grey #808286
+Western Colorado,home_sleeve_1,#FFFFFF,[shoulder] research: 'white shoulder stripe'; photos/western-colorado/crop1.png and big1.jpg show a white band on the red jersey; was slate #6F737A
+Western Colorado,pants_stripe,single,[pants] photos/western-colorado/big1.jpg: red home pants have a full-length white side stripe; was none
+Western Colorado,pants_away_stripe_1,#FFFFFF,"[pants] photos/western-colorado/crop2.png: white away pants are plain, so the stripe is hidden with the pants colour"
+Western Oregon,sleeve_stripe,shoulder,[shoulder] photos/western-oregon/a.jpg and c.jpg: the black jersey has red bars on top of the shoulder running front to back; research 'red shoulder stripes'; was single
+Western Oregon,away_sleeve_1,#FFFFFF,"[shoulder] photos/western-oregon/sheet.png (white jerseys): no shoulder stripes, so hidden with the jersey colour; was #000000"
+Western Oregon,helmet_logo,text:W,[helmet] research: 'red W letter mark (Wolves W with white edge)'; photos/western-oregon/a.jpg and sheet.png show a red W; the painted file is the WOLVES wolf-head shield
+Western Oregon,facemask,#000000,[helmet] photos/western-oregon/a.jpg and c.jpg show black facemasks on the black helmet; was grey #808286
+Western Oregon,pants_away_stripe_1,#FFFFFF,"[pants] research: 'white pants with WOLVES wordmark down the leg'; photos/western-oregon/sheet.png shows no stripe, so hidden with the pants colour; was #000000"
+Wheeling,sleeve_stripe,none,"[shoulder] photos/wheeling/crop.jpg and s1_3.jpg: solid black sleeves and side panels, no stripes; research 'black side panels/sleeves'; was outlined"
+Wheeling,facemask,#FFFFFF,[helmet] photos/wheeling/crop.jpg shows white facemasks; was grey #808286
+Wheeling,pants_home_stripe_1,#000000,"[pants] photos/wheeling/s1_3.jpg: red pants with a black side stripe; research says gold 'only appears in the logo beak, not the uniform'; was #FCBF17"
+Wheeling,pants_away_stripe_1,#C8102E,[pants] research: 'black pants with a red side stripe'; photos/wheeling/crop.jpg shows red on the black pants; was #FCBF17
+Wheeling,number_style,squared,[number] photos/wheeling/crop.jpg: squared angular custom numbers matching the CARDINALS wordmark; 14Forever Oklahoma State sheet; was block
+Wheeling,away_num_fill,#000000,"[number] research: 'white jersey, black/red WHEELING wordmark, dark numbers'; photos/wheeling/crop.jpg shows a black number with red edge; was #C8102E"
+Wheeling,away_num_outline,#C8102E,[number] photos/wheeling/crop.jpg: red edge on the dark away number; was empty
+William Jewell,sleeve_stripe,ohio,"[shoulder] photos/william-jewell/a.jpg and b.jpg: three-part bands round the sleeve (white-red-white on red, red-white-red on black); research 'red/black sleeve stripes'; was single"
+William Jewell,home_sleeve_1,#FFFFFF,[shoulder] photos/william-jewell/a.jpg and c.jpg: white bands on the red home sleeve; was #000000
+William Jewell,alt_sleeve_1,#E4002B,[shoulder] photos/william-jewell/b.jpg: black alternate has red-white-red sleeve bands
+William Jewell,alt_sleeve_2,#FFFFFF,[shoulder] photos/william-jewell/b.jpg: white centre band on the black alternate
+William Jewell,facemask,#E4002B,"[helmet] photos/william-jewell/a.jpg, b.jpg and c.jpg show red facemasks on the white helmet; was grey #808286"
+William Jewell,pants_stripe,triple,[pants] photos/william-jewell/b.jpg: black pants with a red-white-red side stripe; a.jpg: white pants with two red lines; was single
+William Jewell,pants_home_stripe_1,#E4002B,[pants] photos/william-jewell/a.jpg: red stripe lines on the white pants; was #000000
+William Jewell,pants_home_stripe_2,#FFFFFF,"[pants] photos/william-jewell/a.jpg: reads as two red lines on white; centre colour not resolved, pants colour used; was #E4002B"
+William Jewell,pants_away_stripe_2,#FFFFFF,"[pants] photos/william-jewell/b.jpg: white centre line between the red lines on the black pants; already #FFFFFF, given because triple makes it visible"
+Wingate,sleeve_stripe,shoulder,"[shoulder] photos/wingate/10_10_Wingate_vs._Tusculum.jpg and full1003.jpg: one stripe from the collar across the top of the shoulder, nothing round the sleeve; research 'vegas-gold shoulder stripes'; was single. Closest reading of a one-colour diagonal yoke stripe"
+Wingate,helmet_logo,text:W,[helmet] research: 'vegas-gold block W with white/navy edge ... different from the bulldog-head primary logo'; photos/wingate/crop_helm.jpg shows the gold W; the painted file is the bulldog head
+Wingate,helmet_stripe,double,[helmet] photos/wingate/10_10_Wingate_vs._Tusculum.jpg and crop_helm.jpg: two gold stripes with navy shell colour between; was single. Colour 1 #C5B783 already right
+Wingate,facemask,#041E42,[helmet] photos/wingate/crop_helm.jpg and 10_10_Wingate_vs._Tusculum.jpg show dark navy facemasks; was grey #808286
+Wingate,pants_stripe,none,"[pants] photos/wingate/full1003.jpg and 10_10_Wingate_vs._Tusculum.jpg: navy pants carry only a short gold slash at the thigh/knee, not a full-length side stripe; was single"
+Winona State,sleeve_stripe,ohio,"[shoulder] photos/winona-state/crop_home.jpg and crop_away.jpg: two bands round the sleeve cap (white-purple-white home, purple-white-purple away); research 'double shoulder stripes'; was outlined. Colours already right"
+Winona State,facemask,#000000,[helmet] photos/winona-state/crop_home.jpg shows black facemasks on the purple helmet; was grey #808286
+Winston-Salem State,away_sleeve_1,#FFFFFF,"[shoulder] photos/winston-salem-state/zoom.jpg: white away jersey has no stripes (ram patch only), so the band is hidden with the jersey colour; was #000000"
+Winston-Salem State,alt_sleeve_1,#C8102E,[shoulder] photos/winston-salem-state/zoom.jpg: black jersey has red marks on the shoulder cap; research 'red shoulder stripes'
+Winston-Salem State,helmet_stripe_1,#000000,[helmet] research: 'red with black centre stripe'; photos/winston-salem-state/zoom.jpg shows a black stripe; was #FFFFFF
+Winston-Salem State,facemask,#000000,[helmet] photos/winston-salem-state/zoom.jpg shows black facemasks on the red helmet; was grey #808286
+Winston-Salem State,away_num_fill,#C8102E,[number] research: 'white jersey ... red numbers with black outline'; photos/winston-salem-state/zoom.jpg agrees; was #000000
+West Virginia State,sleeve_stripe,shoulder,[shoulder] research 'two old-gold shoulder stripes (black stripes on the gold jersey)' and photo https://wvsuyellowjackets.com/images/2026/10/24/FB_10-24.jpg: stripes run over the shoulder pad beside the collar; mapper would make a sleeve band
+West Virginia State,home_sleeve_1,#CFAB2B,[shoulder] two old-gold stripes on the black jersey (same photo); outer bands gold
+West Virginia State,home_sleeve_2,#010101,[shoulder] black jersey shows between the two gold stripes (same photo)
+West Virginia State,away_sleeve_1,#010101,"[shoulder] two black stripes on the old-gold jersey, https://wvsuyellowjackets.com/images/2026/11/14/FB_Recap_HhVVs.jpg"
+West Virginia State,away_sleeve_2,#CFAB2B,[shoulder] gold jersey shows between the two black stripes (same photo)
+West Virginia State,facemask,#010101,[helmet] black facemask in https://wvsuyellowjackets.com/images/2026/10/24/FB_10-24.jpg and the 11/14 photo; mapper default is grey
+West Virginia State,helmet_stripe_1,#CFAB2B,"[helmet] research 'gold honeycomb-pattern centre stripe', seen in the 10/24 photo; stated so the single stripe is gold"
+West Virginia State,number_style,serif,[number] rounded classic figures with a serif-footed 4 in https://wvsuyellowjackets.com/images/2026/10/24/FB_10-24.jpg; 14Forever San Diego State sheet; research said block
+Missouri S&T,facemask,#154734,[helmet] dark green facemask on the gold helmet in https://minerathletics.com/images/2026/10/3/_31A6501.JPG; mapper default is grey
+Missouri S&T,pants_stripe,none,"[pants] research 'pants_stripe other = no stripe, green MINERS lettering down the leg', seen in https://minerathletics.com/images/2026/10/21/ajb_photo_72.jpg; 'other' would be guessed"
+Arkansas-Monticello,sleeve_stripe,shoulder,[shoulder] research 'black and white shoulder stripes'; photo https://uamsports.com/images/2026/10/30/AL8A0044.jpg shows a white-black-white block over each shoulder cap; mapper would make a sleeve band
+Arkansas-Monticello,home_sleeve_1,#FFFFFF,[shoulder] outer bands white on the green jersey (same photo)
+Arkansas-Monticello,home_sleeve_2,#010101,[shoulder] middle band black on the green jersey (same photo)
+Arkansas-Monticello,away_sleeve_1,#FFFFFF,[shoulder] white camo jersey shows no shoulder stripe in https://uamsports.com/images/2026/9/20/IMG_8441.jpg; hidden by using the jersey's own white
+Arkansas-Monticello,alt_sleeve_1,#FFFFFF,[shoulder] black alternate has white-green-white shoulder bands in https://uamsports.com/images/2026/11/13/AL8A9507-2.jpg
+Arkansas-Monticello,alt_sleeve_2,#00AE6E,[shoulder] green middle band on the black alternate (same photo)
+Arkansas-Monticello,helmet_stripe,triple,[helmet] research 'wide green centre stripe edged black (helmet_stripe other)'; photos 10/30 and 11/13 show a green stripe flanked by two thin black stripes; 'other' would be guessed
+Arkansas-Monticello,helmet_stripe_1,#00AE6E,[helmet] centre stripe green (same photos)
+Arkansas-Monticello,helmet_stripe_2,#010101,[helmet] thin flanking stripes black (same photos)
+Arkansas-Monticello,facemask,#00AE6E,"[helmet] research 'green facemask', seen in https://uamsports.com/images/2026/10/30/AL8A0044.jpg; mapper default is grey"
+Arkansas-Monticello,away_num_outline,#010101,[number] green numbers with a dark outline on the white jersey in https://uamsports.com/images/2026/9/20/IMG_8441.jpg
+Southern Nazarene,sleeve_stripe,shoulder,[shoulder] research 'crimson and white shoulder stripes'; photos https://snuathletics.com/images/2026/10/24/Recap_vs_NWOSU_FB.jpg and the 11/14 road photo show a block over the shoulder cap; mapper would make a sleeve band
+Southern Nazarene,home_sleeve_1,#FFFFFF,[shoulder] grey jersey: white outer bands (10/24 photo)
+Southern Nazarene,home_sleeve_2,#841617,[shoulder] grey jersey: crimson middle band (10/24 photo)
+Southern Nazarene,away_sleeve_1,#76777A,"[shoulder] white jersey: thin grey edges on the crimson block, https://dxbhsrqyrr690.cloudfront.net/sidearm.nextgen.sites/okbu.sidearmsports.com/images/2026/11/14/7B7A2238.jpg"
+Southern Nazarene,away_sleeve_2,#841617,[shoulder] white jersey: wide crimson block (same photo)
+Southern Nazarene,helmet_stripe,triple,[helmet] https://snuathletics.com/images/2026/11/18/633A6698.JPG shows a crimson centre stripe flanked by two grey stripes; research said double crimson
+Southern Nazarene,helmet_stripe_1,#841617,[helmet] centre stripe crimson (same photo)
+Southern Nazarene,helmet_stripe_2,#76777A,[helmet] flanking stripes grey (same photo)
+Southern Nazarene,facemask,#FFFFFF,[helmet] white facemask in the 11/18 and 11/14 photos; mapper default is grey
+Southern Nazarene,pants_stripe,outlined,[pants] research 'pants_stripe other = crimson-white-crimson side stripe'; photos show a crimson stripe with light edges on both pants; 'other' would be guessed
+Southern Nazarene,pants_home_stripe_1,#841617,[pants] grey pants: crimson stripe (11/18 photo)
+Southern Nazarene,pants_home_stripe_2,#FFFFFF,[pants] grey pants: white edges on the crimson stripe (11/18 photo)
+Southern Nazarene,pants_away_stripe_1,#841617,[pants] white pants: crimson stripe (11/14 road photo); its fine white centre line cannot be drawn
+Southern Nazarene,pants_away_stripe_2,#76777A,[pants] white pants: thin grey edges (11/14 road photo)
+Southern Nazarene,number_style,squared,[number] Under Armour angular notched figures in https://snuathletics.com/images/2026/11/18/633A6698.JPG; 14Forever Oklahoma State sheet; research said block-outline
+Southern Nazarene,away_num_fill,#841617,"[number] research 'white jersey, crimson numbers', seen in the 11/14 road photo; the mapper would copy the grey home jersey colour"
+Southern Nazarene,away_num_outline,#76777A,[number] grey outline on the crimson road numbers (11/14 road photo)
+UVA Wise,facemask,#D21414,"[helmet] research 'black shell, red facemask', seen in https://uvawisecavs.com/images/2026/10/31/Football-10.31-10.jpg; mapper default is grey"
+UVA Wise,away_num_outline,#000000,[number] red numbers with a thin black outline on the white jersey in https://uvawisecavs.com/images/2026/10/3/DSC03220.JPG
+New Mexico Highlands,facemask,#000000,[helmet] black facemasks on the purple helmets in https://nmhuathletics.com/images/2026/11/7/NMHU_Cowboys_Victory_Graphic.png; mapper default is grey
+New Mexico Highlands,helmet_logo,${ROSTER}/logos/helmet/new-mexico-highlands.png,"[helmet] research 'helmet decal is the HU monogram, not the H-with-arrows athletics logo ... saved as logos/helmet/new-mexico-highlands.png'; the 11/7 photo shows the white HU; the mark column names the primary logo file"
+Tuskegee,sleeve_stripe,shoulder,"[shoulder] research 'two crimson shoulder stripes on the white jersey', seen over the shoulder pad in https://goldentigersports.com/images/2026/10/18/IMG_4658.jpeg; mapper would make a sleeve band"
+Tuskegee,away_sleeve_1,#9D2235,[shoulder] two crimson stripes on the white jersey (same photo)
+Tuskegee,away_sleeve_2,#FFFFFF,[shoulder] white jersey shows between the two crimson stripes (same photo)
+Tuskegee,facemask,#9D2235,[helmet] crimson facemasks on the crimson helmets in https://goldentigersports.com/images/2026/10/18/IMG_4658.jpeg; mapper default is grey
+Tuskegee,away_num_outline,#F2BD2C,"[number] research 'crimson numbers edged gold' on the white jersey, seen in the 10/18 photo"
+Quincy,sleeve_stripe,shoulder,"[shoulder] photos https://quhawks.com/images/2026/11/14/_DSC7391__1_.jpg and https://quhawks.com/images/2026/11/20/70000634__1_.jpg: the three white stripes run over the shoulder beside the collar, not round the sleeve (research 'three white stripes on each sleeve')"
+Quincy,home_sleeve_1,#FFFFFF,"[shoulder] white stripes on the brown jersey (same photos); a-b-a gives two white stripes, closest reading of three"
+Quincy,home_sleeve_2,#591F00,[shoulder] brown jersey shows between the white stripes (same photos)
+Quincy,facemask,#FFFFFF,[helmet] white facemask in all three Quincy photos opened; mapper default is grey
+Quincy,helmet_stripe_1,#591F00,"[helmet] research 'single brown centre stripe', seen in the 11/14 and 11/20 photos; stated so the stripe is brown"
+Miles,sleeve_stripe,outlined,[shoulder] research 'gold and purple stripe blocks on the shoulders'; https://milesgoldenbears.com/images/2026/10/3/DSCF8193.jpg shows a gold band with a white band beside it across the sleeve cap of the purple jersey
+Miles,home_sleeve_1,#FFD700,[shoulder] gold band on the purple jersey (10/3 photo)
+Miles,home_sleeve_2,#FFFFFF,[shoulder] white band beside the gold on the purple jersey (10/3 and 9/14 photos)
+Miles,away_sleeve_1,#FFD700,[shoulder] research 'Away: white jersey ... gold/purple shoulder blocks' (white jersey not in the photos opened)
+Miles,helmet_stripe,double,[helmet] 10/3 photo shows two gold centre stripes with the purple shell between; research said single
+Miles,helmet_stripe_1,#FFD700,"[helmet] research 'gold centre stripe', seen in the 10/3 photo"
+Miles,facemask,#702082,[helmet] dark purple facemask in the 10/3 photo; mapper default is grey
+Miles,helmet_logo,,"[helmet] https://milesgoldenbears.com/images/2026/9/14/IMG_0805.JPG shows the player number (26) in gold on the helmet side, which the art cannot represent; the primary logo was only a default (research: decal unknown). Side not legible on 10/3"
+Miles,pants_stripe,outlined,"[pants] research 'pants_stripe other = purple and gold side stripe', seen on white pants in the 10/3 photo; order approximate; 'other' would be guessed"
+Miles,pants_home_stripe_1,#702082,[pants] purple in the side stripe of the white pants (10/3 photo)
+Miles,pants_home_stripe_2,#FFD700,[pants] gold in the side stripe of the white pants (10/3 photo)
+Miles,home_num_fill,#FFFFFF,[number] numbers 42 and 41 on the purple jersey are white with a gold outline in https://milesgoldenbears.com/images/2026/10/3/DSCF8193.jpg; research had gold fill
+Miles,home_num_outline,#FFD700,[number] gold outline on the white home numbers (same photo)
+West Virginia Wesleyan,facemask,#231F20,[helmet] black facemasks in https://wesleyanbobcats.com/images/2026/10/24/DSC08029.jpg; mapper default is grey
+West Virginia Wesleyan,helmet_stripe_1,#F05123,"[helmet] research 'single orange centre stripe', seen in the 10/24 photo; stated so the stripe is orange"
+West Virginia Wesleyan,pants_stripe,triple,[pants] research 'orange pants with a black/white side stripe ... white pants with orange stripes. pants_stripe other = multi-stripe'; photos 10/24 (home) and https://wvsuyellowjackets.com/images/2026/10/3/Amare_Ary.jpg (road); 'other' would be guessed
+West Virginia Wesleyan,pants_home_stripe_1,#231F20,[pants] orange pants: black outer lines (10/24 photo)
+West Virginia Wesleyan,pants_home_stripe_2,#FFFFFF,[pants] orange pants: white centre line (10/24 photo)
+West Virginia Wesleyan,pants_away_stripe_1,#F05123,[pants] white pants: two orange stripes (10/3 road photo)
+West Virginia Wesleyan,pants_away_stripe_2,#FFFFFF,[pants] white pants: white between the orange stripes (10/3 road photo)
+West Virginia Wesleyan,away_num_fill,#F05123,"[number] research 'white jersey, orange WESLEYAN and orange numbers', seen in https://wvsuyellowjackets.com/images/2026/10/31/FB_Team_ZSwdf.jpg; the mapper would copy the black home jersey colour"
+Southwest Minnesota State,sleeve_stripe,ohio,[shoulder] research 'plain home; brown and gold shoulder stripes on the white jersey'; https://smsumustangs.com/images/2026/11/11/Tackle.jpg shows brown-gold-brown bands round the upper sleeve of the white jersey
+Southwest Minnesota State,away_sleeve_1,#23150D,[shoulder] white jersey: brown outer bands (11/11 photo)
+Southwest Minnesota State,away_sleeve_2,#BCAA71,[shoulder] white jersey: gold middle band (11/11 photo)
+Southwest Minnesota State,home_sleeve_1,#23150D,[shoulder] brown home jersey is plain in https://smsumustangs.com/images/2026/10/3/1B5A6539-2.jpg; stripe hidden with the jersey's own colour
+Southwest Minnesota State,alt_sleeve_1,#BCAA71,[shoulder] gold alternate is plain in https://smsumustangs.com/images/2026/10/24/20261024_PB_AU_FB-23_2reln.jpg; stripe hidden with the jersey's own colour
+Southwest Minnesota State,facemask,#23150D,[helmet] dark brown facemask on the gold helmet in the 11/11 and 10/24 photos; mapper default is grey
+Southwest Minnesota State,away_num_outline,#BCAA71,[number] brown 49 with a gold outline on the white jersey in https://smsumustangs.com/images/2026/11/11/Tackle.jpg
+Elizabeth City State,sleeve_stripe,shoulder,[shoulder] research 'white shoulder stripes on the royal jersey; royal shoulder stripes on the white jersey'; photos https://ecsuvikings.com/images/2026/8/31/1H1A2627.JPG and https://ecsuvikings.com/images/2026/10/25/1H1A5391.jpg show loops over the shoulder; mapper would make a sleeve band
+Elizabeth City State,home_sleeve_1,#FFFFFF,"[shoulder] royal jersey: two white stripes (8/31 photo, #57)"
+Elizabeth City State,home_sleeve_2,#0039A6,[shoulder] royal jersey shows between the white stripes (8/31 photo)
+Elizabeth City State,away_sleeve_1,#0039A6,"[shoulder] white jersey: royal stripes (10/25 photo, #13)"
+Elizabeth City State,away_sleeve_2,#FFFFFF,[shoulder] white jersey shows between the royal stripes (10/25 photo)
+Elizabeth City State,helmet_stripe,none,"[helmet] no centre stripe on the white helmets of #19, #57 and #8 in https://ecsuvikings.com/images/2026/8/31/1H1A2627.JPG; research value 'unknown'"
+Elizabeth City State,facemask,#FFFFFF,[helmet] white facemasks in the 8/31 photo; mapper default is grey
+Elizabeth City State,pants_stripe,triple,[pants] research 'royal pants with white side stripes ... white pants with royal stripes. pants_stripe other = multi-stripe'; seen in the 8/31 and 10/25 photos; 'other' would be guessed
+Elizabeth City State,pants_home_stripe_1,#FFFFFF,[pants] royal pants: two white lines (8/31 photo)
+Elizabeth City State,pants_home_stripe_2,#0039A6,[pants] royal pants: royal between the white lines (8/31 photo)
+Elizabeth City State,pants_away_stripe_1,#0039A6,"[pants] white pants: royal outer lines (10/25 photo, #13)"
+Elizabeth City State,pants_away_stripe_2,#000000,"[pants] white pants: black centre line (10/25 photo, #13)"
+# 2026-12-06 merge160: photo-backed accuracy rows of the 22 expansion-160 teams (research/expansion-160/accuracy-overrides-proposal.csv)
+Adams State,sleeve_stripe,shoulder,[shoulder] team photo https://asugrizzlies.com/images/2026/8/10/Straight_Face.jpg and https://asugrizzlies.com/images/2026/11/7/IMG_1701.jpg: two black stripes with white between run over each shoulder pad beside the collar on the green jersey; mapper would make a sleeve band
+Adams State,home_sleeve_1,#010101,[shoulder] black outer stripes on the green jersey (same photos)
+Adams State,home_sleeve_2,#FFFFFF,[shoulder] white between the two black stripes (same photos)
+Adams State,away_sleeve_1,#007A53,"[shoulder] green outer stripes on the white jersey, team photo and https://asugrizzlies.com/images/2026/9/12/JA_BHSU_FB_vs_Adams_State_9.12.26-6_rW4xl.jpg"
+Adams State,away_sleeve_2,#010101,[shoulder] black between the green stripes on the white jersey (team photo)
+Adams State,alt_sleeve_1,#007A53,"[shoulder] green outer stripes over the shoulder of the black alternate, https://asugrizzlies.com/images/2026/10/17/Football_Sideline_Huddle_with_Grizzlies.png"
+Adams State,alt_sleeve_2,#FFFFFF,[shoulder] white between the green stripes on the black alternate (same photo)
+Adams State,helmet_stripe,outlined,[helmet] https://asugrizzlies.com/images/2026/11/7/IMG_1701.jpg: one black centre stripe with a white stripe each side on the green shell
+Adams State,helmet_stripe_1,#010101,[helmet] black band of the centre stripe (same photo)
+Adams State,helmet_stripe_2,#FFFFFF,[helmet] white edges of the centre stripe (same photo)
+Adams State,facemask,#010101,[helmet] black facemasks in https://asugrizzlies.com/images/2026/10/17/Football_Sideline_Huddle_with_Grizzlies.png and the 11/7 photo; mapper default is grey
+Adams State,pants_stripe,outlined,[pants] green pants: white stripe edged black in https://asugrizzlies.com/images/2026/11/7/IMG_1701.jpg and https://asugrizzlies.com/images/2026/9/12/JA_BHSU_FB_vs_Adams_State_9.12.26-6_rW4xl.jpg
+Adams State,pants_home_stripe_1,#FFFFFF,[pants] white band on the green pants (11/7 photo)
+Adams State,pants_home_stripe_2,#010101,[pants] black edges of the white band (11/7 photo)
+Adams State,pants_away_stripe_1,#FFFFFF,[pants] same green pants on the road at Black Hills State (9/12 photo)
+Adams State,pants_away_stripe_2,#010101,[pants] black edges (9/12 photo)
+Adams State,helmet_logo,text:A,"[helmet] https://asugrizzlies.com/images/2026/11/7/IMG_1701.jpg: white upright block A edged black on the green shell; research mark column falls back to the paw-U primary logo, which is not worn. Block-font approximation"
+Adams State,helmet_logo_color,#FFFFFF,[helmet] white A (same photo). Goes with text:A
+Adams State,helmet_logo_outline,#010101,[helmet] black edge round the white A (same photo)
+Allen,sleeve_stripe,ohio,[shoulder] https://auyellowjackets.com/images/2026/9/22/10.jpg and https://morehouseathletics.com/images/2026/11/1/Noah_Rhodes_at_Allen.jpg: two white stripes round each sleeve near the hem of the royal jersey
+Allen,home_sleeve_1,#FFFFFF,[shoulder] white stripes on the royal jersey (same photos)
+Allen,home_sleeve_2,#0033A0,[shoulder] royal jersey shows between the two white stripes (same photos)
+Allen,away_sleeve_1,#0033A0,[shoulder] https://clarkatlantasports.com/images/2026/10/24/IMG_7155.JPG: royal sleeve caps with white stripes on the white jersey; two royal bands is the closest reading
+Allen,away_sleeve_2,#FFFFFF,[shoulder] white between the royal bands (same photo)
+Allen,helmet_stripe,triple,[helmet] https://auyellowjackets.com/images/2026/11/2/Football_Swarm_vs._Morehouse.jpg and https://auyellowjackets.com/images/2026/8/31/DSC01418.JPG: gold-navy-gold centre stripe on the royal shell
+Allen,helmet_stripe_1,#0033A0,[helmet] navy centre stripe (same photos)
+Allen,helmet_stripe_2,#F5C400,[helmet] gold flanks (same photos)
+Allen,facemask,#FFFFFF,"[helmet] white facemasks in https://auyellowjackets.com/images/2026/8/31/DSC01418.JPG, https://auyellowjackets.com/images/2026/9/22/10.jpg and https://auyellowjackets.com/images/2026/11/2/Football_Swarm_vs._Morehouse.jpg; mapper default is grey"
+Allen,pants_stripe,triple,[pants] https://auyellowjackets.com/images/2026/9/22/10.jpg and https://golcdragons.com/images/2026/9/15/Allen_Game_Photo.jpg: royal pants with two white side stripes and royal between; 'double' would be guessed
+Allen,pants_home_stripe_1,#FFFFFF,[pants] white lines on the royal home pants (https://auyellowjackets.com/images/2026/9/22/10.jpg)
+Allen,pants_home_stripe_2,#0033A0,[pants] royal pants colour between the two white lines (same photo)
+Allen,pants_away_stripe_1,#FFFFFF,"[pants] same royal pants with white lines worn away (https://golcdragons.com/images/2026/9/15/Allen_Game_Photo.jpg, https://clarkatlantasports.com/images/2026/10/24/IMG_7155.JPG)"
+Allen,pants_away_stripe_2,#0033A0,[pants] royal between (same photos)
+Allen,home_num_fill,#FFFFFF,[number] https://morehouseathletics.com/images/2026/11/1/Noah_Rhodes_at_Allen.jpg #33 and https://auyellowjackets.com/images/2026/11/2/Football_Swarm_vs._Morehouse.jpg #50: white numbers with a gold outline on royal
+Allen,home_num_outline,#F5C400,[number] gold outline on the white home numbers (same photos)
+Allen,away_num_fill,#0033A0,[number] https://clarkatlantasports.com/images/2026/10/24/IMG_7155.JPG #93: royal numbers on the white jersey
+Barton,helmet_stripe,double,[helmet] https://bartonbulldogs.com/images/2026/11/7/GFR_5018.jpg and https://bartonbulldogs.com/images/2026/10/3/006A7252_10-3-26.jpg: two black centre stripes with a thin line of white shell between
+Barton,helmet_stripe_1,#010101,[helmet] the two centre stripes are black (same photos)
+Barton,facemask,#010101,[helmet] black facemasks in https://bartonbulldogs.com/images/2026/11/7/GFR_5018.jpg and https://bartonbulldogs.com/images/2026/10/24/006A2921_10-24-26.jpg; mapper default is grey
+Barton,pants_stripe,double,[pants] https://bartonbulldogs.com/images/2026/10/17/006A9792.jpg: white pants with two royal side stripes and white between; same pants with the royal jersey in https://bartonbulldogs.com/images/2026/9/12/091226FB.jpg
+Barton,pants_home_stripe_1,#003082,[pants] royal stripes on the white home pants (same photos)
+Barton,pants_home_stripe_2,#FFFFFF,[pants] white pants colour between the two royal stripes (same photos)
+Barton,pants_away_stripe_1,#010101,[pants] black away pants appear plain from hip to knee in https://bartonbulldogs.com/images/2026/9/19/Untitled_design.png; stripe hidden with the pants' own black rather than invented
+Barton,pants_away_stripe_2,#010101,[pants] same: black away pants plain (same photo)
+Barton,number_style,block-outline,[number] white numbers with a thin black edge on the royal jersey in https://bartonbulldogs.com/images/2026/11/7/GFR_5018.jpg and https://bartonbulldogs.com/images/2026/10/24/006A2921_10-24-26.jpg
+Barton,home_num_fill,#FFFFFF,[number] white numbers on royal (same photos)
+Barton,home_num_outline,#010101,[number] thin black edge on the white numbers (same photos)
+Barton,away_num_fill,#003082,[number] royal numbers on the white jersey in https://bartonbulldogs.com/images/2026/9/19/Untitled_design.png
+Barton,away_num_outline,#010101,[number] thin black edge on the royal away numbers (same photo)
+Barton,sleeve_stripe,none,"[shoulder] royal, white and black jerseys all have plain sleeves with TV numbers only (https://bartonbulldogs.com/images/2026/10/24/006A2921_10-24-26.jpg, https://bartonbulldogs.com/images/2026/9/19/Untitled_design.png, https://bartonbulldogs.com/images/2026/11/12/006A5774_9-26-26.jpg)"
+Bluefield State,helmet_logo,,"[helmet] https://gobstate.com/images/2026/11/18/74-DSC09435.jpg, https://gobstate.com/images/2026/11/18/75-DSC06646.jpg and https://gobstate.com/images/2026/9/8/68-DSC05097_7SRId.jpg show the right side of the gold helmet with no decal"
+Bluefield State,helmet_stripe,none,"[helmet] no centre stripe on the gold shell (https://gobstate.com/images/2026/9/8/99-DSC05238_lQxbs.jpg back view, https://gobstate.com/images/2026/11/18/74-DSC09435.jpg)"
+Bluefield State,facemask,#152C52,[helmet] dark navy facemasks in https://gobstate.com/images/2026/11/18/74-DSC09435.jpg and https://gobstate.com/images/2026/11/18/75-DSC06646.jpg (could be black); mapper default is grey
+Bluefield State,sleeve_stripe,none,"[shoulder] navy and white jerseys have plain sleeves with TV numbers and a dog-head logo only (https://gobstate.com/images/2026/11/18/75-DSC06646.jpg, https://gobstate.com/images/2026/9/8/99-DSC05238_lQxbs.jpg)"
+Bluefield State,pants_stripe,none,"[pants] vegas-gold pants plain on the side (https://gobstate.com/images/2026/11/18/75-DSC06646.jpg, https://gobstate.com/images/2026/9/8/99-DSC05238_lQxbs.jpg)"
+Bluefield State,number_style,block-outline,[number] gold numbers with a thin white edge on navy in https://gobstate.com/images/2026/11/18/75-DSC06646.jpg and https://gobstate.com/images/2026/10/9/48-AL_00364.jpg
+Bluefield State,home_num_fill,#CAAD81,[number] vegas-gold numbers on the navy jersey (same photos)
+Bluefield State,home_num_outline,#FFFFFF,[number] thin white edge on the gold numbers (same photos)
+Bluefield State,away_num_fill,#152C52,[number] navy numbers on the white jersey in https://gobstate.com/images/2026/9/8/99-DSC05238_lQxbs.jpg
+Bluefield State,away_num_outline,#152C52,[number] no visible edge on the navy away numbers (same photo); outline set to the fill colour
+Clark Atlanta,sleeve_stripe,shoulder,[shoulder] https://clarkatlantasports.com/images/2026/9/13/CSellers.jpg: black-white-black stripes run over the shoulder pad beside the collar on the red jersey; same placement on the white (https://clarkatlantasports.com/images/2026/9/5/LaborDayClassic.jpg) and black (https://clarkatlantasports.com/images/2026/9/22/TIAM9183.jpg) jerseys
+Clark Atlanta,home_sleeve_1,#010101,[shoulder] black outer stripes on the red jersey (same photo)
+Clark Atlanta,home_sleeve_2,#FFFFFF,[shoulder] white stripe between the two black ones (same photo)
+Clark Atlanta,away_sleeve_1,#C8102E,[shoulder] two red stripes on the white jersey (https://clarkatlantasports.com/images/2026/9/5/LaborDayClassic.jpg)
+Clark Atlanta,away_sleeve_2,#FFFFFF,[shoulder] white between the red stripes (same photo)
+Clark Atlanta,alt_sleeve_1,#C8102E,"[shoulder] red outer stripes on the black alternate (https://clarkatlantasports.com/images/2026/9/22/TIAM9183.jpg, https://clarkatlantasports.com/images/2026/10/18/TIAM3836.jpeg)"
+Clark Atlanta,alt_sleeve_2,#FFFFFF,[shoulder] white between the red stripes on the black alternate (same photos)
+Clark Atlanta,helmet_stripe,none,"[helmet] https://clarkatlantasports.com/images/2026/9/13/CSellers.jpg and https://clarkatlantasports.com/images/2026/9/22/TIAM9183.jpg: plain black shell, no centre stripe"
+Clark Atlanta,facemask,#010101,[helmet] black facemasks in https://clarkatlantasports.com/images/2026/9/13/CSellers.jpg and https://clarkatlantasports.com/images/2026/9/22/TIAM9183.jpg; mapper default is grey
+Clark Atlanta,home_num_fill,#010101,[number] https://clarkatlantasports.com/images/2026/9/13/CSellers.jpg: black numbers on the red jersey
+Clark Atlanta,home_num_outline,#FFFFFF,[number] white outline on the black home numbers (same photo)
+Clark Atlanta,away_num_fill,#C8102E,[number] https://clarkatlantasports.com/images/2026/9/5/LaborDayClassic.jpg: red numbers on the white jersey
+Clark Atlanta,away_num_outline,#010101,[number] thin black edge on the red away numbers (same photo)
+Eastern New Mexico,sleeve_stripe,ohio,[shoulder] https://goeasternathletics.com/images/2026/11/15/55628535990_c7aef276ea_k.jpg and https://goeasternathletics.com/images/2026/9/6/IMG_1660.JPG: two white stripes round the top of each sleeve of the green jersey; a-b-a with b = jersey colour gives two stripes
+Eastern New Mexico,home_sleeve_1,#FFFFFF,[shoulder] white stripes on the green jersey (same photos)
+Eastern New Mexico,home_sleeve_2,#046A38,[shoulder] green between the two white stripes (same photos)
+Eastern New Mexico,away_sleeve_1,#046A38,"[shoulder] two green stripes on the white jersey sleeves, https://goeasternathletics.com/images/2026/10/4/8X9A1028.jpg and https://goeasternathletics.com/images/2026/9/19/8X9A0563.jpg"
+Eastern New Mexico,away_sleeve_2,#FFFFFF,[shoulder] white between the green stripes (same photos)
+Eastern New Mexico,facemask,#046A38,[helmet] dark-green facemasks in https://goeasternathletics.com/images/2026/8/28/20260828_054712972_iOS.jpg; mapper default is grey
+Eastern New Mexico,away_num_outline,#010101,"[number] green numbers edged black on the white jersey, https://goeasternathletics.com/images/2026/9/19/8X9A0563.jpg and roster headshot https://goeasternathletics.com/images/2026/8/12/1_trei_kibbles.png"
+Fort Lewis,sleeve_stripe,shoulder,[shoulder] https://goskyhawks.com/images/2026/10/8/IMG_7032_GSGp4.jpg and https://goskyhawks.com/images/2026/10/3/IMG_7293.jpg: the gold stripe edged white runs from the collar over the shoulder pad; mapper would make a sleeve band
+Fort Lewis,home_sleeve_1,#FFFFFF,[shoulder] white edges either side of the gold stripe on the light-blue jersey (same photos)
+Fort Lewis,home_sleeve_2,#FDBB2D,[shoulder] gold between the white edges (same photos)
+Fort Lewis,away_sleeve_1,#7FC0EC,"[shoulder] light-blue edges either side of the gold stripe on the white jersey, https://goskyhawks.com/images/2026/11/14/2026.10.jpg"
+Fort Lewis,away_sleeve_2,#FDBB2D,[shoulder] gold centre of the white jersey's shoulder stripe (same photo)
+Fort Lewis,alt_sleeve_1,#FDBB2D,"[shoulder] gold edges of the light-blue shoulder band on the black alternate, https://goskyhawks.com/images/2026/11/12/1-96.jpg"
+Fort Lewis,alt_sleeve_2,#7FC0EC,[shoulder] light-blue centre of the band (same photo)
+Fort Lewis,facemask,#FFFFFF,[helmet] white facemasks in https://goskyhawks.com/images/2026/11/12/1-96.jpg and https://goskyhawks.com/images/2026/9/19/IMG_0020.jpg; mapper default is grey
+Fort Lewis,pants_stripe,outlined,[pants] light-blue pants: one gold stripe edged white in https://goskyhawks.com/images/2026/10/8/IMG_7032_GSGp4.jpg and https://goskyhawks.com/images/2026/10/3/IMG_7293.jpg
+Fort Lewis,pants_home_stripe_1,#FDBB2D,[pants] gold band (same photos)
+Fort Lewis,pants_home_stripe_2,#FFFFFF,[pants] white edges (same photos)
+Fort Lewis,pants_away_stripe_1,#FDBB2D,"[pants] same light-blue pants with the white jersey at Chadron State, https://goskyhawks.com/images/2026/11/14/2026.10.jpg"
+Fort Lewis,pants_away_stripe_2,#FFFFFF,[pants] white edges (same photo)
+Fort Lewis,home_num_fill,#FFFFFF,"[number] white numbers on the light-blue jersey, https://goskyhawks.com/images/2026/10/8/IMG_7032_GSGp4.jpg"
+Fort Lewis,home_num_outline,#FDBB2D,[number] gold outline on the white numbers (same photo)
+Fort Lewis,away_num_fill,#7FC0EC,"[number] light-blue numbers on the white jersey, https://goskyhawks.com/images/2026/11/14/2026.10.jpg and https://goskyhawks.com/images/2026/9/26/Fort_Lewis_vs_BHSU_-_09-26_-_008.jpg"
+Fort Lewis,away_num_outline,#FDBB2D,[number] gold outline on the light-blue numbers (same photos)
+Fort Valley State,sleeve_stripe,ohio,[shoulder] https://fvsusports.com/images/2026/11/13/IMG_5578.jpg and https://clarkatlantasports.com/images/2026/11/12/DSC02079-Enhanced-NR.jpg: white-gold-white band round each sleeve end of the royal jersey; https://fvsusports.com/images/2026/8/31/20-IMG_4597_w1Ktv.jpg: royal stripes round the sleeve cap of the white jersey
+Fort Valley State,home_sleeve_1,#FFFFFF,[shoulder] white outer lines of the sleeve band on the royal jersey (same photos)
+Fort Valley State,home_sleeve_2,#F2C442,[shoulder] gold band between the white lines (same photos)
+Fort Valley State,away_sleeve_1,#205097,"[shoulder] royal stripes on the white jersey (https://fvsusports.com/images/2026/8/31/20-IMG_4597_w1Ktv.jpg, https://fvsusports.com/images/2026/10/27/IMG_1916_1.jpg)"
+Fort Valley State,away_sleeve_2,#FFFFFF,[shoulder] white between the royal stripes (same photos)
+Fort Valley State,helmet_stripe,triple,[helmet] https://fvsusports.com/images/2026/12/4/_N3A3475.jpg and https://fvsusports.com/images/2026/11/13/IMG_5578.jpg: white-gold-white centre stripe on the royal shell
+Fort Valley State,helmet_stripe_1,#F2C442,[helmet] gold centre (same photos)
+Fort Valley State,helmet_stripe_2,#FFFFFF,[helmet] white flanks (same photos)
+Fort Valley State,facemask,#F2C442,"[helmet] gold facemasks in https://fvsusports.com/images/2026/12/4/_N3A3475.jpg, https://fvsusports.com/images/2026/11/13/IMG_5578.jpg and https://fvsusports.com/images/2026/8/31/20-IMG_4597_w1Ktv.jpg; mapper default is grey"
+Fort Valley State,home_num_fill,#FFFFFF,[number] https://fvsusports.com/images/2026/11/13/IMG_5578.jpg: white numbers edged gold on the royal jersey
+Fort Valley State,home_num_outline,#F2C442,[number] gold outline (same photo)
+Fort Valley State,away_num_fill,#205097,[number] https://fvsusports.com/images/2026/8/31/20-IMG_4597_w1Ktv.jpg: royal numbers on the white jersey
+Fort Valley State,away_num_outline,#F2C442,[number] gold outline on the royal away numbers (same photo)
+Glenville State,sleeve_stripe,shoulder,"[shoulder] https://gstatepioneers.com/images/2026/8/27/IMG_6141.jpeg and https://gstatepioneers.com/images/2026/11/7/DSC01854.JPG: stripes run over the shoulder pad beside the collar, not round the sleeve"
+Glenville State,home_sleeve_1,#A2AAAD,"[shoulder] silver outer stripes on the royal jersey, https://gstatepioneers.com/images/2026/9/3/DSC06584.JPG (#29); approximate"
+Glenville State,home_sleeve_2,#FFFFFF,[shoulder] white between the silver stripes on the royal jersey (same photo); approximate
+Glenville State,away_sleeve_1,#003DA5,"[shoulder] royal outer stripes on the white jersey, https://gstatepioneers.com/images/2026/11/7/DSC01854.JPG (#64, #13)"
+Glenville State,away_sleeve_2,#A2AAAD,[shoulder] silver stripe between the royal ones on the white jersey (same photo and https://gstatepioneers.com/images/2026/8/27/IMG_6141.jpeg)
+Glenville State,alt_sleeve_1,#003DA5,"[shoulder] grey alternate has solid royal sleeves/shoulder yoke, https://gstatepioneers.com/images/2026/11/11/IMG_9975.JPG; royal band is the nearest the generator can show"
+Glenville State,alt_sleeve_2,#003DA5,"[shoulder] same: no stripe, solid royal on the grey alternate"
+Glenville State,helmet_stripe,single,[helmet] one royal centre stripe in https://gstatepioneers.com/images/2026/11/11/DSC03332.jpg and https://gstatepioneers.com/images/2026/8/27/IMG_6141.jpeg
+Glenville State,helmet_stripe_1,#003DA5,[helmet] royal centre stripe (same photos)
+Glenville State,facemask,#003DA5,[helmet] royal facemask in https://gstatepioneers.com/images/2026/11/11/IMG_9975.JPG and https://gstatepioneers.com/images/2026/11/11/DSC03332.jpg; mapper default is grey
+Glenville State,pants_stripe,single,"[pants] one royal side stripe on the silver pants, https://gstatepioneers.com/images/2026/11/15/DSC04858.JPG and https://gstatepioneers.com/images/2026/9/3/DSC06584.JPG"
+Glenville State,pants_home_stripe_1,#003DA5,[pants] royal stripe on the home pants (same photos)
+Glenville State,pants_away_stripe_1,#003DA5,"[pants] royal stripe on the same silver pants worn with the white jersey, https://gstatepioneers.com/images/2026/11/7/DSC01854.JPG"
+Glenville State,number_style,block-outline,"[number] silver numbers with a thin white outline on the royal jersey, https://gstatepioneers.com/images/2026/9/3/DSC06584.JPG"
+Glenville State,home_num_fill,#A2AAAD,[number] silver fill on the royal jersey (same photo; also #62/#64 in https://gstatepioneers.com/images/2026/11/15/DSC04858.JPG)
+Glenville State,home_num_outline,#FFFFFF,[number] thin white outline round the silver numbers (same photo)
+Glenville State,away_num_fill,#003DA5,"[number] royal numbers on the white jersey, https://gstatepioneers.com/images/2026/11/7/DSC01854.JPG"
+Jamestown,facemask,#010101,[helmet] black facemasks in https://jimmiepride.com/images/2026/9/19/IMG_3882.JPG and https://jimmiepride.com/images/2026/10/10/UJFB20261010.jpeg; mapper default is grey
+Jamestown,helmet_logo,,"[helmet] plain orange shell with no side decal: left side in https://jimmiepride.com/images/2026/9/19/IMG_3882.JPG and https://jimmiepride.com/images/2026/10/3/UJFB20261004.JPG_BPK7R.jpg, right side in https://jimmiepride.com/images/2026/8/29/6J1A5972.JPG; the knight primary logo is not worn"
+Jamestown,home_num_fill,#010101,"[number] black numbers on the orange jersey, https://jimmiepride.com/images/2026/10/31/Lieb.jpeg and https://jimmiepride.com/images/2026/10/10/UJFB20261010.jpeg"
+Jamestown,home_num_outline,#FFFFFF,[number] white outline on the black numbers (same photos)
+Jamestown,away_num_fill,#E86725,"[number] orange numbers on the white jersey, https://jimmiepride.com/images/2026/9/19/IMG_3882.JPG"
+Jamestown,away_num_outline,#010101,[number] thin black edge on the orange numbers (same photo)
+Kentucky Wesleyan,sleeve_stripe,shoulder,[shoulder] https://kwcpanthers.com/images/2026/9/19/190A9917.JPG: white-grey-white stripes run over the shoulder pad beside the collar on the purple jersey
+Kentucky Wesleyan,home_sleeve_1,#FFFFFF,[shoulder] white outer stripes on the purple jersey (same photo and https://kwcpanthers.com/images/2026/11/7/55538627100_279e80ab8a_o.jpg)
+Kentucky Wesleyan,home_sleeve_2,#A7A8AA,[shoulder] grey stripe between the white ones on the purple jersey (same photos)
+Kentucky Wesleyan,alt_sleeve_1,#FFFFFF,"[shoulder] white outer stripes on the black alternate, https://kwcpanthers.com/images/2026/9/26/190A9767.JPG"
+Kentucky Wesleyan,alt_sleeve_2,#410099,[shoulder] purple stripe between the white ones on the black alternate (same photo)
+Kentucky Wesleyan,helmet_stripe,double,"[helmet] two purple centre stripes with white shell between, https://kwcpanthers.com/images/2026/10/3/55563350946_d7081a4411_o.jpg and https://kwcpanthers.com/images/2026/11/7/55538627100_279e80ab8a_o.jpg"
+Kentucky Wesleyan,helmet_stripe_1,#410099,[helmet] purple stripes (same photos)
+Kentucky Wesleyan,facemask,#FFFFFF,[helmet] white facemasks in https://kwcpanthers.com/images/2026/10/3/55563350946_d7081a4411_o.jpg and https://kwcpanthers.com/images/2026/11/14/55646470747_2e80bbb850_o.jpg; mapper default is grey
+Kentucky Wesleyan,pants_stripe,single,"[pants] one wide purple side stripe on the white home pants, https://kwcpanthers.com/images/2026/11/7/55538627100_279e80ab8a_o.jpg"
+Kentucky Wesleyan,pants_home_stripe_1,#410099,[pants] purple stripe on the white home pants (same photo)
+Kentucky Wesleyan,number_style,adidas-block,[number] angular adidas-style figures (#18 in https://kwcpanthers.com/images/2026/9/26/190A9767.JPG; #53 and #8 in https://kwcpanthers.com/images/2026/11/7/55538627100_279e80ab8a_o.jpg)
+Kentucky Wesleyan,home_num_fill,#FFFFFF,[number] white numbers on the purple jersey (same 11/7 photo)
+Lane,sleeve_stripe,ohio,[shoulder] https://golcdragons.com/images/2026/11/2/VTN09483.jpg and https://golcdragons.com/images/2026/8/20/Football_Headshots_John_Christian_headshot.jpg: two navy stripes round each sleeve of the red jersey; https://golcdragons.com/images/2026/10/5/RenderedImage.jpeg: two red stripes round each sleeve of the white jersey
+Lane,home_sleeve_1,#003057,[shoulder] navy stripes on the red jersey (same photos)
+Lane,home_sleeve_2,#BA0C2F,[shoulder] red jersey shows between the navy stripes (same photos)
+Lane,away_sleeve_1,#BA0C2F,[shoulder] red stripes on the white jersey (https://golcdragons.com/images/2026/10/5/RenderedImage.jpeg)
+Lane,away_sleeve_2,#FFFFFF,[shoulder] white between the red stripes (same photo)
+Lane,helmet_stripe,triple,[helmet] https://golcdragons.com/images/2026/10/5/RenderedImage.jpeg: red-navy-red centre stripe on the white shell (also https://golcdragons.com/images/2026/11/2/VTN09483.jpg)
+Lane,helmet_stripe_1,#003057,[helmet] navy centre (same photos)
+Lane,helmet_stripe_2,#BA0C2F,[helmet] red flanks (same photos)
+Lane,facemask,#FFFFFF,[helmet] white facemasks in https://golcdragons.com/images/2026/9/22/Lane_vs_Morehouse_PIc.JPEG and https://golcdragons.com/images/2026/11/2/VTN09483.jpg; mapper default is grey
+Lane,pants_stripe,triple,[pants] https://golcdragons.com/images/2026/11/2/VTN09483.jpg: red pants with two navy lines and red between; https://golcdragons.com/images/2026/10/5/RenderedImage.jpeg: white pants with two red lines and white between; 'double' would be guessed
+Lane,pants_home_stripe_1,#003057,[pants] navy lines on the red home pants (https://golcdragons.com/images/2026/11/2/VTN09483.jpg)
+Lane,pants_home_stripe_2,#BA0C2F,[pants] red between the navy lines (same photo)
+Lane,pants_away_stripe_1,#BA0C2F,[pants] red lines on the white road pants (https://golcdragons.com/images/2026/10/5/RenderedImage.jpeg)
+Lane,pants_away_stripe_2,#FFFFFF,[pants] white between the red lines (same photo)
+Lane,home_num_fill,#003057,[number] https://golcdragons.com/images/2026/11/2/VTN09483.jpg: navy numbers on the red jersey
+Lane,away_num_fill,#BA0C2F,[number] https://golcdragons.com/images/2026/10/5/RenderedImage.jpeg: red numbers on the white jersey
+Lane,away_num_outline,#003057,[number] thin navy edge on the red away numbers (same photo)
+Lincoln (MO),sleeve_stripe,none,[shoulder] plain navy jersey with no stripes in https://lubluetigers.com/images/2026/8/29/04_CMU_02.jpg and https://lubluetigers.com/images/2026/10/31/36_UIU_02.jpg
+Lincoln (MO),helmet_stripe,single,[helmet] one navy centre stripe in https://lubluetigers.com/images/2026/8/29/04_CMU_02.jpg (#64) and https://lubluetigers.com/images/2026/10/31/36_UIU_02.jpg
+Lincoln (MO),helmet_stripe_1,#102548,[helmet] navy centre stripe (same photos)
+Lincoln (MO),facemask,#102548,[helmet] navy facemasks in https://lubluetigers.com/images/2026/8/29/04_CMU_02.jpg and https://lubluetigers.com/images/2026/10/16/01_Langston_02.jpg; mapper default is grey
+Lincoln (MO),helmet_logo,text:LINCOLN,"[helmet] the helmet side carries a navy LINCOLN wordmark, not the tiger face: https://lubluetigers.com/images/2026/10/31/36_UIU_02.jpg and https://lubluetigers.com/images/2026/9/26/81_UIU_02.jpg; no wordmark art found"
+Lincoln (MO),helmet_logo_color,#102548,[helmet] the LINCOLN wordmark is navy (same photos)
+Lincoln (MO),pants_stripe,none,[pants] navy pants with no side stripe in https://lubluetigers.com/images/2026/8/29/04_CMU_02.jpg and https://lubluetigers.com/images/2026/10/31/36_UIU_02.jpg
+Lincoln (MO),home_num_fill,#FFFFFF,[number] plain white numbers on the navy jersey (same photos)
+Lincoln (MO),away_num_fill,#102548,"[number] navy numbers on the white jersey, out of focus in https://minerathletics.com/images/2026/11/7/_AJB0589.JPG"
+Lincoln (PA),sleeve_stripe,shoulder,[shoulder] https://lulions.com/images/2026/10/18/01DSC_4740.jpg and https://lulions.com/images/2026/11/1/01DSC_1676.jpg: navy-white-navy stripes run over the shoulder beside the collar on the orange jersey
+Lincoln (PA),home_sleeve_1,#122A6D,[shoulder] navy outer stripes on the orange jersey (same photos)
+Lincoln (PA),home_sleeve_2,#FFFFFF,[shoulder] white stripe between the two navy stripes (same photos)
+Lincoln (PA),away_sleeve_1,#122A6D,[shoulder] navy shoulder panel on the white jersey in https://lulions.com/images/2026/9/19/D5X_7990.jpg and https://lulions.com/images/2026/9/13/FB-77.JPG
+Lincoln (PA),away_sleeve_2,#F96B07,[shoulder] orange stripe through the navy shoulder panel (same photos)
+Lincoln (PA),helmet_stripe,outlined,[helmet] https://lulions.com/images/2026/9/19/D5X_7990.jpg and https://lulions.com/images/2026/11/7/Bowie.jpeg: one wide navy centre stripe with white edges on the orange shell
+Lincoln (PA),helmet_stripe_1,#122A6D,[helmet] navy band (same photos)
+Lincoln (PA),helmet_stripe_2,#FFFFFF,[helmet] white edges either side of the navy band (same photos)
+Lincoln (PA),facemask,#122A6D,[helmet] navy facemasks in https://lulions.com/images/2026/10/18/01DSC_4740.jpg and https://lulions.com/images/2026/9/19/D5X_7990.jpg (could be black); mapper default is grey
+Lincoln (PA),pants_stripe,single,[pants] navy pants with an orange side stripe ending in an orange knee band in https://lulions.com/images/2026/11/7/Bowie.jpeg and https://lulions.com/images/2026/10/10/hbcu_classic-12.jpeg
+Lincoln (PA),pants_home_stripe_1,#F96B07,[pants] orange stripe on the navy pants (same photos)
+Lincoln (PA),pants_away_stripe_1,#F96B07,[pants] the same navy pants with the white jersey at Bowie State (https://lulions.com/images/2026/11/7/Bowie.jpeg)
+Lincoln (PA),number_style,block-outline,[number] navy numbers with a thin white edge on the orange jersey in https://lulions.com/images/2026/10/18/01DSC_4740.jpg
+Lincoln (PA),home_num_fill,#122A6D,[number] navy numbers on orange (same photo and https://lulions.com/images/2026/11/1/01DSC_1676.jpg)
+Lincoln (PA),home_num_outline,#FFFFFF,[number] thin white edge on the navy numbers (same photos)
+Lincoln (PA),away_num_fill,#F96B07,[number] orange numbers on the white jersey in https://lulions.com/images/2026/9/19/D5X_7990.jpg and https://lulions.com/images/2026/11/7/Bowie.jpeg
+Lincoln (PA),away_num_outline,#122A6D,[number] thin navy edge on the orange away numbers (same photos)
+Livingstone,facemask,#010101,[helmet] black facemasks in https://bluebearathletics.com/images/2026/10/10/IMG_1661.jpeg and https://bluebearathletics.com/images/2026/10/31/ECSU_vs_LC_10-24-26_eric_wilson__5025__cBpEO.JPG; mapper default is grey
+Livingstone,helmet_stripe,none,[helmet] black shell with no centre stripe (same photos)
+Livingstone,sleeve_stripe,none,"[shoulder] Columbia blue and white jerseys have plain sleeves with black cuffs only (https://bluebearathletics.com/images/2026/10/24/09-19-26_-_LC_FB_WSSU-82.jpg, https://bluebearathletics.com/images/2026/9/27/game-15.jpeg)"
+Livingstone,pants_stripe,none,"[pants] Columbia blue and white pants plain (https://bluebearathletics.com/images/2026/11/8/omp-267.jpg, https://bluebearathletics.com/images/2026/9/27/game-15.jpeg)"
+Livingstone,number_style,block-outline,[number] black numbers with a thin white edge on the Columbia blue jersey in https://bluebearathletics.com/images/2026/9/14/320-0D7A4586.jpg and on the back in https://bluebearathletics.com/images/2026/10/24/09-19-26_-_LC_FB_WSSU-82.jpg
+Livingstone,home_num_fill,#010101,[number] black numbers on Columbia blue (same photos)
+Livingstone,home_num_outline,#FFFFFF,[number] thin white edge (same photos)
+Livingstone,away_num_fill,#010101,[number] black numbers on the white jersey in https://bluebearathletics.com/images/2026/9/27/game-15.jpeg
+Livingstone,away_num_outline,#010101,[number] no visible edge on the black away numbers (same photo); outline set to the fill colour
+Millersville,sleeve_stripe,ohio,"[shoulder] gold-black-gold bands round the upper sleeve in https://millersvilleathletics.com/images/2026/12/2/7H8A0234_copy.jpg (#16, #0) and on the white jersey in https://millersvilleathletics.com/images/2026/11/16/DSC_3628.JPG"
+Millersville,home_sleeve_1,#EEB211,[shoulder] gold outer bands on the black jersey (12/2 photo)
+Millersville,home_sleeve_2,#010101,[shoulder] black band between the gold ones (same photo)
+Millersville,away_sleeve_1,#EEB211,"[shoulder] gold outer bands on the white jersey, https://millersvilleathletics.com/images/2026/11/16/DSC_3628.JPG"
+Millersville,away_sleeve_2,#010101,[shoulder] black band between the gold ones on the white jersey (same photo)
+Millersville,helmet_stripe,none,[helmet] no centre stripe on the black helmet in https://millersvilleathletics.com/images/2026/12/2/7H8A0234_copy.jpg (#16 from behind) and https://millersvilleathletics.com/images/2026/11/17/all-psac.png
+Millersville,facemask,#010101,[helmet] black facemasks in https://millersvilleathletics.com/images/2026/11/17/all-psac.png and https://millersvilleathletics.com/images/2026/11/16/DSC_3628.JPG; mapper default is grey
+Millersville,helmet_logo,text:VILLE,"[helmet] the helmet side carries a gold serif VILLE wordmark, not the M-with-sword: https://millersvilleathletics.com/images/2026/11/17/all-psac.png and https://millersvilleathletics.com/images/2026/10/31/DSC_9193_WZgq7.jpg; no wordmark art found"
+Millersville,helmet_logo_color,#EEB211,[helmet] VILLE is gold (same photos)
+Millersville,helmet_logo_outline,#FFFFFF,[helmet] thin white edge round the gold VILLE (https://millersvilleathletics.com/images/2026/11/17/all-psac.png middle panel)
+Millersville,pants_stripe,none,[pants] gold pants with plain sides in https://millersvilleathletics.com/images/2026/12/2/7H8A0234_copy.jpg and https://millersvilleathletics.com/images/2026/10/10/DSC_9063.jpg
+Millersville,number_style,block-outline,"[number] gold numbers with a thin white outline on black, https://millersvilleathletics.com/images/2026/12/2/7H8A0234_copy.jpg"
+Millersville,home_num_fill,#EEB211,[number] gold fill on the black jersey (same photo)
+Millersville,home_num_outline,#FFFFFF,[number] thin white outline (same photo)
+Millersville,away_num_fill,#010101,"[number] black numbers on the white jersey, https://millersvilleathletics.com/images/2026/11/16/DSC_3628.JPG"
+Millersville,away_num_outline,#EEB211,[number] gold outline round the black numbers (same photo)
+Morehouse,sleeve_stripe,single,[shoulder] https://morehouseathletics.com/images/2026/10/21/Edwards__Jace.JPG: maroon cuff band at each sleeve end of the white jersey; maroon jersey sleeves plain (https://morehouseathletics.com/images/2026/10/11/Jeremiah_Gibson.jpg)
+Morehouse,home_sleeve_1,#840028,"[shoulder] band hidden with the maroon jersey's own colour (plain sleeves, same photo)"
+Morehouse,away_sleeve_1,#840028,[shoulder] maroon cuff band on the white jersey (https://morehouseathletics.com/images/2026/10/21/Edwards__Jace.JPG)
+Morehouse,helmet_stripe,none,"[helmet] https://morehouseathletics.com/images/2026/9/12/Savion_Red.jpeg and https://morehouseathletics.com/images/2026/10/11/Jeremiah_Gibson.jpg: plain black shell, no centre stripe"
+Morehouse,facemask,#010101,[helmet] black facemasks in https://morehouseathletics.com/images/2026/9/12/Savion_Red.jpeg and https://morehouseathletics.com/images/2026/10/11/Jeremiah_Gibson.jpg; mapper default is grey
+Morehouse,home_num_fill,#010101,[number] https://morehouseathletics.com/images/2026/9/26/Red.jpeg #9 and https://morehouseathletics.com/images/2026/10/11/Jeremiah_Gibson.jpg #5: black numbers on the maroon jersey
+Morehouse,home_num_outline,#FFFFFF,[number] white outline (same photos)
+Morehouse,away_num_fill,#840028,[number] https://morehouseathletics.com/images/2026/10/21/Edwards__Jace.JPG #21: maroon numbers on the white jersey
+Morehouse,away_num_outline,#010101,[number] thin black outline on the maroon away numbers (same photo)
+Post,sleeve_stripe,none,[shoulder] plain charcoal-grey jersey in https://posteagles.com/images/2026/10/24/55575684265_2bc9e15118_o.jpg and https://posteagles.com/images/2026/10/17/55552732006_cd43dafaf1_o.jpg
+Post,helmet_stripe,none,[helmet] no centre stripe on any helmet in https://posteagles.com/images/2026/10/24/55575684265_2bc9e15118_o.jpg (huddle seen from behind)
+Post,facemask,#010101,[helmet] black facemasks in https://posteagles.com/images/2026/11/8/55616095223_717b9b8633_b.jpg and https://posteagles.com/images/2026/10/17/55552732006_cd43dafaf1_o.jpg; mapper default is grey
+Post,pants_stripe,none,"[pants] grey pants with orange POST lettering only, no stripe, https://posteagles.com/images/2026/10/17/55552732006_cd43dafaf1_o.jpg and https://posteagles.com/images/2026/10/3/55553117075_5ec64ebfda_o.jpg"
+Post,number_style,squared,"[number] squared Nike stock figures in https://posteagles.com/images/2026/10/24/55575684265_2bc9e15118_o.jpg (#24, #12)"
+Post,home_num_fill,#FF8300,[number] orange numbers on the grey jersey (same photo)
+Post,home_num_outline,#FFFFFF,[number] thin white outline round the orange numbers (same photo)
+Post,away_num_fill,#FF8300,"[number] orange numbers on the white jersey, https://assumptiongreyhounds.com/images/2026/10/31/fb_10312026_release.jpg (#77)"
+Saint Anselm,sleeve_stripe,ohio,[shoulder] three bands round the upper sleeve in https://saintanselmhawks.com/images/2026/9/12/FB0912.png (navy jersey) and https://saintanselmhawks.com/images/2026/10/31/FB1031.png (white jersey)
+Saint Anselm,home_sleeve_1,#FFFFFF,[shoulder] white outer bands on the navy jersey (9/12 photo)
+Saint Anselm,home_sleeve_2,#9FBCD9,[shoulder] light-blue middle band on the navy jersey (same photo)
+Saint Anselm,away_sleeve_1,#0C2340,[shoulder] navy outer bands on the white jersey (10/31 photo)
+Saint Anselm,away_sleeve_2,#9FBCD9,[shoulder] light-blue middle band on the white jersey (same photo)
+Saint Anselm,helmet_stripe,triple,"[helmet] navy-light blue-navy centre stripes with white shell between, https://saintanselmhawks.com/images/2026/9/19/FB0919.png and https://saintanselmhawks.com/images/2026/10/22/FB1022.png"
+Saint Anselm,helmet_stripe_1,#0C2340,[helmet] navy outer stripes (same photos)
+Saint Anselm,helmet_stripe_2,#9FBCD9,[helmet] wider light-blue middle stripe (same photos)
+Saint Anselm,facemask,#010101,[helmet] black facemask in https://saintanselmhawks.com/images/2026/10/31/FB1031.png and https://saintanselmhawks.com/images/2026/9/12/FB0912.png; mapper default is grey
+Saint Anselm,pants_stripe,triple,"[pants] three-part side stripe on navy and white pants, https://saintanselmhawks.com/images/2026/10/3/FB1003.png and https://saintanselmhawks.com/images/2026/10/31/FB1031.png"
+Saint Anselm,pants_home_stripe_1,#FFFFFF,[pants] white outer stripes on the navy home pants (10/3 and 11/7 photos)
+Saint Anselm,pants_home_stripe_2,#9FBCD9,[pants] light-blue middle stripe on the navy home pants (same photos)
+Saint Anselm,pants_away_stripe_1,#0C2340,[pants] navy outer stripes on the white road pants (10/31 photo)
+Saint Anselm,pants_away_stripe_2,#9FBCD9,[pants] light-blue middle stripe on the white road pants (same photo)
+Saint Anselm,number_style,block-outline,"[number] white numbers with a light-blue outline on navy, https://saintanselmhawks.com/images/2026/9/12/FB0912.png (#9) and https://saintanselmhawks.com/images/2026/11/7/FB1107.png (#86)"
+Saint Anselm,home_num_fill,#FFFFFF,[number] white fill on the navy jersey (same photos)
+Saint Anselm,home_num_outline,#9FBCD9,[number] light-blue outline (same photos)
+Saint Anselm,away_num_fill,#0C2340,"[number] navy numbers on the white jersey, https://saintanselmhawks.com/images/2026/10/22/FB1022.png"
+Saint Anselm,away_num_outline,#9FBCD9,[number] light-blue outline round the navy numbers (same photo)
+Shaw,facemask,#6E1233,[helmet] garnet facemasks in https://shawbears.com/images/2026/11/1/DSC_8096.jpg and https://shawbears.com/images/2026/10/25/DSC_8792.jpg; mapper default is grey
+Shaw,helmet_stripe,none,[helmet] white shell with no centre stripe (same photos)
+Shaw,sleeve_stripe,none,[shoulder] garnet and white jerseys have plain sleeves with TV numbers only (same photos)
+Shaw,pants_stripe,none,"[pants] white, gold and black pants all plain (https://shawbears.com/images/2026/11/1/DSC_8096.jpg, https://shawbears.com/images/2026/10/25/DSC_8792.jpg, https://shawbears.com/images/2026/10/3/IMG_20261003_152530.jpg)"
+Shaw,number_style,block-outline,[number] gold numbers with a thin white edge on the garnet jersey in https://shawbears.com/images/2026/11/1/DSC_8096.jpg
+Shaw,home_num_fill,#FBBD29,[number] gold numbers on garnet (same photo; also https://lulions.com/images/2026/9/19/D5X_7990.jpg)
+Shaw,home_num_outline,#FFFFFF,[number] thin white edge on the gold numbers (same photos)
+Shaw,away_num_fill,#6E1233,[number] garnet numbers on the white jersey in https://shawbears.com/images/2026/10/25/DSC_8792.jpg
+Shaw,away_num_outline,#FBBD29,[number] gold edge on the garnet away numbers (same photo)
+Sul Ross State,facemask,#C8102E,[helmet] red facemasks in https://srlobos.com/images/2026/9/20/26_SRSU_FB_Jaden_Sanford.jpg and https://srlobos.com/images/2026/8/30/Payton.jpg; mapper default is grey
+Western New Mexico,sleeve_stripe,outlined,[shoulder] https://wnmumustangs.com/images/2026/9/26/FB_Final_Score.png: white-gold-white bands round the upper sleeve of the purple jersey
+Western New Mexico,home_sleeve_1,#FEBE10,[shoulder] gold centre band (same photo)
+Western New Mexico,home_sleeve_2,#FFFFFF,[shoulder] white edges of the gold band (same photo)
+Western New Mexico,away_sleeve_1,#FEBE10,"[shoulder] gold in the sleeve trim of the white jersey, partly seen in https://wnmumustangs.com/images/2026/8/27/FB_Final_Score.png"
+Western New Mexico,away_sleeve_2,#42196F,"[shoulder] purple beside the gold on the white jersey (same photo, partly seen)"
+Western New Mexico,helmet_stripe,outlined,[helmet] https://wnmumustangs.com/images/2026/9/3/FB_Final_Score.png and https://wnmumustangs.com/images/2026/8/27/FB_Final_Score.png: one gold centre stripe with thin purple edges
+Western New Mexico,helmet_stripe_1,#FEBE10,[helmet] gold band (same photos)
+Western New Mexico,helmet_stripe_2,#42196F,[helmet] purple edges (same photos)
+Western New Mexico,facemask,#42196F,[helmet] purple facemask in https://wnmumustangs.com/images/2026/9/3/FB_Final_Score.png; mapper default is grey
+Western New Mexico,pants_stripe,double,[pants] https://wnmumustangs.com/images/2026/9/26/FB_Final_Score.png: a gold stripe beside a white stripe on the purple pants; order approximate
+Western New Mexico,pants_home_stripe_1,#FEBE10,[pants] gold stripe (same photo)
+Western New Mexico,pants_home_stripe_2,#FFFFFF,[pants] white stripe (same photo)
+Western New Mexico,pants_away_stripe_1,#FEBE10,"[pants] same purple pants with the white jersey at Sul Ross, https://wnmumustangs.com/images/2026/10/18/FB_Final_Score.png"
+Western New Mexico,pants_away_stripe_2,#FFFFFF,[pants] white stripe (same photo)
+Western New Mexico,home_num_fill,#FFFFFF,"[number] white numbers on the purple jersey, https://wnmumustangs.com/images/2026/9/26/FB_Final_Score.png"
+Western New Mexico,home_num_outline,#FEBE10,[number] thin gold outline (same photo)
+Western New Mexico,away_num_fill,#42196F,"[number] purple numbers on the white jersey, https://wnmumustangs.com/images/2026/8/27/FB_Final_Score.png and https://wnmumustangs.com/images/2026/10/18/FB_Final_Score.png"
+Western New Mexico,away_num_outline,#FEBE10,[number] gold outline on the purple numbers (same photos)
+# 2026-12-06 Rams teams get the ram-horn helmet (helmet_stripe horns, generator mask from TheFloridaManCustoms' Rhode Island helmet). Eric: "Ensure all Rams teams at least have a ram style alternate if not main helmet."
+Shepherd,helmet_stripe,horns,"research: gold ram horn painted around the side of the shell (no decal); Helmet Project 2013- navy with gold horn"
+Shepherd,helmet_stripe_1,#C0B460,"research: vegas gold of the athletics logo; the horn paint"
+Shepherd,helmet_logo,,"no decal: the horn is the helmet's only mark"
+Angelo State,helmet_stripe,horns,"research: gold curled ram horn wrapping the helmet side (LA Rams style)"
+Angelo State,helmet_stripe_1,#FFC72C,"research secondary gold"
+Angelo State,helmet_logo,,"no decal: the horn is the helmet's only mark (the team logo was placed by the mapper)"
+# --- 2026-12-06 alternates for the 22 new teams + WV Wesleyan (uniform-alt-research)
+Adams State,alt_jersey,#000000,"black alternate jersey worn 8/27, 9/19, 9/26, 10/17 and 10/31: https://asugrizzlies.com/images/2026/10/17/Football_Sideline_Huddle_with_Grizzlies.png, https://asugrizzlies.com/images/2026/8/27/IMG_9899.jpg; green stays the home set (rule 1)"
+Adams State,alt_num_fill,#007A53,"green numbers on the black jersey (10/17 photo, #31 and #28)"
+Adams State,alt_num_outline,#FFFFFF,thin white edge on the green numbers (same photo)
+Adams State,alt_chest_color,#FFFFFF,small white GRIZZLIES on the black jersey (same photo)
+Adams State,extra_pants,#FFFFFF,"white pants worn with the black jersey 9/19 (https://asugrizzlies.com/images/2026/9/19/IMG_8323.jpg) and 10/17 (10/17 photo); black pants (8/27, 10/24 https://asugrizzlies.com/images/2026/10/24/IMG_7220.jpg) also exist but only one spare pair can be built"
+Adams State,extra_pants_stripe_1,#000000,"white pants: black centre of the side stripe (research notes, 9/19 photo: green-black-green)"
+Adams State,extra_pants_stripe_2,#007A53,white pants: green edges of the side stripe (same)
+Adams State,chest,GRIZZLIES,"build contradiction: the chest reads ""GRIZZLIES ADAMS STATE ON THE WHITE JERSEY"" (the research bracket was taken as text); the green and black jerseys say GRIZZLIES (10/17 photo)"
+Allen,chest,AU,"build contradiction: the chest reads ""AU MONOGRAM""; the royal jersey carries a small AU monogram (https://auyellowjackets.com/images/2026/11/2/Football_Swarm_vs._Morehouse.jpg). No alternate found"
+Barton,alt_jersey,#000000,"black alternate jersey worn at home 9/5 vs Shaw (https://bartonbulldogs.com/images/2026/9/6/GFR_3486.jpg), 9/26 (https://bartonbulldogs.com/images/2026/11/12/006A5774_9-26-26.jpg) and 10/17 (https://bartonbulldogs.com/images/2026/10/17/006A9792.jpg)"
+Barton,alt_num_fill,#003082,"royal numbers on the black jersey (9/26 photo, #21)"
+Barton,alt_num_outline,#FFFFFF,white edge on the royal numbers (same photo)
+Barton,alt_chest_color,#FFFFFF,white BARTON on the black jersey (same photo)
+Barton,extra_pants,#003082,royal pants worn with the black jersey 9/26 (same photo) and with the royal jersey 10/3 (https://bartonbulldogs.com/images/2026/10/3/006A7252_10-3-26.jpg)
+Barton,extra_pants_stripe_1,#FFFFFF,"royal pants: one wide white side stripe (9/26 photo); the row style is double, so it is drawn as two white stripes"
+Barton,extra_pants_stripe_2,#FFFFFF,royal pants: white only (same photo)
+Clark Atlanta,alt_jersey,#000000,"black alternate jersey worn in most home games: https://clarkatlantasports.com/images/2026/9/22/TIAM9183.jpg, https://clarkatlantasports.com/images/2026/9/28/TIAM9051-7.jpg, https://clarkatlantasports.com/images/2026/10/18/TIAM3836.jpeg; red stays the home set (rule 1)"
+Clark Atlanta,alt_num_fill,#C8102E,red numbers on the black jersey (9/22 and 10/18 photos)
+Clark Atlanta,alt_num_outline,#FFFFFF,white edge on the red numbers (same photos)
+Clark Atlanta,alt_chest_color,#C8102E,red CAU edged white on the black jersey (10/18 photo); some players wear a white PANTHERS wordmark instead (9/22 photo)
+Clark Atlanta,extra_pants,#C8102E,"plain red pants worn with the black jersey at homecoming 10/17 (https://clarkatlantasports.com/images/2026/10/18/TIAM3836.jpeg, https://clarkatlantasports.com/images/2026/10/24/IMG_7155.JPG)"
+Clark Atlanta,chest,CAU,"build contradiction: the chest reads ""CAU PANTHERS ON SOME JERSEYS""; the red jersey says CAU (https://clarkatlantasports.com/images/2026/9/13/CSellers.jpg)"
+Eastern New Mexico,alt_jersey,#A7A9AC,silver alternate jersey with silver pants: https://goeasternathletics.com/images/2026/10/10/IMG_6339.JPG; row secondary silver
+Eastern New Mexico,alt_num_fill,#046A38,"green numbers on the silver jersey (same photo, #22 and #24)"
+Eastern New Mexico,alt_num_outline,#FFFFFF,"thin white edge on the green numbers (same photo, shoulder numbers of #22)"
+Eastern New Mexico,alt_sleeve_1,#046A38,green stripes round the top of the sleeve of the silver jersey (same photo)
+Eastern New Mexico,alt_sleeve_2,#A7A9AC,silver between the green stripes (same photo)
+Eastern New Mexico,extra_pants,#046A38,"green pants worn with the green jersey (https://goeasternathletics.com/images/2026/11/15/55628535990_c7aef276ea_k.jpg) and with the white jersey at Western Oregon (https://goeasternathletics.com/images/2026/11/8/DSC00360.jpg); they carry two white side stripes, not drawn because the row pants style is none"
+Eastern New Mexico,chest,GREYHOUNDS,"build contradiction: the chest reads ""GREYHOUNDS EASTERN ON THE WHITE JERSEY""; the green jersey says GREYHOUNDS (https://goeasternathletics.com/images/2026/9/6/IMG_1660.JPG)"
+Fort Lewis,home_jersey,#000000,"DECISION: build contradiction, the built navy home jersey was never worn in 2026. The only jerseys in the 2026 photos are light blue, white and black. Light blue (#7FC0EC) is too light to be the generator home jersey, so it moves to the alternate and black, the only dark jersey the team owns, becomes home: https://goskyhawks.com/images/2026/9/5/IMG_0761.jpg, https://goskyhawks.com/images/2026/9/12/IMG_1640__1_.jpg, https://goskyhawks.com/images/2026/11/12/1-96.jpg"
+Fort Lewis,home_num_fill,#FDBB2D,"gold numbers on the black jersey (https://goskyhawks.com/images/2026/11/12/1-96.jpg #35, https://goskyhawks.com/images/2026/9/12/IMG_1640__1_.jpg #3)"
+Fort Lewis,home_num_outline,#7FC0EC,light-blue edge on the gold numbers (9/12 photo)
+Fort Lewis,home_sleeve_1,#FDBB2D,black jersey: gold edges of the light-blue shoulder band (9/12 and 11/12 photos); was the alt_sleeve_1 value
+Fort Lewis,home_sleeve_2,#7FC0EC,black jersey: light-blue centre of the shoulder band (same photos); was the alt_sleeve_2 value
+Fort Lewis,alt_jersey,#7FC0EC,"light-blue jersey, the main home look of 2026 (https://goskyhawks.com/images/2026/10/8/IMG_7032_GSGp4.jpg, https://goskyhawks.com/images/2026/10/3/IMG_7293.jpg); built as the alternate only because the generator home jersey must be dark"
+Fort Lewis,alt_num_fill,#FFFFFF,"white numbers on the light-blue jersey (10/8 photo, #27)"
+Fort Lewis,alt_num_outline,#FDBB2D,gold edge on the white numbers (same photo)
+Fort Lewis,alt_chest_color,#FFFFFF,white FORT LEWIS on the light-blue jersey (same photo)
+Fort Lewis,alt_sleeve_1,#FFFFFF,light-blue jersey: white edges of the gold shoulder stripe (same photo); was the home_sleeve_1 value
+Fort Lewis,alt_sleeve_2,#FDBB2D,light-blue jersey: gold shoulder stripe (same photo); was the home_sleeve_2 value
+Fort Lewis,extra_pants,#000000,black pants worn with the black jersey 9/5 and 9/12 (https://goskyhawks.com/images/2026/9/12/IMG_1640__1_.jpg) and with the white jersey 9/26 (https://goskyhawks.com/images/2026/9/26/Fort_Lewis_vs_BHSU_-_09-26_-_008.jpg)
+Fort Lewis,extra_pants_stripe_1,#FDBB2D,black pants: gold centre of the side stripe (9/12 photo)
+Fort Lewis,extra_pants_stripe_2,#7FC0EC,black pants: light-blue edges of the side stripe (9/12 photo)
+Fort Valley State,extra_pants,#205097,plain royal pants worn with the royal jersey at home (https://fvsusports.com/images/2026/11/13/IMG_5578.jpg). No alternate jersey colour found: a second royal jersey with three white sleeve-cap stripes exists (https://fvsusports.com/images/2026/12/4/_N3A3475.jpg) but it is the same colour as the home jersey
+Glenville State,alt_jersey,#8C9096,"grey alternate jersey with royal sleeves worn at home 10/31 vs West Virginia State (https://gstatepioneers.com/images/2026/11/11/IMG_9975.JPG, https://gstatepioneers.com/images/2026/11/13/DSC00078.JPG); grey approx from photo (research notes)"
+Glenville State,alt_num_fill,#003DA5,"royal numbers on the grey jersey (IMG_9975, #7 and #30)"
+Glenville State,alt_num_outline,#FFFFFF,white edge on the royal numbers (same photo)
+Glenville State,alt_chest_color,#FFFFFF,white GLENVILLE edged royal on the grey jersey (same photo)
+Glenville State,alt_collar,#003DA5,royal V collar on the grey jersey (same photo)
+Jamestown,alt_jersey,#000000,"black alternate jersey worn at most home games: https://jimmiepride.com/images/2026/10/24/IMG_0085.jpeg, https://jimmiepride.com/images/2026/9/26/UJFB20260926.JPG, https://jimmiepride.com/images/2026/11/8/UJFB20261107.jpg, 10/24 gallery https://jimmiepride.com/galleries?gallery=75; orange stays the home set (rule 1)"
+Jamestown,alt_num_fill,#E86725,orange numbers on the black jersey (10/24 photo)
+Jamestown,alt_num_outline,#FFFFFF,thin white edge on the orange numbers (same photo)
+Jamestown,alt_chest_color,#E86725,orange JIMMIES on the black jersey (same photo; headshot https://jimmiepride.com/images/2026/8/12/mitzel_dylan.jpg)
+Jamestown,alt_collar,#E86725,orange V collar on the black jersey (same photos)
+Jamestown,alt_sleeve_1,#E86725,"orange piping at the sleeve end of the black jersey (10/24 photo, #23 and #3); drawn as the row sleeve stripe"
+Jamestown,alt_sleeve_2,#000000,no second colour on the black jersey sleeve (same photo)
+Jamestown,extra_pants,#000000,"plain black pants worn with the black jersey 9/26, 10/24 and 11/7 (same photos)"
+Kentucky Wesleyan,alt_jersey,#000000,black alternate jersey worn at home 9/12 (https://kwcpanthers.com/images/2026/9/12/IMG_9842.JPG) and 9/26 (https://kwcpanthers.com/images/2026/9/26/190A9767.JPG); purple stays the home set (rule 1)
+Kentucky Wesleyan,alt_num_fill,#410099,"purple numbers on the black jersey (9/26 photo, #18)"
+Kentucky Wesleyan,alt_num_outline,#FFFFFF,white edge on the purple numbers (same photo)
+Kentucky Wesleyan,alt_chest_color,#FFFFFF,PANTHERS in white letters with a purple edge on the black jersey (9/26 photo; the research notes read it as purple edged white)
+Kentucky Wesleyan,alt_collar,#410099,purple V collar on the black jersey (same photo)
+Kentucky Wesleyan,extra_pants,#410099,purple pants worn with the black jersey 9/12 and 9/26 and with the purple jersey (https://kwcpanthers.com/images/2026/11/14/55646470747_2e80bbb850_o.jpg)
+Kentucky Wesleyan,extra_pants_stripe_1,#FFFFFF,purple pants: white side stripe (9/26 photo)
+Lincoln (PA),extra_pants,#F96B07,orange pants worn with the orange jersey vs Virginia Union (https://lulions.com/images/2026/11/1/01DSC_1676.jpg) and with the white jersey at Shaw (https://lulions.com/images/2026/9/19/D5X_7990.jpg). No alternate jersey found
+Lincoln (PA),extra_pants_stripe_1,#FFFFFF,orange pants: wide white side stripe (11/1 photo)
+Lincoln (PA),chest,LINCOLN,"build contradiction: the chest reads ""LINCOLN NAVY SCRIPT HOME LINCOLN ORANGE ARCHED BLOCK AWAY""; both jerseys say Lincoln (https://lulions.com/images/2026/10/10/hbcu_classic-12.jpeg)"
+Livingstone,alt_jersey,#8CB0BF,"DECISION: the Columbia blue school-colour jersey exists (home vs Winston-Salem State 9/19: https://bluebearathletics.com/images/2026/10/24/09-19-26_-_LC_FB_WSSU-82.jpg, https://bluebearathletics.com/images/2026/9/20/Image-1.jpeg; roster headshots) and should be the home set by rule 1, but #8CB0BF is too light for the generator home jersey (it stops above 0.6 brightness), so it is built as the alternate and black stays home"
+Livingstone,alt_num_fill,#000000,"black numbers on the Columbia blue jersey (9/19 photo #68, headshot https://bluebearathletics.com/images/2026/9/14/320-0D7A4586.jpg)"
+Livingstone,alt_num_outline,#FFFFFF,thin white edge on the black numbers (headshot)
+Livingstone,alt_chest_color,#000000,black LIVINGSTONE on the Columbia blue jersey (headshots)
+Livingstone,alt_collar,#000000,black V collar on the Columbia blue jersey (headshots)
+Livingstone,home_num_fill,#8CB0BF,"build contradiction: the black home jersey is built with black numbers (the fill was read from the Columbia blue jersey); the black jersey has Columbia blue numbers (https://bluebearathletics.com/images/2026/10/10/IMG_1661.jpeg, #3 and #10)"
+Livingstone,home_num_outline,#8CB0BF,no visible edge on the Columbia blue numbers of the black jersey (same photo); outline set to the fill colour (the white edge belongs to the Columbia blue jersey)
+Livingstone,home_collar,#8CB0BF,Columbia blue V collar on the black jersey (same photo); the built white collar is not worn
+Livingstone,extra_pants,#000000,plain black pants worn with the black jersey 10/24 (https://bluebearathletics.com/images/2026/10/31/ECSU_vs_LC_10-24-26_eric_wilson__5025__cBpEO.JPG)
+Millersville,extra_pants,#FFFFFF,"plain white pants worn with the white jersey (https://millersvilleathletics.com/images/2026/11/16/DSC_3628.JPG); gold and black pants are already built. No alternate jersey found in five 2026 home galleries; black is the school colour, so the black home set stays"
+Morehouse,alt_jersey,#3C3C41,charcoal alternate jersey worn in the Labor Day Classic vs Clark Atlanta 9/5 (https://morehouseathletics.com/images/2026/9/5/Chase-6.jpeg); charcoal as in the row home pants
+Morehouse,alt_num_fill,#840028,"maroon numbers on the charcoal jersey (same photo, #88 and #71)"
+Morehouse,alt_num_outline,#FFFFFF,white edge on the maroon numbers (same photo)
+Morehouse,alt_chest_color,#FFFFFF,small white THE HOUSE on the charcoal jersey (same photo); the chest word itself stays the row text
+Morehouse,extra_pants,#FFFFFF,plain white pants worn with the charcoal jersey 9/5 (same photo) and with the white jersey at Howard (https://morehouseathletics.com/images/2026/10/17/Steve_Copeland_2.jpg)
+Shaw,extra_pants,#000000,plain black pants worn with the white jersey at Bowie State (https://shawbears.com/images/2026/10/3/IMG_20261003_152530.jpg). No alternate jersey found
+Shaw,chest,SHAW,"build contradiction: the chest reads ""SHAW GOLD HOME NONE ON THE WHITE AWAY JERSEY SMALL BEAR-LOGO PATCH ONLY""; the garnet jersey says SHAW (https://shawbears.com/images/2026/11/1/DSC_8096.jpg)"
+Sul Ross State,alt_jersey,#000000,"black alternate jersey worn at most home games and on the road: https://srlobos.com/images/2026/8/30/Payton.jpg, https://srlobos.com/images/2026/10/18/26_FB_Will_Howell.jpg, https://srlobos.com/images/2026/10/10/26_FB_tackle.jpg; red stays the home set (rule 1)"
+Sul Ross State,alt_num_fill,#FFFFFF,"white numbers on the black jersey (8/30 photo, #1)"
+Sul Ross State,alt_num_outline,#C8102E,red edge on the white numbers (same photo)
+Sul Ross State,alt_chest_color,#FFFFFF,white BRAND'EM edged red on the black jersey (same photo); the chest word itself stays the row text
+Sul Ross State,extra_pants,#000000,plain black pants worn with the black jersey (https://srlobos.com/images/2026/10/18/26_FB_Will_Howell.jpg)
+Sul Ross State,chest,SUL ROSS,"build contradiction: the chest reads ""SUL ROSS BRANDEM ON THE BLACK ALTERNATE""; the red jersey says SUL ROSS (https://srlobos.com/images/2026/9/20/26_SRSU_FB_Jaden_Sanford.jpg)"
+West Virginia Wesleyan,home_jersey,#F05123,"rule 1: an orange jersey was worn at home vs Post 8/29 (https://wesleyanbobcats.com/images/2026/8/29/Post_v_WVWC_Cover_Photo.jpg) and on senior day 11/1 (https://wesleyanbobcats.com/images/2026/11/1/unnamed.png); orange is the school colour, so it is the home set and black the alternate"
+West Virginia Wesleyan,home_num_fill,#000000,"black numbers on the orange jersey (11/1 photo, #72 and #15)"
+West Virginia Wesleyan,home_num_outline,#FFFFFF,white edge on the black numbers (same photo)
+West Virginia Wesleyan,sleeve_stripe,shoulder,orange jersey: stripes over each shoulder beside the collar (11/1 and 8/29 photos); was none
+West Virginia Wesleyan,home_sleeve_1,#000000,orange jersey: black outer shoulder stripes (11/1 photo)
+West Virginia Wesleyan,home_sleeve_2,#FFFFFF,orange jersey: white between the black stripes (11/1 photo)
+West Virginia Wesleyan,away_sleeve_1,#FFFFFF,white jersey has no shoulder stripes (https://wesleyanbobcats.com/images/2026/11/4/Football_FB_HDST_26__copy_0013_1.jpg): stripe set to the jersey colour so none shows
+West Virginia Wesleyan,away_sleeve_2,#FFFFFF,white jersey: no shoulder stripes (same photo)
+West Virginia Wesleyan,away_collar,#F05123,orange V collar on the white jersey (same photo)
+West Virginia Wesleyan,pants_home,#000000,black pants worn with the orange jersey on senior day 11/1 (11/1 photo); orange pants were only seen with the black jersey. White pants were worn with it 8/29 (already built as the away pants)
+West Virginia Wesleyan,pants_home_stripe_1,#F05123,black pants: orange outer stripes (11/1 photo)
+West Virginia Wesleyan,pants_home_stripe_2,#FFFFFF,black pants: white centre stripe (11/1 photo)
+West Virginia Wesleyan,alt_jersey,#000000,"previous home kept as the alternate: black jersey worn 9/11 (https://wesleyanbobcats.com/images/2026/9/11/DSC06953.jpeg), 10/21 (https://wesleyanbobcats.com/images/2026/10/21/IMG_6109.JPG) and 10/24 (https://wesleyanbobcats.com/images/2026/10/24/DSC08029.jpg)"
+West Virginia Wesleyan,alt_num_fill,#F05123,orange numbers on the black jersey (10/24 photo)
+West Virginia Wesleyan,alt_chest_color,#F05123,orange WESLEYAN on the black jersey (10/24 photo)
+West Virginia Wesleyan,alt_sleeve_1,#000000,"black jersey has no shoulder stripes, only a bobcat-head patch (10/24 photo): stripe set to the jersey colour so none shows"
+West Virginia Wesleyan,alt_sleeve_2,#000000,black jersey: no shoulder stripes (same photo)
+West Virginia Wesleyan,extra_pants,#F05123,previous home pants kept as a spare: orange pants worn with the black jersey 10/21 and 10/24 (10/24 photo)
+West Virginia Wesleyan,extra_pants_stripe_1,#000000,orange pants: black outer lines (10/24 photo); the mapped home pants stripe before the swap
+West Virginia Wesleyan,extra_pants_stripe_2,#FFFFFF,orange pants: white centre line (10/24 photo)
+# 2026-12-06 after viewing the built sheet (uniform-alt-research/built-sheet.png): two alternates wore a default stripe the photos do not show
+Morehouse,alt_sleeve_1,#840028,"charcoal jersey: maroon tapered stripe from the shoulder down the sleeve, no white stripe (https://morehouseathletics.com/images/2026/9/5/Chase-6.jpeg, players left of #88); the build had drawn the default white stripe"
+Morehouse,alt_sleeve_2,#840028,charcoal jersey: maroon only (same photo)
+Jamestown,alt_sleeve_1,#000000,"black jersey: only thin orange piping round the sleeve (https://jimmiepride.com/images/2026/10/24/IMG_0085.jpeg, #23 and #3), not a wide orange band: the wide band of the row's outlined style is set to the jersey colour so it does not show"
+Jamestown,alt_sleeve_2,#E86725,black jersey: the thin line of the outlined style is the orange piping (same photo)

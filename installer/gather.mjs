@@ -1,7 +1,7 @@
 // Fills installer/payload/<step>/ from the other tools' outputs of the division (divisions/<key>/division.json: the
 // roster folder, the build folders and the "payload" block; --division <key> or DIVISION picks the division), and writes
 // one manifest.json per step. The payload folders are gitignored: they hold game-derived data and school marks.
-//   node installer/gather.mjs [--only roster,league,logos,conference,frontend,launcher,fields,uniforms]
+//   node installer/gather.mjs [--only roster,league,logos,conference,frontend,trophies,launcher,fields,uniforms]
 // Each step's manifest is what the installer checks before it writes anything (payload-steps.ts):
 //   roster/manifest.json    { saves: [{ dir, files: { name: { sha256, bytes } } }] }            files in roster/<dir>/
 //   league/manifest.json    { entries: [{ archive, hash, replaces: [sha256], file, sha256, bytes, note }] }
@@ -36,6 +36,7 @@ const src = {
   conference: { manifest: DIV.buildDir('conference', 'manifest.json'), shared: P.conference?.shared ?? 'combined' },
   // frontend.hold: slots whose target, entry or label match a pattern are left out of the payload
   frontend: { manifest: DIV.buildDir('frontend', 'manifest.json'), hold: P.frontend?.hold ?? [] },
+  trophies: { manifest: DIV.buildDir('trophies', 'manifest.json') },
   launcher: { manifest: DIV.buildDir('frontend', 'launcher', 'manifest.json') },
   fields: { manifest: DIV.buildDir('fields', 'payload', 'manifest.json') },
   // extraSets: finished sets made elsewhere (ported teams); "folder" is the DLC folder name without the division's prefix
@@ -263,6 +264,29 @@ function frontend() {
   report.push(`frontend: ${targets.length} targets, ${targets.reduce((a, t) => a + t.slots.length, 0)} slots (${(targets.flatMap((t) => t.slots).reduce((a, s) => a + s.bytes, 0) / 1048576).toFixed(1)} MB)${held.length ? `; held back: ${held.join(', ')}` : ''}`);
 }
 
+// ---- trophies: tools/trophies build output (TROPHYLOGOS pictures + TRPY / YRAW names). Provisional pictures ship too
+// (they stand in until matching art exists; the build marks them).
+function trophies() {
+  clean('trophies'); const T = src.trophies, mf = at(T.manifest);
+  if (!fs.existsSync(mf)) { report.push(`trophies: ${T.manifest} not found`); writeManifest('trophies', { format: 'zlib-dds', targets: [], names: { trpy: [], yraw: [] } }); return; }
+  const m = JSON.parse(fs.readFileSync(mf, 'utf8')), base = path.dirname(mf);
+  if (m.format !== 'zlib-dds') throw new Error(`trophies: format ${m.format} is not known`);
+  const targets = m.targets.map((t) => {
+    const slots = t.slots.map((s) => {
+      if (/(^|[\/])(check|test)[\/]/i.test(s.file)) throw new Error(`trophies: ${s.file} is not a payload file`);
+      const b = fs.readFileSync(path.join(base, s.file));
+      if (b.length !== s.bytes || sha256(b) !== s.sha256) throw new Error(`trophies: ${s.file} does not match ${T.manifest}`);
+      const dds = inflateSync(b); if (dds.length !== s.usize || sha256(dds) !== s.ddsSha256) throw new Error(`trophies: ${s.file} does not inflate to its DDS`);
+      const file = `${t.name}/${s.innerHash}.zdds`;
+      fs.mkdirSync(path.join(out('trophies'), t.name), { recursive: true }); fs.writeFileSync(path.join(out('trophies'), file), b);
+      return { innerHash: s.innerHash, label: s.label, file, sha256: s.sha256, bytes: b.length, usize: s.usize, ddsSha256: s.ddsSha256, originalDdsSha256: s.originalDdsSha256 };
+    });
+    return { name: t.name, archive: path.basename(t.archive).toLowerCase(), entry: t.entry, replaces: t.replaces, slots };
+  });
+  writeManifest('trophies', { format: 'zlib-dds', targets, names: m.names });
+  report.push(`trophies: ${targets.reduce((a, t) => a + t.slots.length, 0)} pictures, ${m.names.trpy.length} names, ${m.names.yraw.length} short names (${m.division})`);
+}
+
 // ---- launcher: tools/frontend launcher PNGs (the copy's ICON0 / PIC0 / PIC1 / PIC2 in RPCS3's game list)
 // Accepts { entries: [{ target, file, sha256 | newSha256 | new.sha256, originalSha256 | original.sha256 | replaces }] }.
 function launcher() {
@@ -290,6 +314,7 @@ if (process.argv[1] && path.resolve(process.argv[1]) === fileURLToPath(import.me
   if (want('logos')) await logos();
   if (want('conference')) conference();
   if (want('frontend')) frontend();
+  if (want('trophies')) trophies();
   if (want('launcher')) { fs.mkdirSync(out('launcher'), { recursive: true }); launcher(); }
   if (want('fields')) { fs.mkdirSync(out('fields'), { recursive: true }); fields(); }
   if (want('uniforms')) uniforms();

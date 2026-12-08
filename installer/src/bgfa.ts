@@ -67,6 +67,39 @@ export function putStream(big: Buffer, toc: Toc, r: Rec, stream: Buffer, usize: 
   toc.entries[r.index] = { ...r, off: at, csize: stream.length, usize };
   return out;
 }
+/** Bytes of bigfile `big` that no TOC record points at: the old streams putStream leaves behind. */
+export function bigfileDeadBytes(big: Buffer): number {
+  const toc = parseToc(big); const seen = new Set<number>(); let live = toc.tocOff + toc.tocSize;
+  for (const e of toc.entries) if (e.csize && !seen.has(e.off)) { seen.add(e.off); live += e.csize; }
+  return Math.max(0, big.length - live);
+}
+/** Bigfile `big` rebuilt with only its live streams: header and TOC, then each stream a record points at (in offset order,
+ *  each at appendOffset), records repointed, everything else dropped. Read back before it is returned. Use it for a bigfile
+ *  the game loads whole: it keeps the complete GAMEMODE bigfile of qkl_boot.ast in its DB memory pool, so every dead
+ *  template copy there costs the dynasty that much memory (out-of-memory abort in the week sim, 2026-12-07). */
+export function compactBigfile(big: Buffer): Buffer {
+  const toc = parseToc(big), w = toc.widths; const head = Buffer.from(big.subarray(0, toc.tocOff + toc.tocSize));
+  const parts: Buffer[] = [head]; let len = head.length; const moved = new Map<number, number>();
+  for (const e of [...toc.entries].sort((a, b) => a.off - b.off)) {
+    if (e.off + e.csize > big.length) throw new Error(`bigfile entry ${hex16(e.hash)} runs past the end`);
+    let at = moved.get(e.off);
+    if (at === undefined) {
+      at = appendOffset(len, w); parts.push(Buffer.alloc(at - len), Buffer.from(big.subarray(e.off, e.off + e.csize))); len = at + e.csize;
+      if (e.csize) moved.set(e.off, at);
+    }
+    recordWith(big.subarray(e.recOff, e.recOff + toc.rec) as Buffer, w, at, e.csize, e.usize).copy(head, e.recOff);
+  }
+  const out = Buffer.concat(parts); const back = parseToc(out);
+  back.entries.forEach((r, i) => {
+    const o = toc.entries[i]!;
+    if (r.hash !== o.hash || r.csize !== o.csize || r.usize !== o.usize || !out.subarray(r.off, r.off + r.csize).equals(big.subarray(o.off, o.off + o.csize))) throw new Error(`compacted bigfile: entry ${hex16(o.hash)} does not read back`);
+  });
+  return out;
+}
+/** putStream, then compactBigfile: the slot gets the new stream and no dead copy stays behind. */
+export function putStreamCompact(big: Buffer, toc: Toc, r: Rec, stream: Buffer, usize: number): Buffer {
+  return compactBigfile(putStream(big, toc, r, stream, usize));
+}
 
 // ---- texture headers ---------------------------------------------------------------------------------------------------
 // A DDS ("DDS ") or the game's p3R texture ("p3R"): height @12, width @16, mip count @28, fourcc @84.

@@ -102,12 +102,14 @@ if (args.includes('--no-exe')) process.exit(0);
 const assets = { 'generated/ps3.json': path.join(gen, 'ps3.json'), 'generated/payload-index.json': path.join(gen, 'ps3-payload-index.json') };
 for (const [key, file] of embedded) assets[key] = file;
 const seaCfg = path.join(dist, 'sea-config.json'), blob = path.join(dist, 'sea-prep.blob');
-fs.writeFileSync(seaCfg, JSON.stringify({ main: bundle, output: blob, disableExperimentalSEAWarning: true, useCodeCache: false, assets }, null, 1));
-run(process.execPath, ['--experimental-sea-config', seaCfg]);
+// main without its folder (node runs in dist): the full path would put this PC's folder names into the exe
+fs.writeFileSync(seaCfg, JSON.stringify({ main: path.basename(bundle), output: blob, disableExperimentalSEAWarning: true, useCodeCache: false, assets }, null, 1));
+{ const r = spawnSync(process.execPath, ['--experimental-sea-config', seaCfg], { cwd: dist, stdio: 'inherit', shell: false }); if (r.status !== 0) throw new Error(`node --experimental-sea-config failed (exit ${r.status})`); }
 const exe = path.join(dist, ID.ps3.installerExe);
 fs.copyFileSync(process.execPath, exe);
 run(process.execPath, [path.join(root, 'node_modules', 'postject', 'dist', 'cli.js'), exe, 'NODE_SEA_BLOB', blob, '--sentinel-fuse', 'NODE_SEA_FUSE_fce680ab2cc467b6e072b8b5df1996b2']);
 fs.rmSync(blob); fs.rmSync(seaCfg);
+if (fs.readFileSync(exe).includes(Buffer.from(path.dirname(root)))) throw new Error(`${path.basename(exe)} contains this PC's folder names (${path.dirname(root)})`);
 const sum = createHash('sha256').update(fs.readFileSync(exe)).digest('hex');
 fs.writeFileSync(`${exe}.sha256`, `${sum} *${path.basename(exe)}\n`);
 console.log(`exe: ${exe} (${(fs.statSync(exe).size / 1048576).toFixed(0)} MB) version ${version}; sha256 ${sum}`);

@@ -7,12 +7,15 @@ import fs from 'node:fs';
 import path from 'node:path';
 import { OWN_SAVES, SOURCE, TARGET, ownSavesBlock } from './constants.ts';
 import type { Changes } from './changes.ts';
-import { ID } from './division.ts';
+import { ENGINE, ID } from './division.ts';
+import { engineSteps } from './engine.ts';
+import { onlineStep } from './online.ts';
+import { saveRepairStep } from './save-repair.ts';
 import { discSkip, hddSkip, planCopy, runCopy } from './copy.ts';
 import { setGame } from './games-yml.ts';
 import { enablePatches, mergePatches, type PatchEntry } from './patches.ts';
 import type { Store } from './payload.ts';
-import { conferenceStep, fieldsStep, frontendStep, genericRostersStep, launcherStep, leagueStep, logosStep, rosterStep, uniformsStep, type RosterPrefix } from './payload-steps.ts';
+import { conferenceStep, fieldsStep, frontendStep, genericRostersStep, launcherStep, leagueStep, logosStep, rosterStep, trophiesStep, uniformsStep, type RosterPrefix } from './payload-steps.ts';
 import type { Source } from './rpcs3.ts';
 import { retitle } from './sfo.ts';
 
@@ -34,6 +37,8 @@ export interface Ctx {
   force: boolean;
   /** --user: the RPCS3 user for the roster save */
   user?: string;
+  /** --data: where the data files are, when not next to the exe (engine builds) */
+  data?: string;
   /** --roster-prefix */
   rosterPrefix: RosterPrefix;
   /** records something that differed from the base this build was made from (printed in the summary at the end) */
@@ -96,6 +101,7 @@ export const STEPS: Step[] = [
   { n: 5, title: "Team logos: menus and score bug (the copy's qkl_interface.ast)", payload: 'logos', run: logosStep },
   { n: 6, title: "Conference logos and title-game logos (the copy's qkl_interface.ast and qkl_fe2ig.ast)", payload: 'conference', run: conferenceStep },
   { n: 7, title: 'Front-end art: title, loading and credits screens, loading images, menu tiles, news art', payload: 'frontend', run: frontendStep },
+  { n: 0, title: "Trophies and awards: pictures (the copy's qkl_interface.ast) and names (standard-data DB)", payload: 'trophies', run: trophiesStep },
   { n: 8, title: "Painted fields (the copy's qkl_fe2ig.ast)", payload: 'fields', run: fieldsStep },
   { n: 9, title: `Uniforms: ${ID.dlcPrefix.replace(/_$/, '')} folders in ${TARGET.serial}'s DLC folder`, payload: 'uniforms', run: uniformsStep },
   { n: 10, title: 'Roster save', payload: 'roster', run: rosterStep },
@@ -134,3 +140,6 @@ export const STEPS: Step[] = [
 ];
 // numbered in order
 STEPS.forEach((s, i) => { s.n = i + 1; });
+// a division on the 14Forever engine is installed from a delta (engine.ts); it keeps the last two config steps. Its
+// program already holds the game patches, so there is no patch step.
+if (ENGINE) { const list = STEPS.find((s) => s.title.startsWith('Add the copy'))!, settings = STEPS.find((s) => s.title === 'Per-game settings')!; STEPS.splice(0, STEPS.length, ...engineSteps(list, settings, [...(ENGINE.online ? [onlineStep()] : []), ...(ENGINE.repairSaves ? [saveRepairStep()] : [])])); }

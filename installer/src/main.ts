@@ -23,11 +23,14 @@ import knownJson from '../data/known-archives.json' with { type: 'json' };
 import { baseName, classify, loadTable, sha256File, type Classification } from './base.ts';
 import { Changes, stampNow } from './changes.ts';
 import { OWN_SAVES, SHARED_PATCHES, SOURCE, TARGET, mayShip } from './constants.ts';
-import { findGame, removeGame } from './games-yml.ts';
+import { findGame, removeGame, setGame } from './games-yml.ts';
 import { disablePatches, unlistPatches, type PatchEntry } from './patches.ts';
 import { DATA_FOLDER, asset, inExe, store } from './payload.ts';
 import { ID } from './division.ts';
 import { StepRefused, type RosterPrefix } from './payload-steps.ts';
+import { ENGINE } from './division.ts';
+import { ONLINE, ONLINE_HOLD, applyOnline, choice as onlineChoice, readCode, undoOnline } from './online.ts';
+import { backupBase as engineBackups, closeEngine, engineBytes, findData, loadDelta, quickCheck, readInPlace, undoInPlace, updateFrom } from './engine.ts';
 import os from 'node:os';
 import { findRpcs3, locate, sfoTitleId, type Source } from './rpcs3.ts';
 import { createHash } from 'node:crypto';
@@ -41,15 +44,17 @@ declare const BUILD_VERSION: string | undefined;
 const version = typeof BUILD_VERSION === 'string' ? BUILD_VERSION : VERSION;
 
 // ---- command line --------------------------------------------------------------------------------------------------
-const VALUE_FLAGS = new Set(['rpcs3', 'dest', 'from-step', 'data', 'user', 'roster-prefix']);
-const BOOL_FLAGS = new Set(['dry-run', 'resume', 'uninstall-config', 'allow-modded-base', 'skip-base-check', 'check-base', 'yes', 'help', 'force']);
-export interface Opts { rpcs3?: string; dest?: string; data?: string; user?: string; rosterPrefix: RosterPrefix; force: boolean; fromStep: number; dryRun: boolean; resume: boolean; uninstallConfig: boolean; allowModdedBase: boolean; skipBaseCheck: boolean; checkBase: boolean; yes: boolean; help: boolean }
+const VALUE_FLAGS = new Set(['rpcs3', 'dest', 'from-step', 'data', 'user', 'roster-prefix', 'code', 'profile']);
+const BOOL_FLAGS = new Set(['dry-run', 'resume', 'uninstall-config', 'undo', 'allow-modded-base', 'skip-base-check', 'check-base', 'yes', 'help', 'force', 'online', 'offline', 'online-only', 'skip-check']);
+export interface Opts { rpcs3?: string; dest?: string; data?: string; user?: string; rosterPrefix: RosterPrefix; force: boolean; fromStep: number; dryRun: boolean; resume: boolean; uninstallConfig: boolean; undo: boolean; allowModdedBase: boolean; skipBaseCheck: boolean; checkBase: boolean; yes: boolean; help: boolean; online: boolean; offline: boolean; onlineOnly: boolean; skipCheck: boolean; code?: string; profile?: string }
 export function parseArgs(argv: string[]): Opts {
   const v = new Map<string, string>(), b = new Set<string>();
   for (let i = 0; i < argv.length; i++) {
     const a = argv[i]!, m = /^--([a-z0-9-]+)(?:=(.*))?$/.exec(a);
     if (!m) throw new Stop(`unexpected argument: ${a}`);
     const name = m[1]!;
+    // asked first: --code and --profile take a value, and must not be taken and then ignored in a build without the option
+    if ((name === 'online' || name === 'offline' || name === 'online-only' || name === 'skip-check' || name === 'code' || name === 'profile') && !ONLINE) throw new Stop(ONLINE_HOLD ? `--${name}: ${ONLINE_HOLD}` : `--${name}: this game has no online league option`);
     if (VALUE_FLAGS.has(name)) { const val = m[2] ?? argv[++i]; if (val === undefined || val.startsWith('--')) throw new Stop(`--${name} needs a value`); v.set(name, val); }
     else if (BOOL_FLAGS.has(name)) b.add(name);
     else throw new Stop(`unknown option --${name} (see --help)`);
@@ -59,7 +64,7 @@ export function parseArgs(argv: string[]): Opts {
   const rp = v.get('roster-prefix') ?? 'target';
   if (rp !== 'source' && rp !== 'target' && rp !== 'both') throw new Stop('--roster-prefix must be source, target or both');
   if (v.has('user') && !/^\d{8}$/.test(v.get('user')!)) throw new Stop('--user is an 8-digit RPCS3 user id, like 00000001');
-  return { rpcs3: v.get('rpcs3'), dest: v.get('dest'), data: v.get('data'), user: v.get('user'), rosterPrefix: rp, force: b.has('force'), fromStep, dryRun: b.has('dry-run'), resume: b.has('resume'), uninstallConfig: b.has('uninstall-config'), allowModdedBase: b.has('allow-modded-base'), skipBaseCheck: b.has('skip-base-check'), checkBase: b.has('check-base'), yes: b.has('yes'), help: b.has('help') };
+  return { rpcs3: v.get('rpcs3'), dest: v.get('dest'), data: v.get('data'), user: v.get('user'), rosterPrefix: rp, force: b.has('force'), fromStep, dryRun: b.has('dry-run'), resume: b.has('resume'), uninstallConfig: b.has('uninstall-config'), undo: b.has('undo'), allowModdedBase: b.has('allow-modded-base'), skipBaseCheck: b.has('skip-base-check'), checkBase: b.has('check-base'), yes: b.has('yes'), help: b.has('help'), online: b.has('online') || v.has('code') || v.has('profile') || (b.has('online-only') && !b.has('offline')), offline: b.has('offline'), onlineOnly: b.has('online-only'), skipCheck: b.has('skip-check'), code: v.get('code'), profile: v.get('profile') };
 }
 const HELP = `Options:
   --rpcs3 <dir>          the RPCS3 folder (the one with rpcs3.exe); found automatically when left out
@@ -74,8 +79,16 @@ const HELP = `Options:
   --user <id>            the RPCS3 user for the roster save (default: found automatically)
   --roster-prefix <p>    roster save folder name: target (${TARGET.serial}-..., the default: the copy's own saves),
                          source (${SOURCE.serial}-..., where ${SOURCE.title} looks) or both
-  --data <dir>           the ${DATA_FOLDER} folder or .zip (uniforms and fields), when it is not next to the exe
-  --yes                  do not ask questions
+  --data <dir>           ${ENGINE ? `the folder with the data files (${ENGINE.dataName}.001 ...), when they are not next to the exe` : `the ${DATA_FOLDER} folder or .zip (uniforms and fields), when it is not next to the exe`}
+  --yes                  do not ask questions${ONLINE ? `
+Online league (optional; without these the game is installed for offline play, or stays as it is set up):
+  --online               set the game up for the online league (${ONLINE.site}) with the profile saved on this PC
+  --code -               the same, with your join code read from standard input (never put the code on the command line)
+  --profile <file>       the same, with the fcs-online-profile.json from your account page
+  --online-only          only that step: ${TARGET.title} is already installed
+  --offline              take the online league out again (the game stays installed)
+  --skip-check           do not test the connection to the league server
+  league <word>          the league part by itself: league status | league check | league join | league signout` : ''}
 
 Steps:
 ${STEPS.map((s) => `  ${String(s.n).padStart(2)}. ${s.title}`).join('\n')}`;
@@ -214,8 +227,38 @@ export async function main(argv: string[]): Promise<void> {
   if (o.help) { say(HELP); return; }
   if (o.dryRun) say('DRY RUN: nothing will be changed.');
   say();
-  const patches = loadPatches();
+  const patches = ENGINE ? [] : loadPatches();
   const src = await chooseRpcs3(o);
+  // an in-place build (FCS Football): once installed, the game list names the new folder; the original is in the notes
+  const inPlace = !!ENGINE?.inPlace, placed = inPlace ? readInPlace() : null;
+  if (placed && path.resolve(src.disc) === path.resolve(placed.dest)) {
+    if (!fs.existsSync(path.join(placed.originalDisc, 'PS3_GAME'))) stop(`${TARGET.title} was installed from ${placed.originalDisc}, which is no longer there. Put that game folder back, or run with --undo.`);
+    src.disc = placed.originalDisc;
+  }
+  if (inPlace && placed && o.dryRun) say(`NOTE: installed in place: ${placed.dest}`);
+  if (placed?.online && o.dryRun) say('NOTE: online league: set up');
+  // the online league option (online.ts): --code - takes the join code from standard input, never from the command line
+  if (ONLINE) {
+    if (o.online && o.offline) stop('--online and --offline do not go together.');
+    if (o.code !== undefined && o.code !== '-') stop('Give the join code on standard input, with --code - (a code on the command line can be read by other programs). Or use --profile <fcs-online-profile.json>.');
+    onlineChoice.want = o.online ? 'in' : o.offline ? 'out' : 'keep'; onlineChoice.profile = o.profile; onlineChoice.skipCheck = o.skipCheck;
+    if (o.code === '-' && !o.dryRun) { onlineChoice.code = readCode(); if (!onlineChoice.code) stop('--code -: no join code came on standard input.'); }
+  }
+  if (o.onlineOnly) {
+    if (!placed) stop(`${TARGET.title} is not installed in this RPCS3 yet: run the installer without --online-only first.`);
+    if (process.env.D3_SCRATCH_TEST === '1' && /[\\/]\.scratch[\\/]/.test(src.rpcs3) ? false : isRunning('rpcs3.exe')) stop('RPCS3 is running. Close RPCS3 (all its windows), then try again.');
+    say(`RPCS3:            ${src.rpcs3}`); say('\n[1/1] Online league (optional)');
+    try { applyOnline({ src, destHdd: src.hdd, dry: o.dryRun, say }, onlineChoice); } catch (e) { if (e instanceof StepRefused) stop(`Stopped at step 1: ${e.message}`); throw e; }
+    if (!o.dryRun) say(o.offline ? `\nDone. ${TARGET.title} plays offline again.` : `\nDone. ${TARGET.title} is set up for the online league. Start RPCS3 and the game and choose Online Dynasty.`);
+    return;
+  }
+  if (o.undo) {
+    if (process.env.D3_SCRATCH_TEST === '1' && /[\\/]\.scratch[\\/]/.test(src.rpcs3) ? false : isRunning('rpcs3.exe')) stop('RPCS3 is running. Close RPCS3 (all its windows), then try again.');
+    if (!inPlace) stop(`--undo is not needed: ${TARGET.title} is a separate game. Delete its folders to remove it (see --help).`);
+    undoOnline(src.rpcs3, say);
+    undoInPlace(src, say, (disc) => { const text = fs.readFileSync(src.gamesYml, 'utf8'), r = setGame(text, TARGET.serial, disc); if (r.changed) { fs.writeFileSync(path.join(engineBackups(), 'original', `games.yml.before-undo-${Date.now()}`), text); fs.writeFileSync(src.gamesYml, r.text); } }, o.user);
+    return;
+  }
   say(`RPCS3:            ${src.rpcs3}`);
   say(`${SOURCE.title}: ${src.disc}`);
 
@@ -236,8 +279,18 @@ export async function main(argv: string[]): Promise<void> {
   const bad = verifySource(src);
   if (bad.length) stop(`This is not a usable ${SOURCE.title} ${SOURCE.appVer} install:\n${bad.map((b) => `  - ${b}`).join('\n')}`);
   const differ: string[] = [];
-  const eboot = ebootNote(src); if (eboot) differ.push(eboot);
-  say(`Game files:       ${baseBySize(src)}; update ${SOURCE.appVer}`);
+  const eboot = ENGINE ? null : ebootNote(src); if (eboot) differ.push(eboot);
+  if (ENGINE) {
+    // what the build is made from: the original parts of the user's game (sizes and archive tables only here; the
+    // first step reads and checks every byte)
+    const d = loadDelta(); if (!d) stop('this build has no install data (generated/engine.delta.json): build it with tools/engine/build-pack.mjs first');
+    const sum = quickCheck({ src });
+    say(`Game files:       ${sum.ok ? sum.text : 'some original parts are missing or changed'}; update ${SOURCE.appVer}`);
+    const data = findData(d!, o.data);
+    say(`Data files:       ${data.missing.length ? `MISSING in ${data.dir}: ${data.missing.join(', ')}` : `${d!.literals.parts.length} in ${data.dir}`}`);
+    if (!sum.ok) { if (o.dryRun) say(`NOTE: needs the game files: ${sum.text}`); else stop(sum.text); }
+    if (data.missing.length) { const m = `The data files (${data.missing.join(', ')}) must be in the same folder as the installer.`; if (o.dryRun) say(`NOTE: needs the data files: ${m}`); else stop(m); }
+  } else say(`Game files:       ${baseBySize(src)}; update ${SOURCE.appVer}`);
   if (o.checkBase) {
     const c = await detectBase(src);
     say(c.summary.split('\n').map((l) => `  ${l}`).join('\n'));
@@ -246,14 +299,14 @@ export async function main(argv: string[]): Promise<void> {
 
   // default: where RPCS3's game list already has D3 Football, else a "D3 Football" folder next to the game folder
   const listed = findGame(fs.existsSync(src.gamesYml) ? fs.readFileSync(src.gamesYml, 'utf8') : null, TARGET.serial);
-  const listedDir = listed && fs.existsSync(path.join(listed, 'PS3_GAME')) ? listed : null;
+  const listedDir = inPlace ? placed?.dest ?? null : listed && fs.existsSync(path.join(listed, 'PS3_GAME')) ? listed : null;
   const dest = path.resolve(o.dest ?? listedDir ?? path.join(path.dirname(src.disc), TARGET.title));
   const destHdd = path.join(src.hdd0, 'game', TARGET.serial);
   const inside = (a: string, b: string) => { const r = path.relative(b, a); return r === '' || (!r.startsWith('..') && !path.isAbsolute(r)); };
   if (inside(dest, src.disc) || inside(src.disc, dest)) stop(`the copy may not be inside the original game folder or hold it: ${dest}`);
   if (o.fromStep > 1 && !o.resume) stop('--from-step needs --resume (it reuses an existing copy)');
   let resume = o.resume;
-  const exists = [path.join(dest, 'PS3_GAME'), destHdd].filter((p) => fs.existsSync(p));
+  const exists = [path.join(dest, 'PS3_GAME'), ...(inPlace ? [] : [destHdd])].filter((p) => fs.existsSync(p));
   if (exists.length && !resume) {
     if (o.dryRun) say(`NOTE: ${TARGET.title} is already installed (${exists.join(', ')}); a real run would update it.`);
     else if (o.yes || !process.stdin.isTTY) { say(`${TARGET.title} is already installed there: updating it.`); resume = true; }
@@ -265,12 +318,16 @@ export async function main(argv: string[]): Promise<void> {
   }
 
   // disk space, checked before anything is written
-  const need = spaceNeeded(src, dest, destHdd, o.data);
+  const need = ENGINE ? { copy: engineBytes({ src, dest, destHdd, user: o.user }), content: 0, backups: 0 } : spaceNeeded(src, dest, destHdd, o.data);
   const backupBase = process.env.D3_BACKUP_ROOT || path.join(process.env.LOCALAPPDATA || os.homedir(), ID.toolName, 'backups');
   const destDrive = path.parse(path.resolve(dest)).root.toLowerCase(), backupDrive = path.parse(path.resolve(backupBase)).root.toLowerCase();
   const onDest = need.copy + need.content + (destDrive === backupDrive ? need.backups : 0), free = freeOn(dest);
 
-  say(`\n${TARGET.title} will be installed as a separate game (title id ${TARGET.serial}); your ${SOURCE.title} is not changed.`);
+  if (inPlace) {
+    const m = `${TARGET.title} takes the place of ${ENGINE!.requires ?? SOURCE.title} in RPCS3 (title id ${TARGET.serial}). The game gets a new folder; the game's program and data files that are replaced, the game-list line and your ${TARGET.serial} saves are first copied to ${path.join(engineBackups(), 'original')}. Your earlier saves do not load in ${TARGET.title}. Running this installer again and choosing Restore (or with --undo) puts everything back.${ENGINE!.inPlaceNote ? ' ' + ENGINE!.inPlaceNote : ''}`;
+    say(`\n${m}`); if (o.dryRun && !placed) say(`NOTE: in place: ${m}`);
+  } else if (ENGINE && updateFrom()) say(`\nThis is the small update: ${TARGET.title} ${updateFrom()} (title id ${TARGET.serial}) is brought up to this version; only the files that changed are written. Your ${SOURCE.title} is not changed.`);
+  else say(`\n${TARGET.title} will be installed as a separate game (title id ${TARGET.serial}); your ${SOURCE.title} is not changed.`);
   say(`  Game folder:    ${dest}`);
   say(`  Game data:      ${destHdd}`);
   say(`  Disk space:     about ${gb(onDest)} on ${destDrive.toUpperCase()}${free !== null ? ` (${gb(free)} free)` : ''}${destDrive !== backupDrive ? `, and ${gb(need.backups)} for backups on ${backupDrive.toUpperCase()}` : ''}`);
@@ -283,7 +340,7 @@ export async function main(argv: string[]): Promise<void> {
   const backupRoot = path.join(backupBase, changes.stamp);
   const backupDir = (what: string) => { const d = path.join(backupRoot, what); if (!o.dryRun) { fs.mkdirSync(d, { recursive: true }); backupsUsed.add(d); } return d; };
   const confirm = async (q: string) => { if (o.yes || o.dryRun || !process.stdin.isTTY) return false; const a = (await ask(`${q} [y/N] `)).toLowerCase(); return a.startsWith('y'); };
-  const ctx: Ctx = { src, dest, destHdd, dry: o.dryRun, changes, patches, say, payload: (step) => store(step, o.data), backupDir, force: o.force, user: o.user, rosterPrefix: o.rosterPrefix, differ: (s) => { differ.push(s); }, confirm };
+  const ctx: Ctx = { src, dest, destHdd, dry: o.dryRun, changes, patches, say, payload: (step) => store(step, o.data), backupDir, force: o.force, user: o.user, data: o.data, rosterPrefix: o.rosterPrefix, differ: (s) => { differ.push(s); }, confirm };
   for (const s of steps) {
     say(`\n[${s.n}/${STEPS.length}] ${s.title}`);
     try { await s.run(ctx); } catch (e) {
@@ -291,7 +348,11 @@ export async function main(argv: string[]): Promise<void> {
       throw e;
     }
   }
-  finish(changes, o);
+  finish(changes, o); closeEngine();
+  if (ENGINE) {
+    if (!o.dryRun) { say(updateFrom() ? `\nDone. ${TARGET.title} is updated. Open RPCS3 and start it from the game list.` : `\nDone. Open RPCS3: "${TARGET.title}" is in the game list. Double-click it to play.`); say(`  Game folder: ${dest}`); say(inPlace ? `  What was replaced is in ${path.join(engineBackups(), 'original')}; --undo puts it back.` : `  Your ${SOURCE.title} and its saves were not changed.`); }
+    return;
+  }
   say(`\n${differ.length ? 'Differences from the game files this mod was built from (the FCS mod for NCAA Football 14):' : 'Your game files matched the ones this mod was built from.'}`);
   for (const d of differ) say(`  - ${d}`);
   if (!o.dryRun) {

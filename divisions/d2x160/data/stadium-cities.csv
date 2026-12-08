@@ -1,0 +1,161 @@
+team,cyid,stat,city,game_city,note
+Bloomsburg,63,37,,University Park,
+East Stroudsburg,62,37,,Philadelphia,
+Kutztown,62,37,,Philadelphia,
+Shepherd,234,47,,Morgantown,
+Shippensburg,63,37,,University Park,
+West Chester,62,37,,Philadelphia,
+California (PA),64,37,,Pittsburgh,
+Clarion,64,37,,Pittsburgh,
+Edinboro,64,37,,Pittsburgh,
+Gannon,64,37,,Pittsburgh,
+IUP,64,37,,Pittsburgh,
+Lock Haven,63,37,,University Park,
+Seton Hill,64,37,,Pittsburgh,
+Slippery Rock,64,37,,Pittsburgh,
+Central Missouri,309,24,,Kansas City,
+Central Oklahoma,42,35,,Norman,
+Emporia State,34,15,,Manhattan,
+Fort Hays State,34,15,,Manhattan,
+Missouri Southern,106,24,,Springfield,
+Missouri Western,309,24,,Kansas City,
+Nebraska-Kearney,16,26,,Lincoln,only city in state
+Northeastern State,211,35,,Tulsa,
+Northwest Missouri State,309,24,,Kansas City,
+Pittsburg State,33,15,,Lawrence,
+Washburn,33,15,,Lawrence,
+Arkansas Tech,88,3,,Fayetteville,
+East Central,42,35,,Norman,
+Harding,89,3,,Jonesboro,
+Henderson State,87,3,,Pine Bluff,
+Northwestern Oklahoma State,58,35,,Stillwater,
+Oklahoma Baptist,42,35,,Norman,
+Ouachita Baptist,87,3,,Pine Bluff,
+Southeastern Oklahoma State,42,35,,Norman,
+Southern Arkansas,87,3,,Pine Bluff,
+Southwestern Oklahoma State,42,35,,Norman,
+Davenport,238,21,Caledonia,Kalamazoo,
+Ferris State,103,21,,Mt. Pleasant,
+Grand Valley State,238,21,,Kalamazoo,
+Michigan Tech,103,21,,Mt. Pleasant,more than 150 miles away
+Northern Michigan,103,21,,Mt. Pleasant,more than 150 miles away
+Roosevelt,414,12,Arlington Heights,Chicago,"stadium location corrected: Morris Field is in Arlington Heights, not Chicago"
+Saginaw Valley State,103,21,,Mt. Pleasant,
+Wayne State (MI),251,21,,Detroit,exact match
+Charleston (WV),45,47,,Huntington,
+Concord,45,47,,Huntington,
+Fairmont State,234,47,,Morgantown,
+Frostburg State,47,19,,College Park,
+West Liberty,234,47,,Morgantown,
+Wheeling,234,47,,Morgantown,
+American International,218,20,,Amherst,
+Assumption,127,20,,Foxborough,
+Bentley,96,20,,Chestnut Hill,
+Franklin Pierce,18,28,,Durham,
+Pace,90,31,,West Point,
+Southern Connecticut,243,6,,New Haven,exact match
+Albany State,276,9,,Atlanta,more than 150 miles away
+Benedict,56,39,,Columbia,exact match
+Central State (OH),1,34,,Oxford,
+Edward Waters,249,8,,Jacksonville,exact match
+Kentucky State,38,16,,Lexington,
+Savannah State,275,9,,Statesboro,
+Ashland,75,34,,Akron,
+Findlay,97,34,,Bowling Green,
+Hillsdale,2,21,,Ann Arbor,
+Lake Erie,35,34,,Kent,
+Northwood,103,21,,Mt. Pleasant,
+Ohio Dominican,39,34,,Columbus,exact match
+Thomas More,38,16,,Lexington,
+Tiffin,97,34,,Bowling Green,
+Walsh,75,34,North Canton,Akron,
+Indianapolis,317,13,,Indianapolis,exact match
+McKendree,80,12,,Carbondale,
+Southwest Baptist,106,24,,Springfield,
+Truman,8,24,,Columbia,
+Upper Iowa,219,14,,Cedar Falls,
+William Jewell,309,24,,Kansas City,
+Bowie State,47,19,,College Park,
+Fayetteville State,15,32,,Raleigh,
+Johnson C. Smith,282,32,,Charlotte,exact match
+Virginia State,71,45,,Richmond,
+Virginia Union,71,45,,Richmond,exact match
+Winston-Salem State,230,32,,Winston-Salem,exact match
+Chowan,265,32,,Greenville,
+Erskine,113,39,,Clemson,
+Ferrum,229,45,,Blacksburg,
+North Greenville,273,39,,Greenville,
+Shorter,276,9,,Atlanta,
+UNC Pembroke,15,32,,Raleigh,
+Anderson (SC),113,39,,Clemson,
+Carson-Newman,110,41,,Knoxville,
+Catawba,230,32,,Winston-Salem,
+Emory & Henry,229,45,,Blacksburg,
+Lenoir-Rhyne,84,32,,Boone,
+Mars Hill,235,32,,Cullowhee,
+Newberry,56,39,,Columbia,
+Tusculum,110,41,,Knoxville,
+Wingate,282,32,,Charlotte,
+Delta State,6,23,,Itta Bena,
+Valdosta State,275,9,,Statesboro,
+West Alabama,77,0,,Tuscaloosa,
+Bemidji State,5,22,,Minneapolis,only city in state; more than 150 miles away
+Mary,314,33,,Bismarck,exact match
+Minnesota Duluth,5,22,,Minneapolis,only city in state
+Minnesota State-Moorhead,5,22,,Minneapolis,only city in state; more than 150 miles away
+Minot State,314,33,,Bismarck,only city in state
+Northern State,315,40,,Pierre,only city in state
+Augustana (SD),315,40,,Pierre,only city in state; more than 150 miles away
+Concordia-St. Paul,5,22,,Minneapolis,only city in state
+Minnesota State,5,22,,Minneapolis,only city in state
+Sioux Falls,315,40,,Pierre,only city in state; more than 150 miles away
+Wayne State (NE),16,26,,Lincoln,only city in state
+Winona State,5,22,,Minneapolis,only city in state
+Angelo State,205,42,,Lubbock,more than 150 miles away
+Central Washington,231,46,,Seattle,
+Midwestern State,108,42,,Fort Worth,
+Arkansas-Monticello,87,3,,Pine Bluff,
+Southern Nazarene,42,35,,Norman,
+West Virginia State,45,47,,Huntington,
+West Virginia Wesleyan,234,47,,Morgantown,
+Tuskegee,91,0,,Auburn,
+Miles,51,0,,Birmingham,
+Missouri S&T,8,24,,Columbia,
+Quincy,236,12,,Macomb,
+Elizabeth City State,265,32,,Greenville,
+UVA Wise,229,45,,Blacksburg,
+Southwest Minnesota State,5,22,,Minneapolis,only city in state
+New Mexico Highlands,19,30,,Albuquerque,
+Millersville,62,37,,Philadelphia,
+Kentucky Wesleyan,237,16,,Bowling Green,
+Glenville State,234,47,,Morgantown,
+Post,243,6,,New Haven,
+Saint Anselm,18,28,,Durham,
+Lincoln (MO),8,24,,Columbia,
+Allen,56,39,,Columbia,exact match
+Fort Valley State,276,9,,Atlanta,
+Clark Atlanta,276,9,,Atlanta,exact match
+Lane,200,41,,Martin,
+Morehouse,276,9,,Atlanta,exact match
+Bluefield State,45,47,,Huntington,
+Lincoln (PA),62,37,,Philadelphia,
+Livingstone,230,32,,Winston-Salem,
+Shaw,260,32,Durham,Durham,"stadium location corrected: Durham County Memorial Stadium is in Durham, not Raleigh; exact match"
+Texas A&M-Kingsville,294,42,,San Antonio,
+UT Permian Basin,205,42,,Lubbock,
+Barton,265,32,,Greenville,
+Jamestown,314,33,,Bismarck,only city in state
+Eastern New Mexico,19,30,,Albuquerque,more than 150 miles away
+Sul Ross State,225,42,,El Paso,more than 150 miles away
+Western New Mexico,20,30,,Las Cruces,
+Adams State,74,5,,Colorado Springs,
+Fort Lewis,74,5,,Colorado Springs,more than 150 miles away
+West Texas A&M,205,42,,Lubbock,
+Western Oregon,61,36,,Corvallis,
+Black Hills State,315,40,,Pierre,only city in state; more than 150 miles away
+Chadron State,16,26,,Lincoln,only city in state; more than 150 miles away
+Colorado Mesa,114,5,,Boulder,more than 150 miles away
+Colorado Mines,246,5,,Denver,
+CSU Pueblo,74,5,,Colorado Springs,
+South Dakota Mines,315,40,,Pierre,only city in state
+Western Colorado,74,5,,Colorado Springs,

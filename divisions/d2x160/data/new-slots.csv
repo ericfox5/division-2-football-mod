@@ -1,0 +1,35 @@
+tgid,sgid,flid,csat,note
+116,99,NEUTRF,D1AAEX,own row in the base (was UConn); UCONNX stays SUNY-Maritime's field id
+117,277,NEWYOR,D1AAMW,base row 142 is DePauw's; takes the retired MetLife row
+118,273,CHIKIC,,base row 224 is William Paterson's; takes the retired kickoff-game row
+119,275,BALTIM,D1AANW,base row 106 is shared; takes the retired Baltimore row
+120,60,NEUTRE,,own row in the base (was New Mexico State); NMEXST stays Wartburg's field id
+121,264,HSSEMD,EXP230,own row in the base (was Sam Houston)
+122,276,CHICAG,D1AASE,base row 12 is shared; takes the retired Soldier Field row
+123,272,HSNWSM,D1AAWX,base row 223 is shared; takes the retired NRG kickoff row
+124,278,HSNEMD,,base row 46 is shared; takes the retired Camping World kickoff row
+125,183,NEUTRC,,base row 55 is shared; takes the retired Fenway row
+126,279,KANSST,,own row in the base (was North Dakota State); INTERN stays Bowdoin's field id
+127,182,NEUTRD,,base row 81 is shared; takes the retired Globe Life row
+128,127,MILLRS,,160 build: new STAD row (make-base-160.mts); own new field id MILLRS (2026-12-06 art stage; was borrowed COWKIC): a new qkl_fe2ig entry MILLRS_FIELD_BIG (d3-138-engine\d2-160rt160-fields.mts)
+129,128,KYWESL,,160 build: new STAD row (make-base-160.mts); own new field id KYWESL (2026-12-06 art stage; was borrowed NEUTRA): a new qkl_fe2ig entry KYWESL_FIELD_BIG (d3-138-engine\d2-160rt160-fields.mts)
+130,129,GLENVL,,160 build: new STAD row (make-base-160.mts); own new field id GLENVL (2026-12-06 art stage; was borrowed UMASSX): a new qkl_fe2ig entry GLENVL_FIELD_BIG (d3-138-engine\d2-160rt160-fields.mts)
+131,130,POSTUN,,160 build: new STAD row (make-base-160.mts); own new field id POSTUN (2026-12-06 art stage; was borrowed NEUTRG): a new qkl_fe2ig entry POSTUN_FIELD_BIG (d3-138-engine\d2-160rt160-fields.mts)
+132,131,STANSL,,160 build: new STAD row (make-base-160.mts); own new field id STANSL (2026-12-06 art stage; was borrowed WASHDC): a new qkl_fe2ig entry STANSL_FIELD_BIG (d3-138-engine\d2-160rt160-fields.mts)
+133,132,LINCMO,,160 build: new STAD row (make-base-160.mts); own new field id LINCMO (2026-12-06 art stage; was borrowed HOUKIC): a new qkl_fe2ig entry LINCMO_FIELD_BIG (d3-138-engine\d2-160rt160-fields.mts)
+134,133,ALLENU,,160 build: new STAD row (make-base-160.mts); own new field id ALLENU (2026-12-06 art stage; was borrowed HSSTAD): a new qkl_fe2ig entry ALLENU_FIELD_BIG (d3-138-engine\d2-160rt160-fields.mts)
+135,134,FTVALS,,160 build: new STAD row (make-base-160.mts); own new field id FTVALS (2026-12-06 art stage; was borrowed HSSWSM): a new qkl_fe2ig entry FTVALS_FIELD_BIG (d3-138-engine\d2-160rt160-fields.mts)
+136,135,CLARKA,,160 build: new STAD row (make-base-160.mts); own new field id CLARKA (2026-12-06 art stage; was borrowed PRANIK): a new qkl_fe2ig entry CLARKA_FIELD_BIG (d3-138-engine\d2-160rt160-fields.mts)
+137,136,LANECO,,160 build: new STAD row (make-base-160.mts); own new field id LANECO (2026-12-06 art stage; was borrowed PRACDF): a new qkl_fe2ig entry LANECO_FIELD_BIG (d3-138-engine\d2-160rt160-fields.mts)
+138,137,MOREHS,,160 build: new STAD row (make-base-160.mts); own new field id MOREHS (2026-12-06 art stage; was borrowed PRACOF): a new qkl_fe2ig entry MOREHS_FIELD_BIG (d3-138-engine\d2-160rt160-fields.mts)
+139,138,BLUEFS,,160 build: new STAD row (make-base-160.mts); own new field id BLUEFS (2026-12-06 art stage; was borrowed PRCFLD): a new qkl_fe2ig entry BLUEFS_FIELD_BIG (d3-138-engine\d2-160rt160-fields.mts)
+140,139,LINCPA,,160 build: new STAD row (make-base-160.mts); own new field id LINCPA (2026-12-06 art stage; was borrowed INDOOR): a new qkl_fe2ig entry LINCPA_FIELD_BIG (d3-138-engine\d2-160rt160-fields.mts)
+141,140,LIVSTN,,160 build: new STAD row (make-base-160.mts); own new field id LIVSTN (2026-12-06 art stage; was borrowed COWKIC): a new qkl_fe2ig entry LIVSTN_FIELD_BIG (d3-138-engine\d2-160rt160-fields.mts)
+142,141,SHAWUN,,160 build: new STAD row (make-base-160.mts); own new field id SHAWUN (2026-12-06 art stage; was borrowed NEUTRA): a new qkl_fe2ig entry SHAWUN_FIELD_BIG (d3-138-engine\d2-160rt160-fields.mts)
+145,115,BARTON,,160 build: new STAD row (make-base-160.mts); own new field id BARTON (2026-12-06 art stage; was borrowed UMASSX): a new qkl_fe2ig entry BARTON_FIELD_BIG (d3-138-engine\d2-160rt160-fields.mts)
+146,116,JAMEST,,160 build: new STAD row (make-base-160.mts); own new field id JAMEST (2026-12-06 art stage; was borrowed NEUTRG): a new qkl_fe2ig entry JAMEST_FIELD_BIG (d3-138-engine\d2-160rt160-fields.mts)
+147,117,ENMEXU,,160 build: new STAD row (make-base-160.mts); own new field id ENMEXU (2026-12-06 art stage; was borrowed WASHDC): a new qkl_fe2ig entry ENMEXU_FIELD_BIG (d3-138-engine\d2-160rt160-fields.mts)
+148,118,SULROS,,160 build: new STAD row (make-base-160.mts); own new field id SULROS (2026-12-06 art stage; was borrowed HOUKIC): a new qkl_fe2ig entry SULROS_FIELD_BIG (d3-138-engine\d2-160rt160-fields.mts)
+149,119,WNMEXU,,160 build: new STAD row (make-base-160.mts); own new field id WNMEXU (2026-12-06 art stage; was borrowed HSSTAD): a new qkl_fe2ig entry WNMEXU_FIELD_BIG (d3-138-engine\d2-160rt160-fields.mts)
+150,120,ADAMST,,160 build: new STAD row (make-base-160.mts); own new field id ADAMST (2026-12-06 art stage; was borrowed HSSWSM): a new qkl_fe2ig entry ADAMST_FIELD_BIG (d3-138-engine\d2-160rt160-fields.mts)
+151,121,FTLEWS,,160 build: new STAD row (make-base-160.mts); own new field id FTLEWS (2026-12-06 art stage; was borrowed PRANIK): a new qkl_fe2ig entry FTLEWS_FIELD_BIG (d3-138-engine\d2-160rt160-fields.mts)

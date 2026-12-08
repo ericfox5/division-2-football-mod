@@ -39,7 +39,7 @@
       "ported": ".build/wpu",
       "fields": ".build/fields",
       "conference": ".build/conference",
-      "frontend": ".build/frontend"
+      "frontend": ".build/frontend", "trophies": ".build/trophies"
     },
     "gameCopy": "${HOME}/Games/D3 Football/D3 Football",
     "rpcs3": "${RPCS3_ROOT}",
