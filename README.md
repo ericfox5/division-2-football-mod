@@ -141,6 +141,7 @@ up inside the exe.
 - D2 Football is made by Eric Fox and builds on the [FCS mod](https://fcs-mod.online) project.
 - Game engine: 14Forever by Fang, used and shared with his permission. 14Forever is built on College Football
   Revamped.
+- Harding field by William Hagemann.
 - Title lettering: Alfa Slab One by JM Sole (SIL Open Font License).
 - Thanks to the NCAA Football 14 modding community and the RPCS3 team.
 
