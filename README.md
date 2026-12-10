@@ -28,27 +28,29 @@ football, in RPCS3 or on a PS3 with HEN or CFW. Your NCAA Football 14 install an
   installer reads only the parts of the game that mods leave alone and does not change your game. So far it has been
   tested with the FCS mod as the starting game. If it stops and says a game file is missing or changed, please open
   an issue.
-- About 12 GB of free disk space for the game, plus 7 GB for the download.
+- About 12 GB of free disk space for the game, plus about 7 GB for the data the installer downloads.
 
 ## Downloads
 
-Each [release](https://github.com/ericfox5/division-2-football-mod/releases/latest) has:
+The [latest release](https://github.com/ericfox5/division-2-football-mod/releases/latest) has:
 
-- **D2.exe**: the installer.
-- **D2-Football-data.001** to **.004**: the game data, in four parts. Put them all in the same folder as D2.exe.
-- **SHA256SUMS**: the checksums of the files above.
+- **D2.exe**: the installer. It downloads the game data itself: about 6.7 GB for a new install, about 2.3 GB to
+  update 2.0.0, 2.0.1 or 2.0.2. The data files are in a separate `data-` release; you do not need to download them.
+- **SHA256SUMS**: the checksum of D2.exe.
 
 ## Install (RPCS3)
 
-1. Download **D2.exe** and the four **D2-Football-data** files from the
-   [latest release](https://github.com/ericfox5/division-2-football-mod/releases/latest). Put them all in the same folder.
+1. Download **D2.exe** from the
+   [latest release](https://github.com/ericfox5/division-2-football-mod/releases/latest).
 2. Close RPCS3.
 3. Double-click **D2.exe** and press **Next**.
 4. Choose your RPCS3 folder with **Browse...** if the installer did not find it.
-5. Press **Install**. It checks your files and builds the game. This takes several minutes.
+5. Press **Install**. It downloads the game data, checks your files and builds the game. This takes several
+   minutes plus the download.
 6. Press **Finish**, open RPCS3 and start **D2 Football** from the game list.
 
-Your NCAA Football 14 and its saves are not changed. Running D2.exe again repairs or finishes an install.
+Your NCAA Football 14 and its saves are not changed. Running D2.exe again repairs or finishes an install. To update
+an earlier 2.0 install, run the new D2.exe: it downloads only what changed, and your dynasty keeps working.
 
 | | |
 |---|---|
@@ -112,8 +114,8 @@ Uninstall on the PS3: delete `/dev_hdd0/GAMES/DTWO00026-[D2 Football]` and `/dev
 ## Known limits
 
 - 2.0 is for RPCS3 only for now. The real-PS3 installer is still 1.0.1 with 126 teams.
-- The playoff bracket screen in Dynasty does not show the field yet. The playoff games themselves are played.
-- Some award and bowl screens still use the original game's names and logos.
+- The playoff bracket screen can show an error in the off-season. The games are still scheduled and played.
+- The Heisman Watch screen keeps its old name, and bowl games still show the original bowl logos.
 - The intro movie is a placeholder.
 - News and recruiting photos are still the game's own.
 
@@ -141,6 +143,7 @@ up inside the exe.
 - D2 Football is made by Eric Fox and builds on the [FCS mod](https://fcs-mod.online) project.
 - Game engine: 14Forever by Fang, used and shared with his permission. 14Forever is built on College Football
   Revamped.
+- Art from TheFloridaManCustoms, used with permission.
 - Harding field by William Hagemann.
 - Title lettering: Alfa Slab One by JM Sole (SIL Open Font License).
 - Thanks to the NCAA Football 14 modding community and the RPCS3 team.
