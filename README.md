@@ -34,8 +34,9 @@ football, in RPCS3 or on a PS3 with HEN or CFW. Your NCAA Football 14 install an
 
 The [latest release](https://github.com/ericfox5/division-2-football-mod/releases/latest) has:
 
-- **D2.exe**: the installer. It downloads the game data itself: about 6.7 GB for a new install, about 2.3 GB to
-  update 2.0.0, 2.0.1 or 2.0.2. The data files are in a separate `data-` release; you do not need to download them.
+- **D2.exe**: the installer, for RPCS3 and for a real PS3. It downloads the game data itself: about 6.7 GB for a
+  new install, about 61 MB to update 2.0.3, about 2.3 GB to update 2.0.0, 2.0.1 or 2.0.2. The data files are in a
+  separate `data-` release; you do not need to download them.
 - **SHA256SUMS**: the checksum of D2.exe.
 
 ## Install (RPCS3)
@@ -43,7 +44,7 @@ The [latest release](https://github.com/ericfox5/division-2-football-mod/release
 1. Download **D2.exe** from the
    [latest release](https://github.com/ericfox5/division-2-football-mod/releases/latest).
 2. Close RPCS3.
-3. Double-click **D2.exe** and press **Next**.
+3. Double-click **D2.exe**, press **Next**, choose **RPCS3 (on this PC)** and press **Next**.
 4. Choose your RPCS3 folder with **Browse...** if the installer did not find it.
 5. Press **Install**. It downloads the game data, checks your files and builds the game. This takes several
    minutes plus the download.
@@ -67,53 +68,53 @@ Dynasty saves from D2 Football 1.0.x (126 teams) do not work in 2.0. Start a new
 
 ## Real PS3 (HEN or CFW)
 
-**The PS3 version is still D2 Football 1.0.1 (126 teams).** The 160-team 2.0 game has not been tested on a real
-console yet. Use the files from the [1.0.1 release](https://github.com/ericfox5/division-2-football-mod/releases/tag/v1.0.1) for a PS3.
-
-**D2-Football-PS3-Installer.exe** makes D2 Football for a real PS3 from your own game files. It uses the same
-**D2-Football-data.zip**. Your NCAA Football 14 on the PS3 and its saves are not changed.
+The same **D2.exe** puts D2 Football 2.0 on a PS3 with HEN or CFW, made from your own game files. Your NCAA
+Football 14 on the PS3 and its saves are not changed.
 
 What you need:
 
 - A PS3 with **HEN or custom firmware (CFW)** and **webMAN MOD** (it lists and starts the games in
-  `/dev_hdd0/GAMES` and has the FTP server the installer uses).
+  `/dev_hdd0/GAMES` and has the FTP server the installer uses), on the same network as your PC.
 - Your **NCAA Football 14 game folder**: the folder that holds `PS3_DISC.SFB` and `PS3_GAME`, copied to your PC
   (for example your game's folder in `/dev_hdd0/GAMES` on the PS3, or the game folder RPCS3 uses). Unmodded or
   modded, as for RPCS3.
 - Your **1.02 update program**, unmodified: `/dev_hdd0/game/BLUS31159/USRDIR/EBOOT.BIN` on the PS3. If you used
   the FCS mod PS3 patcher, take `EBOOT.BIN.original` from the same folder. If NCAA Football 14 is in RPCS3 on this
   PC, the installer finds the game folder and the update there.
-- About 8 GB of free disk space on the PC.
+- About 7 GB of free disk space on the PC for the download, and about 12 GB free on the PS3.
 
 Install:
 
-1. Download **D2-Football-PS3-Installer.exe** and **D2-Football-data.zip** (the same zip as for RPCS3) from the
-   [latest release](https://github.com/ericfox5/division-2-football-mod/releases/latest) and put them in the same
-   folder. Do not unzip the zip. Copy `EBOOT.BIN` from the PS3 into that folder too (or the installer asks for it).
-2. Double-click **D2-Football-PS3-Installer.exe** and choose **1** (build). Choose your game folder when it asks.
-   It makes a `D2 Football PS3` folder next to the exe. This takes a few minutes.
-3. When it asks, type your PS3's IP address (XMB > Settings > Network Settings > Settings and Connection Status
-   List). Leave the PS3 on the XMB with no game mounted while it sends. It sends the game to
-   `/dev_hdd0/GAMES/DTWO00026-[D2 Football]` over FTP. Over Wi-Fi this takes about an hour; a network cable is faster. If it stops, run the exe again and choose **2**: it goes on where it stopped.
-   To copy it yourself instead, copy `D2 Football PS3\dev_hdd0\GAMES\DTWO00026-[D2 Football]` to
-   `/dev_hdd0/GAMES/` with any FTP program or file manager.
+1. Download **D2.exe** from the
+   [latest release](https://github.com/ericfox5/division-2-football-mod/releases/latest).
+2. Double-click **D2.exe**, press **Next**, choose **Real PS3 (HEN or CFW)** and press **Next**.
+3. Choose your game folder and the 1.02 `EBOOT.BIN`, and type your PS3's IP address (XMB > Settings > Network
+   Settings > Settings and Connection Status List). Leave the PS3 on the XMB with no game mounted and press **Send**.
+   D2.exe downloads the game data (about 6.7 GB), then sends the game to
+   `/dev_hdd0/GAMES/DTWO00026-[D2 Football]`. Sending takes about 80 to 90 minutes over Wi-Fi; a network cable
+   is faster. If it stops, run D2.exe again with the same choices: it goes on where it stopped.
 4. On the PS3, start **D2 Football** once. Wait for the main menu, then quit to the XMB. The first start makes the
-   game's data folder, `/dev_hdd0/game/DTWODATA1`.
-5. Run the exe again and choose **3** to send the uniforms. (By hand: copy the `D2_DLC_...` folders from
-   `D2 Football PS3\dev_hdd0\game\DTWODATA1\USRDIR\DLC` to `/dev_hdd0/game/DTWODATA1/USRDIR/DLC/`.)
-6. Roster: in D2 Football, save a roster (any name) and quit to the XMB. Run the exe, choose **4** and type the
-   PS3's IP address. It puts the 90-man D2 roster into that save. (Without FTP: copy the save to a USB stick with
-   XMB > Game > Saved Data Utility > Triangle > Copy, drag the save folder into the installer, then copy it back
-   to the PS3.) In the game: Rosters > Load your roster, then start a dynasty from it.
+   game's data folder.
+5. Run D2.exe again with the same choices and press **Send**. It sends the uniforms and the recruit names
+   (about 0.9 GB, a few minutes).
+6. Start **D2 Football** from the XMB.
 
-D2 Football keeps its own saves (`DTWO00026-...`), apart from NCAA Football 14's.
+Instead of the IP address you can choose a folder on the PC (NTFS or exFAT, not FAT32: one game file is over 4 GB).
+D2.exe writes the PS3 files there with a `WHAT-NEXT.txt` that says where to copy them.
 
-Uninstall on the PS3: delete `/dev_hdd0/GAMES/DTWO00026-[D2 Football]` and `/dev_hdd0/game/DTWODATA1`. Delete the
-`DTWO00026-...` saves in the Saved Data Utility if you want them gone too.
+To update, run the new D2.exe with the same choices: it sends only what changed.
+
+**D2 Football 1.0.1 on the PS3:** D2.exe replaces it (it asks first). Dynasty saves and rosters from 1.0.x
+(126 teams) do not carry over to 2.0; they stay on the PS3, untouched, and 2.0 keeps its own saves. The 1.0.1 game
+data, `/dev_hdd0/game/DTWODATA1`, is no longer used: delete it in XMB > Game > Game Data Utility if you want the
+space back.
+
+Uninstall on the PS3: delete `/dev_hdd0/GAMES/DTWO00026-[D2 Football]` and `/dev_hdd0/game/DTWODATA2`. D2 Football
+2.0's saves are the `DTWO00160-...` folders; delete them in the Saved Data Utility if you want them gone too.
 
 ## Known limits
 
-- 2.0 is for RPCS3 only for now. The real-PS3 installer is still 1.0.1 with 126 teams.
+- On a PS3 the commentary sound files are left out, as on the console it was tested on.
 - The playoff bracket screen can show an error in the off-season. The games are still scheduled and played.
 - The Heisman Watch screen keeps its old name, and bowl games still show the original bowl logos.
 - The intro movie is a placeholder.
