@@ -28,14 +28,14 @@ football, in RPCS3 or on a PS3 with HEN or CFW. Your NCAA Football 14 install an
   installer reads only the parts of the game that mods leave alone and does not change your game. So far it has been
   tested with the FCS mod as the starting game. If it stops and says a game file is missing or changed, please open
   an issue.
-- About 12 GB of free disk space for the game, plus about 7 GB for the data the installer downloads.
+- About 12 GB of free disk space for the game, plus about 10 GB for the data the installer downloads.
 
 ## Downloads
 
 The [latest release](https://github.com/ericfox5/division-2-football-mod/releases/latest) has:
 
-- **D2.exe**: the installer, for RPCS3 and for a real PS3. It downloads the game data itself: about 6.7 GB for a
-  new install, about 61 MB to update 2.0.3, about 2.3 GB to update 2.0.0, 2.0.1 or 2.0.2. The data files are in a
+- **D2.exe**: the installer, for RPCS3 and for a real PS3. It downloads the game data itself: about 10.2 GB for a
+  new install, about 717 MB to update 2.0.8. The data files are in a
   separate `data-` release; you do not need to download them.
 - **SHA256SUMS**: the checksum of D2.exe.
 
@@ -81,7 +81,7 @@ What you need:
 - Your **1.02 update program**, unmodified: `/dev_hdd0/game/BLUS31159/USRDIR/EBOOT.BIN` on the PS3. If you used
   the FCS mod PS3 patcher, take `EBOOT.BIN.original` from the same folder. If NCAA Football 14 is in RPCS3 on this
   PC, the installer finds the game folder and the update there.
-- About 7 GB of free disk space on the PC for the download, and about 12 GB free on the PS3.
+- About 10 GB of free disk space on the PC for the download, and about 12 GB free on the PS3.
 
 Install:
 
@@ -90,7 +90,7 @@ Install:
 2. Double-click **D2.exe**, press **Next**, choose **Real PS3 (HEN or CFW)** and press **Next**.
 3. Choose your game folder and the 1.02 `EBOOT.BIN`, and type your PS3's IP address (XMB > Settings > Network
    Settings > Settings and Connection Status List). Leave the PS3 on the XMB with no game mounted and press **Send**.
-   D2.exe downloads the game data (about 6.7 GB), then sends the game to
+   D2.exe downloads the game data (about 10.2 GB), then sends the game to
    `/dev_hdd0/GAMES/DTWO00026-[D2 Football]`. Sending takes about 80 to 90 minutes over Wi-Fi; a network cable
    is faster. If it stops, run D2.exe again with the same choices: it goes on where it stopped.
 4. On the PS3, start **D2 Football** once. Wait for the main menu, then quit to the XMB. The first start makes the
@@ -146,6 +146,11 @@ up inside the exe.
   Revamped.
 - Art from TheFloridaManCustoms, used with permission.
 - Harding field by William Hagemann.
+- Uniforms for many teams from the CFB Underdogs D2 uniform pack by Coach_Sparks & the CFB Underdogs team.
+- Uniform templates by Mith, stripe template by YD, adidas WVN A1/Tiretread templates by Slab.
 - Title lettering: Alfa Slab One by JM Sole (SIL Open Font License).
+- Score bug nicknames: Sedgwick Ave Display by Kevin Burke and Pedro Vergani. Millersville's chest wordmark: Fraunces
+  by Undercase Type (Phaedra Charles and Flavia Zimbardi); its helmet wordmark: Cinzel by Natanael Gama. All SIL Open
+  Font License 1.1; only the finished pictures are in the game, no font files.
 - Thanks to the NCAA Football 14 modding community and the RPCS3 team.
 
