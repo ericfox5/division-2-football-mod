@@ -144,6 +144,8 @@ up inside the exe.
 - D2 Football is made by Eric Fox and builds on the [FCS mod](https://fcs-mod.online) project.
 - Game engine: 14Forever by Fang, used and shared with his permission. 14Forever is built on College Football
   Revamped.
+- The download for an unmodded game carries uniform, stadium and video work from College Football Revamped (V21);
+  all credit for that work goes to the CFBR team.
 - Art from TheFloridaManCustoms, used with permission.
 - Harding field by William Hagemann.
 - Uniforms for many teams from the CFB Underdogs D2 uniform pack by Coach_Sparks & the CFB Underdogs team.
