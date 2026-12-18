@@ -34,8 +34,8 @@ football, in RPCS3 or on a PS3 with HEN or CFW. Your NCAA Football 14 install an
 
 The [latest release](https://github.com/ericfox5/division-2-football-mod/releases/latest) has:
 
-- **D2.exe**: the installer, for RPCS3 and for a real PS3. It downloads the game data itself: about 10.9 GB for a
-  new install, about 701 MB to update 2.0.9. The data files are in a
+- **D2.exe**: the installer, for RPCS3 and for a real PS3. It downloads the game data itself: about 11.1 GB for a
+  new install, about 133 MB to update 2.0.10. The data files are in a
   separate `data-` release; you do not need to download them.
 - **SHA256SUMS**: the checksum of D2.exe.
 
@@ -90,7 +90,7 @@ Install:
 2. Double-click **D2.exe**, press **Next**, choose **Real PS3 (HEN or CFW)** and press **Next**.
 3. Choose your game folder and the 1.02 `EBOOT.BIN`, and type your PS3's IP address (XMB > Settings > Network
    Settings > Settings and Connection Status List). Leave the PS3 on the XMB with no game mounted and press **Send**.
-   D2.exe downloads the game data (about 10.9 GB), then sends the game to
+   D2.exe downloads the game data (about 11.1 GB), then sends the game to
    `/dev_hdd0/GAMES/DTWO00026-[D2 Football]`. Sending takes about 80 to 90 minutes over Wi-Fi; a network cable
    is faster. If it stops, run D2.exe again with the same choices: it goes on where it stopped.
 4. On the PS3, start **D2 Football** once. Wait for the main menu, then quit to the XMB. The first start makes the
