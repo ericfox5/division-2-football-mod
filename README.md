@@ -35,7 +35,7 @@ football, in RPCS3 or on a PS3 with HEN or CFW. Your NCAA Football 14 install an
 The [latest release](https://github.com/ericfox5/division-2-football-mod/releases/latest) has:
 
 - **D2.exe**: the installer, for RPCS3 and for a real PS3. It downloads the game data itself: about 11.1 GB for a
-  new install, about 133 MB to update 2.0.10. The data files are in a
+  new install, about 2 MB to update 2.0.11 and about 135 MB from 2.0.10. The data files are in a
   separate `data-` release; you do not need to download them.
 - **SHA256SUMS**: the checksum of D2.exe.
 
