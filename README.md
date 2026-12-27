@@ -3,8 +3,9 @@
 Turns your own copy of **NCAA Football 14 for PS3** into **D2 Football**, a separate game with Division II college
 football. Your NCAA Football 14 install and its saves are not changed.
 
-**D2 Football 3.1** (160 teams) is the current version. One installer, D2.exe, puts it in RPCS3 or makes it for a
-[real PS3 with HEN or CFW](#real-ps3-hen-or-cfw). New in 3.1: Road to Glory TRANSFER no longer freezes the game. New
+**D2 Football 3.2** (160 teams) is the current version. One installer, D2.exe, puts it in RPCS3 or makes it for a
+[real PS3 with HEN or CFW](#real-ps3-hen-or-cfw). New in 3.2: Pittsburg State's GRIT and OWN IT helmet lettering is on
+the front bumper. New in 3.1: Road to Glory TRANSFER no longer freezes the game. New
 in 3.0: [Road to Glory](#road-to-glory), a career mode from high school to college, with a Transfer Portal to our
 other mods.
 
@@ -323,8 +324,8 @@ other mods.
 The [latest release](https://github.com/ericfox5/division-2-football-mod/releases/latest) has:
 
 - **D2.exe**: the installer, for RPCS3 and for a real PS3. It downloads the game data itself: about 12.0 GB for a new
-  install (13.3 GB from an unmodded game), about 31 MB to update 3.0, about 930 MB from 2.0.12 or 2.0.11 and about
-  1.1 GB from 2.0.10. The data files are in a separate `data-` release; you do not need to download them.
+  install (13.3 GB from an unmodded game), about 0.2 MB to update 3.1, about 31 MB from 3.0, about 930 MB from 2.0.12 or
+  2.0.11 and about 1.1 GB from 2.0.10. The data files are in a separate `data-` release; you do not need to download them.
 - **SHA256SUMS**: the checksum of D2.exe.
 
 ## Install (RPCS3)
@@ -340,8 +341,8 @@ The [latest release](https://github.com/ericfox5/division-2-football-mod/release
 6. Press **Finish**, open RPCS3 and start **D2 Football** from the game list.
 
 Your NCAA Football 14 and its saves are not changed. Running D2.exe again repairs or finishes an install. To update
-an earlier 2.0 or 3.0 install, run the new D2.exe: it downloads only what changed. Your 2.0 and 3.0 dynasties and
-Road to Glory careers keep working in 3.1 and keep their save names, and so do your roster files. If you edited the roster file that came with D2 Football,
+an earlier 2.0 or 3.x install, run the new D2.exe: it downloads only what changed. Your 2.0 and 3.x dynasties and
+Road to Glory careers keep working in 3.2 and keep their save names, and so do your roster files. If you edited the roster file that came with D2 Football,
 the update leaves your file as it is.
 
 | | |
@@ -407,8 +408,8 @@ own, which takes about 10 to 15 minutes.
 
 ## Real PS3 (HEN or CFW)
 
-D2.exe also makes D2 Football 3.1 for a real PS3. Choose **A real PS3 (HEN or CFW)** on its first page. It uses the
-same data as the RPCS3 install and also updates an earlier PS3 install (D2 Football 2.0.x on a PS3 gets 3.1, with
+D2.exe also makes D2 Football 3.2 for a real PS3. Choose **A real PS3 (HEN or CFW)** on its first page. It uses the
+same data as the RPCS3 install and also updates an earlier PS3 install (D2 Football 2.0.x on a PS3 gets 3.2, with
 Road to Glory).
 
 What you need:
@@ -444,7 +445,7 @@ saves are the `DTWO00160-...` folders; delete them in the Saved Data Utility if 
 
 ## Known limits
 
-- The real-PS3 option of D2.exe 3.1 is new. The files it makes match the D2 build that runs on one PS3 with HEN, but
+- The real-PS3 option of D2.exe (new in 3.1) is still new. The files it makes match the D2 build that runs on one PS3 with HEN, but
   the installer itself has not yet been run against a PS3.
 - Road to Glory and the Transfer Portal are in the RPCS3 version only.
 - On a PS3 the commentary sound files are left out, as on the console it was tested on.
