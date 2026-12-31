@@ -3,12 +3,12 @@
 Turns your own copy of **NCAA Football 14 for PS3** into **D2 Football**, a separate game with Division II college
 football. Your NCAA Football 14 install and its saves are not changed.
 
-**D2 Football 3.4** (160 teams) is the current version. One installer, D2.exe, puts it in RPCS3 or makes it for a
-[real PS3 with HEN or CFW](#real-ps3-hen-or-cfw). New in 3.3: the real-PS3 install finds a good copy of Sony's 1.02
-update file itself (or reads it from your PS3) and says plainly when a file can't be used; no game data changed. New
-in 3.2: Pittsburg State's GRIT and OWN IT helmet lettering is on the front bumper. New in 3.1: Road to Glory TRANSFER
-no longer freezes the game. New in 3.0: [Road to Glory](#road-to-glory), a career mode from high school to college,
-with a Transfer Portal to our other mods.
+**D2 Football 3.5** (160 teams) is the current version. One installer, D2.exe, puts it in RPCS3 or makes it for a
+[real PS3 with HEN or CFW](#real-ps3-hen-or-cfw). New in 3.5: the 64 high schools of Road to Glory are real ones, 73
+jerseys of 47 teams are corrected from game photos, and 11 more helmets show player numbers. New in 3.3: the real-PS3
+install finds a good copy of Sony's 1.02 update file itself (or reads it from your PS3) and says plainly when a file
+can't be used; no game data changed. New in 3.1: Road to Glory TRANSFER no longer freezes the game. New in 3.0: [Road
+to Glory](#road-to-glory), a career mode from high school to college, with a Transfer Portal to our other mods.
 
 ![Gameplay](docs/img/screens/01.png)
 
@@ -317,16 +317,16 @@ with a Transfer Portal to our other mods.
   installer reads only the parts of the game that mods leave alone and does not change your game. So far it has been
   tested with the FCS mod as the starting game. If it stops and says a game file is missing or changed, please open
   an issue.
-- About 13 GB of free disk space for the game, plus about 12 GB for the data the installer downloads (about 13 GB
+- About 14 GB of free disk space for the game, plus about 13 GB for the data the installer downloads (about 14 GB
   from an unmodded game).
 
 ## Downloads
 
 The [latest release](https://github.com/ericfox5/division-2-football-mod/releases/latest) has:
 
-- **D2.exe**: the installer, for RPCS3 and for a real PS3. It downloads the game data itself: about 12.0 GB for a new
-  install (13.3 GB from an unmodded game), about 31 MB to update 3.3, 3.2, 3.1 or 3.0, about 965 MB from 2.0.12 or
-  2.0.11 and about 1.1 GB from 2.0.10. The data files are in a
+- **D2.exe**: the installer, for RPCS3 and for a real PS3. It downloads the game data itself: about 13.0 GB for a new
+  install (14.3 GB from an unmodded game), about 350 MB to update any 3.x version, about 2.0 GB from 2.0.12 or
+  2.0.11 and about 2.1 GB from 2.0.10. The data files are in a
   separate `data-` release; you do not need to download them.
 - **SHA256SUMS**: the checksum of D2.exe.
 
@@ -344,7 +344,7 @@ The [latest release](https://github.com/ericfox5/division-2-football-mod/release
 
 Your NCAA Football 14 and its saves are not changed. Running D2.exe again repairs or finishes an install. To update
 an earlier 2.0 or 3.x install, run the new D2.exe: it downloads only what changed. Your 2.0 and 3.x dynasties and
-Road to Glory careers keep working in 3.4 and keep their save names, and so do your roster files. If you edited the roster file that came with D2 Football,
+Road to Glory careers keep working in 3.5 and keep their save names, and so do your roster files. If you edited the roster file that came with D2 Football,
 the update leaves your file as it is.
 
 | | |
@@ -368,8 +368,9 @@ Road to Glory is the third tile on the main menu, next to Play Now and Dynasty.
 **Start a career:**
 
 1. On the main menu choose **Road to Glory**, then **Create New Player**.
-2. Pick any position, kicker, punter and offensive line included. Under **Your School**, pick one of 64 made-up high
-   schools; each has its own uniform and logo, and the preview shows your player in it.
+2. Pick any position, kicker, punter and offensive line included. Under **Your School**, pick one of 64 real high
+   schools (16 per region), each with its own uniform and logo; the preview shows your player in it. Your opponents come
+   from its region.
    Kickers, punters and linemen play high school with ratings that fit the Tendency you pick here (Power, Balanced,
    Accurate; Run Block, Balanced, Pass Block), and start college with them.
 3. Play your high school season. Good games earn recruiting points and scholarship offers.
@@ -377,6 +378,17 @@ Road to Glory is the third tile on the main menu, next to Play Now and Dynasty.
 5. Play his college career week by week: practice, play the games and reach the goals for his position. Kickers,
    punters and linemen get their own goals and earn Skill XP in practice too, and the camera stays close behind them
    from the first snap.
+
+<details><summary>The 64 high schools</summary>
+
+**Road to Glory high schools** (64 real schools, 16 per region; the menus use the short names in brackets where they differ):
+
+- **Northeast:** Bergen Catholic High School Crusaders, Oradell, NJ; Bishop Hendricken High School Hawks, Warwick, RI [Hendricken]; Central Catholic High School Vikings, Pittsburgh, PA; DeMatha Catholic High School Stags, Hyattsville, MD; Don Bosco Preparatory High School Ironmen, Ramsey, NJ; Imhotep Institute Charter High School Panthers, Philadelphia, PA; Iona Preparatory School Gaels, New Rochelle, NY; Middletown High School Cavaliers, Middletown, DE; Saint Frances Academy Panthers, Baltimore, MD [St. Frances]; Saint Joseph Regional High School Green Knights, Montvale, NJ [St. Joseph Reg.]; St. John's College High School Cadets, Washington, DC; St. Joseph's Preparatory School Hawks, Philadelphia, PA [St. Joe's Prep]; Thornton Academy Golden Trojans, Saco, ME; Wayne Hills High School Patriots, Wayne, NJ; Wayne Valley High School Indians, Wayne, NJ; Xaverian Brothers High School Hawks, Westwood, MA
+- **Southeast:** Bryant High School Hornets, Bryant, AR; Buford High School Wolves, Buford, GA; Carrollton High School Trojans, Carrollton, GA; Christopher Columbus High School Explorers, Miami, FL [Columbus]; Dutch Fork High School Silver Foxes, Irmo, SC; Edna Karr High School Cougars, New Orleans, LA; Highland Springs High School Springers, Highland Springs, VA; IMG Academy Ascenders, Bradenton, FL; Lakeland Senior High School Dreadnaughts, Lakeland, FL; St. Thomas Aquinas High School Raiders, Fort Lauderdale, FL [St. Thomas Aq.]; The Baylor School Red Raiders, Chattanooga, TN [Baylor]; Thomas County Central High School Yellow Jackets, Thomasville, GA [Thomas Central]; Thompson High School Warriors, Alabaster, AL; Trinity High School Shamrocks, Louisville, KY; Tupelo High School Golden Wave, Tupelo, MS; William Amos Hough High School Huskies, Cornelius, NC [Hough]
+- **Midwest:** Arrowhead High School Warhawks, Hartland, WI; Avon High School Eagles, Avon, OH; Bishop Watterson High School Eagles, Columbus, OH [Watterson]; Brandon Valley High School Lynx, Brandon, SD; Brother Rice High School Crusaders, Chicago, IL; Brownsburg High School Bulldogs, Brownsburg, IN; Cathedral High School Fighting Irish, Indianapolis, IN; Detroit Catholic Central High School Shamrocks, Novi, MI [Detroit CC]; Dowling Catholic High School Maroons, West Des Moines, IA; Edina High School Hornets, Edina, MN; Millard South High School Patriots, Omaha, NE; Mount Carmel High School Caravan, Chicago, IL; Olathe Northwest High School Ravens, Olathe, KS [Olathe NW]; Platte County High School Pirates, Platte City, MO; Princeton High School Vikings, Sharonville, OH; St. Edward High School Eagles, Lakewood, OH
+- **West:** Allen High School Eagles, Allen, TX; Basha High School Bears, Chandler, AZ; Bishop Gorman High School Gaels, Las Vegas, NV; Bixby High School Spartans, Bixby, OK; Cherry Creek High School Bruins, Greenwood Village, CO; Corner Canyon High School Chargers, Draper, UT; De La Salle High School Spartans, Concord, CA; Duncanville High School Panthers, Duncanville, TX; Kahuku High & Intermediate School Red Raiders, Kahuku, HI; Lake Oswego High School Lakers, Lake Oswego, OR; Mater Dei High School Monarchs, Santa Ana, CA; North Shore Senior High School Mustangs, Galena Park, TX; Puyallup High School Vikings, Puyallup, WA; Santa Margarita Catholic High School Eagles, Rancho Santa Margarita, CA; Sierra Canyon School Trailblazers, Chatsworth, CA; St. John Bosco High School Braves, Bellflower, CA
+
+</details>
 
 **Use Existing Player** starts a career as any player on any team's roster instead.
 
@@ -410,8 +422,8 @@ own, which takes about 10 to 15 minutes.
 
 ## Real PS3 (HEN or CFW)
 
-D2.exe also makes D2 Football 3.4 for a real PS3. Choose **A real PS3 (HEN or CFW)** on its first page. It uses the
-same data as the RPCS3 install and also updates an earlier PS3 install (D2 Football 2.0.x on a PS3 gets 3.4, with
+D2.exe also makes D2 Football 3.5 for a real PS3. Choose **A real PS3 (HEN or CFW)** on its first page. It uses the
+same data as the RPCS3 install and also updates an earlier PS3 install (D2 Football 2.0.x on a PS3 gets 3.5, with
 Road to Glory).
 
 What you need:
@@ -430,7 +442,7 @@ What you need:
   - If the file you choose is not Sony's, the installer looks for a good copy on this PC (next to it, in FCS
     Football's backups, in every RPCS3 folder) and says which one it used. If it finds none, it says what the file
     is and where to look.
-- About 12 GB free on the PS3, and as much on this PC for the folder.
+- About 13 GB free on the PS3, and as much on this PC for the folder.
 
 Install:
 
@@ -463,6 +475,11 @@ saves are the `DTWO00160-...` folders; delete them in the Saved Data Utility if 
 - Bowl games still show the original bowl logos.
 - The intro movie is a placeholder.
 - News and recruiting photos are still the game's own.
+- In RPCS3, the number on the right side of some helmets can show the number of another player on the field. The left
+  side and the back are correct, and on a real PS3 every helmet is correct. This is an emulator limit, not a problem
+  with the mod.
+- A Road to Glory career that is still in its high school season from before 3.5 keeps its old school names; the
+  uniforms and logos are the real schools'.
 - Road to Glory: in a long career, team rosters get a little smaller each season, and the high school coin toss
   still says "College Football".
 
@@ -498,14 +515,13 @@ up inside the exe.
 - Uniform templates by Mith, stripe template by YD, adidas WVN A1/Tiretread templates by Slab (also used for the
   Road to Glory high schools).
 - Road to Glory and Transfer Portal menu art by Eric Fox.
-- Road to Glory high school wordmarks are lettered with open-license fonts (SIL Open Font License): Graduate (Eduardo
-  Tunni), Black Ops One (James Grieshaber and Eben Sorkin), Anton and Bowlby One SC and Holtwood One SC (Vernon Adams),
-  Bungee (David Jonathan Ross), Alfa Slab One (JM Sole), Teko (Indian Type Foundry), Rye (Sorkin Type), Racing Sans
-  One (Pablo Impallari and Rodrigo Fuenzalida), Russo One (Jovanny Lemonad), Squada One (Admix Designs), Lobster and
-  Kaushan Script (Pablo Impallari), Staatliches (Brian LaRossa and Erica Carras), Saira Stencil One (Omnibus-Type)
-  and Mr Dafoe (Sudtipos). Only the finished pictures are in the game, no font files. The high school names and logos
-  are made up; the outfitter marks on their uniforms (Nike, adidas, Under Armour, New Balance, Jordan) belong to
-  their owners.
+- The 64 Road to Glory high schools are real schools. Their names, nicknames, logos and uniform designs belong to the
+  schools; they are used only to identify the schools in this free, non-commercial fan mod. No school is affiliated
+  with, endorses or sponsors this mod. The players are made up: no real players or rosters. The outfitter marks on the
+  uniforms (Nike, adidas, Under Armour, New Balance, Jordan) belong to their owners.
+- Some high school words are lettered with open-license fonts (SIL Open Font License): Graduate, Oswald, Anton, Bebas
+  Neue, Fjalla One, Zilla Slab, Staatliches, Chivo, Cinzel, Bitter, Changa One, Squada One, Rajdhani, Holtwood One SC,
+  Alfa Slab One and Old Standard TT. Only the finished pictures are in the game, no font files.
 - Title lettering: Alfa Slab One by JM Sole (SIL Open Font License).
 - Score bug nicknames: Sedgwick Ave Display by Kevin Burke and Pedro Vergani. Millersville's chest wordmark: Fraunces
   by Undercase Type (Phaedra Charles and Flavia Zimbardi); its helmet wordmark: Cinzel by Natanael Gama. All SIL Open
