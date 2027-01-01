@@ -423,8 +423,8 @@ own, which takes about 10 to 15 minutes.
 ## Real PS3 (HEN or CFW)
 
 D2.exe also makes D2 Football 3.5 for a real PS3. Choose **A real PS3 (HEN or CFW)** on its first page. It uses the
-same data as the RPCS3 install and also updates an earlier PS3 install (D2 Football 2.0.x on a PS3 gets 3.5, with
-Road to Glory).
+same data as the RPCS3 install and also updates an earlier PS3 install (D2 Football 2.0.x on a PS3 gets 3.5). Road to
+Glory works on a real PS3.
 
 What you need:
 
@@ -469,7 +469,7 @@ saves are the `DTWO00160-...` folders; delete them in the Saved Data Utility if 
 
 - The real-PS3 option of D2.exe (new in 3.1) is still new. The files it makes match the D2 build that runs on one PS3 with HEN, but
   the installer itself has not yet been run against a PS3.
-- Road to Glory and the Transfer Portal are in the RPCS3 version only.
+- Road to Glory works in RPCS3 and on a real PS3. The Transfer Portal is in the RPCS3 version only.
 - On a PS3 the commentary sound files are left out, as on the console it was tested on.
 - The playoff bracket screen can show an error in the off-season. The games are still scheduled and played.
 - Bowl games still show the original bowl logos.
