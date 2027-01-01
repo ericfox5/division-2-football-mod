@@ -406,7 +406,7 @@ own, which takes about 10 to 15 minutes.
    and from [D3 Football](https://github.com/ericfox5/division-3-football-mod),
    [NAIA Football](https://github.com/ericfox5/naia-football-mod), the [FCS mod](https://fcs-mod.online) and
    [Fang's 14Forever](https://github.com/ericfox5/fangs-14forever-football), when they are installed in the same
-   RPCS3. The other mods join the portal as their Road to Glory versions come out (NAIA Football 3.0, D3 Football
+   RPCS3 or on the same PS3. The other mods join the portal as their Road to Glory versions come out (NAIA Football 3.0, D3 Football
    5.0, FCS 5.0 and Fang's 14Forever 2.0).
 3. Pick a player. **Choose Your New School** shows his last season, his class for next season and the schools that
    offer him a spot; the School row lets you pick any other school too, and the preview shows him in its uniform.
@@ -469,7 +469,7 @@ saves are the `DTWO00160-...` folders; delete them in the Saved Data Utility if 
 
 - The real-PS3 option of D2.exe (new in 3.1) is still new. The files it makes match the D2 build that runs on one PS3 with HEN, but
   the installer itself has not yet been run against a PS3.
-- Road to Glory works in RPCS3 and on a real PS3. The Transfer Portal is in the RPCS3 version only.
+- Road to Glory and the Transfer Portal work in RPCS3 and on a real PS3.
 - On a PS3 the commentary sound files are left out, as on the console it was tested on.
 - The playoff bracket screen can show an error in the off-season. The games are still scheduled and played.
 - Bowl games still show the original bowl logos.
