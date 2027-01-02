@@ -3,6 +3,8 @@
 Turns your own copy of **NCAA Football 14 for PS3** into **D2 Football**, a separate game with Division II college
 football. Your NCAA Football 14 install and its saves are not changed.
 
+Website: [ncaafootball14.com](https://ncaafootball14.com): all our mods, screenshots, team lists and install help. This mod: [D2 Football](https://ncaafootball14.com/mods/d2/).
+
 **D2 Football 3.5** (160 teams) is the current version. One installer, D2.exe, puts it in RPCS3 or makes it for a
 [real PS3 with HEN or CFW](#real-ps3-hen-or-cfw). New in 3.5: the 64 high schools of Road to Glory are real ones, 73
 jerseys of 47 teams are corrected from game photos, and 11 more helmets show player numbers. New in 3.3: the real-PS3
@@ -331,6 +333,8 @@ The [latest release](https://github.com/ericfox5/division-2-football-mod/release
 - **SHA256SUMS**: the checksum of D2.exe.
 
 ## Install (RPCS3)
+
+Step-by-step install help, and a ready-made prompt if you use an AI agent: [ncaafootball14.com/install](https://ncaafootball14.com/install/).
 
 1. Download **D2.exe** from the
    [latest release](https://github.com/ericfox5/division-2-football-mod/releases/latest).
